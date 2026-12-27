@@ -100,9 +100,11 @@ py viewer/serve.py --open
 
 ### Your saves
 
-The save editor reads `.gci` files, one for each save. It finds them in Dolphin's folder, for all three versions, if the memory card is set to "GCI Folder" in Dolphin. A memory card kept as one single file is not read.
+The save editor opens `.gci` files, one for each save. Choose "Open a save", or drop the file on the page. Your file is not changed: you download an edited copy.
 
-"Save as" writes an edited copy into the folder `soa-edited` in your Documents. Your own save changes only if you tick "Overwrite the original", and a backup is made next to it first.
+To get a `.gci` file from a memory card in Dolphin, choose Tools, then Memory Card Manager, pick the save and export it. The edited copy is imported the same way.
+
+If the memory card is set to "GCI Folder" in Dolphin, its saves are also listed by themselves, for all three versions. For these, "Save as" writes an edited copy into the folder `soa-edited` in your Documents. The original changes only if you tick "Overwrite the original", and a backup is made next to it first.
 
 If you keep a backup of your saves, put `soa-dolphin-saves-backup` in the name of its folder. The editor never writes there.
 

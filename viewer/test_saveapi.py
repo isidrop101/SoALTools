@@ -7,6 +7,7 @@ Real saves are game data and never live in the repo, so this needs a directory o
 copies a few into a temp dir, points saveapi at the copy (card / snaps / edited / backup roots) and never
 touches the original.  Exits non-zero on the first failed check; prints SKIP (exit 0) when there are no saves.
 """
+import base64
 import glob
 import os
 import shutil
@@ -68,6 +69,23 @@ def main():
         r5 = A.write({"ref": "snaps/" + name, "assigns": ["gold=78"], "mode": "overwrite"})
         check(r5["ok"] and r5["backup"] != r4["backup"] and open(r4["backup"], "rb").read() == before,
               "a second overwrite right after keeps the first backup")
+        b64 = lambda raw: base64.b64encode(raw).decode()
+        o = A.open_file({"name": "C:\\saves\\" + name, "data": b64(before)})["ref"]
+        check(o == A.open_file({"name": name, "data": b64(before)})["ref"] and A.show(o)["file"] == name, "a file opened twice is listed once")
+        files_before = sorted(os.path.join(d, f) for d, _s, fs in os.walk(tmp) for f in fs)
+        r6 = A.write({"ref": o, "assigns": ["gold=4242"], "mode": "download"})
+        out = A.SE.Save(base64.b64decode(r6["data"]))
+        check(r6["file"] == name and out.checksum_ok() and A.show(r6["ref"])["blocks"]["cur"]["fields"]["gold"]["v"] == 4242,
+              "an opened file comes back edited, checksum ok")
+        check(A.load_save(o)[2].raw == before and files_before == sorted(os.path.join(d, f) for d, _s, fs in os.walk(tmp) for f in fs),
+              "a download writes no file and leaves the opened one as it was")
+        for mode in ("saveas", "overwrite"):
+            raises(lambda: A.write({"ref": o, "assigns": ["gold=1"], "mode": mode}), "an opened file is never written: " + mode, "downloaded")
+        raises(lambda: A.write({"ref": o, "assigns": [], "mode": "download", "out_name": "../x.gci"}), "path in a download name refused", "output name")
+        raises(lambda: A.open_file({"name": "card.raw", "data": b64(bytes(0x80000))}), "a whole memory card is explained", "Memory Card Manager")
+        raises(lambda: A.open_file({"name": "x.gci", "data": b64(b"GALE01" + before[6:])}), "another game's save refused", "another game")
+        raises(lambda: A.open_file({"name": "x.gci", "data": "%%"}), "damaged data refused", "could not be read")
+        raises(lambda: A.show("open/999"), "a file no longer open is explained", "open it again")
         raises(lambda: A.write({"ref": "backup/" + name, "assigns": [], "mode": "overwrite"}), "overwrite in the backup root refused", "read-only")
         raises(lambda: A.write({"ref": ref, "assigns": [], "out_dir": "backup"}), "save as into the backup root refused", "read-only")
         raises(lambda: A.write({"ref": ref, "assigns": [], "out_dir": "card"}), "save as onto the original refused", "original")

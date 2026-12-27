@@ -67,6 +67,73 @@ const svFind = (ref) => svAllSaves().find((s) => s.ref === ref);
 const svTitle = (s) => s.error ? s.file
   : `${s.slot ? "#" + String(s.slot).padStart(2, "0") + " " : ""}${s.place} · Lv ${s.level} · ${s.play_time}`;
 
+// ------------------------------------------------------------------ opening a file from this computer
+const SV_CARD_MAX = 1 << 25;           // no memory card is larger
+
+function svToB64(buf) {
+  let s = "";
+  const b = new Uint8Array(buf);
+  for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode(...b.subarray(i, i + 0x8000));
+  return btoa(s);
+}
+
+// Sends the files to the server's memory and hands each ref to `pick`, as if it had been clicked in the list.
+async function svOpenFiles(files, pick) {
+  const bad = [];
+  const refs = [];
+  for (const f of files) {
+    try {
+      if (f.size > SV_CARD_MAX) throw new Error(`${f.name} is too large to be a save`);
+      refs.push((await svPost("/api/save/open", { name: f.name, data: svToB64(await f.arrayBuffer()) })).ref);
+    } catch (e) { bad.push(e.message); }
+  }
+  if (refs.length) {
+    await svLoadLocs(true);
+    svStatus([]);
+    for (const r of refs) pick(r);
+    await VIEWS[VIEW].nav();
+  }
+  if (bad.length) svStatus(bad, "err");
+}
+
+function svOpenButton(pick, multiple) {
+  const inp = el("input");
+  inp.type = "file";
+  inp.accept = ".gci";
+  inp.multiple = !!multiple;
+  inp.hidden = true;
+  inp.onchange = () => { const l = [...inp.files]; inp.value = ""; svOpenFiles(l, pick); };
+  const b = button(multiple ? "Open saves" : "Open a save", () => inp.click());
+  b.classList.add("primary", "svopen");
+  b.append(inp);
+  inp.onclick = (e) => e.stopPropagation();
+  return b;
+}
+
+// A save dropped anywhere on the two save pages is opened.
+let svDropPick = null;
+const svDropHere = (e) => (VIEW === "saveedit" || VIEW === "savediff") && svDropPick && [...e.dataTransfer.types].includes("Files");
+document.addEventListener("dragover", (e) => { if (svDropHere(e)) { e.preventDefault(); document.body.classList.add("svdrag"); } });
+document.addEventListener("dragleave", (e) => { if (!e.relatedTarget) document.body.classList.remove("svdrag"); });
+document.addEventListener("drop", (e) => {
+  document.body.classList.remove("svdrag");
+  if (!svDropHere(e)) return;
+  e.preventDefault();
+  const l = [...e.dataTransfer.files];
+  svOpenFiles(VIEW === "saveedit" ? l.slice(0, 1) : l, svDropPick);
+});
+
+function svDownload(name, b64) {
+  const bytes = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+  const a = el("a");
+  a.href = URL.createObjectURL(new Blob([bytes], { type: "application/octet-stream" }));
+  a.download = name;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+}
+
 // ------------------------------------------------------------------ picker (the sidebar)
 function svNav(opts) {            // opts: {on(ref)->bool, pick(ref), extra(li, save)}
   const ul = $("#nav");
@@ -77,27 +144,31 @@ function svNav(opts) {            // opts: {on(ref)->bool, pick(ref), extra(li, 
   rf.href = "#";
   rf.onclick = async (e) => { e.preventDefault(); await svLoadLocs(true); svNav(opts); };
   top.append(el("span", "", "saves"), rf);
-  ul.append(top);
+  svDropPick = opts.pick;
+  const open = el("li", "svopenrow");
+  open.append(svOpenButton(opts.pick, VIEW === "savediff"));
+  ul.append(open, top);
   if (!SV.locs) return;
+  if (!SV.locs.locations.some((l) => l.count)) ul.append(el("li", "svempty", "none open"));
   for (const loc of SV.locs.locations) {
     const list = (SV.lists[loc.id] || []).filter((s) => !f
       || `${s.file} ${s.place || ""} ${(s.party || []).join(" ")} lv${s.level} #${s.slot}`.toLowerCase().includes(f));
-    if (!loc.count && !loc.exists && loc.id !== SV.locs.out_root) continue;
-    const g = el("li", "group", `${loc.label}${loc.writable || /read-only/.test(loc.label) ? "" : " · read-only"}`);
+    if (!loc.count) continue;
+    const g = el("li", "group", `${loc.label}${loc.writable || loc.id === "open" ? "" : " · read-only"}`);
     g.title = loc.path;
     ul.append(g);
     if (!list.length) {
-      ul.append(el("li", "svempty", loc.exists ? (f ? "no match" : "no saves") : "folder not created yet"));
+      ul.append(el("li", "svempty", "no match"));
       continue;
     }
     for (const s of list) {
       const li = el("li", "svrow" + (opts.on(s.ref) ? " on" : "") + (s.error || !s.checksum_ok ? " bad" : ""));
-      li.title = `${loc.path}/${s.file}\n${s.error || (s.party || []).join(", ")}\nsaved ${s.saved || ""}`;
+      li.title = `${loc.path ? loc.path + "/" : ""}${s.file}\n${s.error || (s.party || []).join(", ")}\nsaved ${s.saved || ""}`;
       li.append(el("span", "", s.error ? s.file : `${s.slot ? "#" + String(s.slot).padStart(2, "0") + " " : ""}${s.place}${s.ship ? " ⛵" : ""}`),
                 el("span", "n", s.error ? "unreadable" : `Lv ${s.level}`));
       li.append(el("div", "subline",
         s.error ? s.error
-        : `${s.slot ? "" : s.file.replace(/\.gci$/, "") + " · "}${s.play_time} · ${(s.party || []).join(", ")}`
+        : `${s.edited ? "edited · " : ""}${s.slot ? "" : s.file.replace(/\.gci$/, "") + " · "}${s.play_time} · ${(s.party || []).join(", ")}`
           + (s.checksum_ok ? "" : " · BAD CHECKSUM")));
       li.onclick = () => opts.pick(s.ref);
       if (opts.extra) opts.extra(li, s);
@@ -140,7 +211,8 @@ function svAside(rec, extra) {
 function svAboutNodes() {
   const p = (x) => el("p", "note", x);
   return [
-    p("Your save is never changed unless you ask. \"Save as\" writes an edited copy into its own folder; \"Overwrite\" keeps a backup next to the original first."),
+    p("A file you open is never changed: you download an edited copy of it."),
+    p("Saves found in Dolphin's folder are listed too. For those, \"Save as\" writes a copy into its own folder, and \"Overwrite\" keeps a backup next to the original first."),
     p("Click a field, a flag or a step to see here what is known about it."),
     p("Level and EXP are two separate numbers in the save, so change both. To find what an event changes, save before and after it and use Compare two saves."),
   ];
@@ -243,9 +315,20 @@ function svBar() {
   bar.textContent = "";
   if (VIEW !== "saveedit") { bar.hidden = true; return; }
   bar.hidden = false;
-  if (!SV.cur) { bar.append(el("span", "editn", "pick a save in the list")); return; }
+  if (!SV.cur) { bar.append(el("span", "editn", "no save open")); return; }
   const n = SV.edits.size, bad = SV.res.errors.length;
   bar.append(el("span", "editn" + (n ? " some" : ""), n ? `${n} edit${n === 1 ? "" : "s"}` : "No edits"));
+  if (SV.cur.root === "open") {
+    const name = el("input", "note export");
+    name.placeholder = SV.cur.file;
+    name.title = "file name of the copy (empty: same name as the original)";
+    name.value = SV.outName || "";
+    name.oninput = () => { SV.outName = name.value.trim(); };
+    const go = button("Download edited copy", () => svWrite("download"), SV.busy || !n || bad);
+    go.classList.add("primary");
+    bar.append(name, go, button("Discard edits", () => svReopen(), SV.busy || !n));
+    return;
+  }
   const sel = el("select", "svout");
   sel.title = "where \"Save as\" writes";
   for (const l of svOutLocations()) {
@@ -306,9 +389,9 @@ async function svWrite(mode) {
   const ref = SV.cur.ref;
   try {
     const body = { ref, assigns: svAssigns(), mode };
+    if (mode !== "overwrite" && SV.outName) body.out_name = /\.gci$/.test(SV.outName) ? SV.outName : SV.outName.replace(/\.gci$/i, "") + ".gci";
     if (mode === "saveas") {
       body.out_dir = SV.outDir || undefined;
-      if (SV.outName) body.out_name = /\.gci$/i.test(SV.outName) ? SV.outName : SV.outName + ".gci";
       body.replace = !!SV.replace;
     }
     const j = await svPost("/api/save/write", body);
@@ -327,13 +410,16 @@ async function svWrite(mode) {
       return;
     }
     SV.replace = false;
-    const lines = [`wrote ${j.path}`, `checksum ${j.checksum} ${j.checksum_ok ? "ok" : "BAD"} · read back and verified`];
+    if (mode === "download") svDownload(j.file, j.data);
+    const lines = mode === "download" ? [`Downloaded ${j.file}. The file you opened was not changed.`]
+      : [`wrote ${j.path}`, `checksum ${j.checksum} ${j.checksum_ok ? "ok" : "BAD"} · read back and verified`];
     if (j.backup) lines.push("backup of the previous file -> " + j.backup);
     for (const n of j.notes) lines.push("note: " + n);
     for (const w of j.warnings) lines.push(`warning: ${w.key}: ${w.warning}`);
-    lines.push([link("open it", "saveedit/" + svEnc(j.ref)), " · ",
+    lines.push([...(mode === "download" ? [] : [link("open it", "saveedit/" + svEnc(j.ref)), " · "]),
                 link("diff original ↔ result", "savediff/" + svEnc(ref) + "~" + svEnc(j.ref))]);
     if (mode === "saveas") lines.push("Copy it into the card folder (same name as the original) with Dolphin closed to load it in-game.");
+    if (mode === "download") lines.push("To play it, import it with Dolphin's Memory Card Manager (delete the old save there first), or put it in the GCI folder in place of the old one, with the game closed.");
     SV.edits.clear();
     await svLoadLocs(true);
     SV.busy = false;
@@ -1505,11 +1591,13 @@ const SAVEEDIT = {
     const ref = KEY ? decodeURIComponent(KEY) : "";
     if (!ref) {
       h.append(el("h2", "", "Save editor"),
-               el("p", "", "Pick a save on the left. These are the places it looks in:"));
-      const roots = el("ul", "svroots");
-      for (const l of SV.locs.locations)
-        roots.append(Object.assign(el("li"), { textContent: `${l.label}: ${l.exists ? l.count + " save" + (l.count === 1 ? "" : "s") : "no folder yet"}, ${l.path}` }));
-      h.append(roots);
+               el("p", "", "Open a .gci file, or drop it anywhere on this page. Your file is not changed: you download an edited copy."));
+      const drop = el("div", "svdrop");
+      drop.append(svOpenButton((r) => svDropPick(r)), el("span", "", "or drop it here"));
+      h.append(drop);
+      const found = SV.locs.locations.some((l) => l.id !== "open" && l.count);
+      if (found) h.append(el("p", "", "The saves found in Dolphin's folder are in the list on the left."));
+      h.append(el("p", "", "To get a .gci file from Dolphin: Tools, Memory Card Manager, pick the save, Export."));
       svBar();
       return;
     }
@@ -1527,7 +1615,7 @@ const SAVEEDIT = {
     h.append(el("h2", "", `${s.slot ? "#" + String(s.slot).padStart(2, "0") + " " : ""}${s.place} · Lv ${s.level}`),
              el("p", "", `${d.file} · ${s.play_time} · saved ${s.saved} · party ${s.party.join(", ")} · checksum `
                + (s.checksum_ok ? "ok" : `BAD (stored ${s.stored_checksum}, computed ${s.computed_checksum}) — a write fixes it`)
-               + (d.writable ? "" : " · read-only location")));
+               + (d.writable || d.root === "open" ? "" : " · read-only location")));
     if (!s.magic_ok) h.append(svErr("the payload magic is wrong: this is not a normal save"));
     const pend = el("div", "svpending");
     pend.id = "svpending";
@@ -1586,7 +1674,7 @@ function svSavePick(label, cur, onchange) {
     const g = el("optgroup");
     g.label = loc.label;
     for (const s of list) {
-      const o = el("option", "", `${s.file}${s.error ? "" : " — " + svTitle(s)}`);
+      const o = el("option", "", `${s.edited ? "edited: " : ""}${s.file}${s.error ? "" : " — " + svTitle(s)}`);
       o.value = s.ref;
       g.append(o);
     }
@@ -1664,7 +1752,7 @@ const SAVEDIFF = {
     pick.append(swap);
     h.append(pick);
     if (!SV.diffA || !SV.diffB) {
-      h.append(el("p", "svhint", "Pick A and B above, or click two saves in the list (first click = A, second = B). "
+      h.append(el("p", "svhint", "Open two saves, or click two in the list: the first is A, the second is B. "
         + "To find the flags of an event, save before and after it, then compare the two."));
       return;
     }

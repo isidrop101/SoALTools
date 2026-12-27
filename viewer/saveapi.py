@@ -12,6 +12,8 @@ edit_save / catalog); this module adds only what a web page needs and the CLI do
     `<file>.bak-YYYYmmdd-HHMMSS` first, in the same directory.  Anything under a path containing
     `soa-dolphin-saves-backup` -- by name or by symlink target -- is read-only, always, and so is any
     root marked read-only.  The checksum is recomputed by saveedit's own `Save.write`.
+  * **opened files** -- a save picked in the page has the ref `open/<n>`.  It is kept in memory, never written to
+    disk, and its edited copy goes back to the browser as a download.
   * **soft warnings** the CLI does not give: a value above the cap the game's own code applies
     (`PartySetExp`: HP 9999, MP 99, EXP 99,999,999, magic exp 9999).  Warnings, never refusals.
 
@@ -19,6 +21,7 @@ What this does NOT prove: the same list as `saveedit.py`'s docstring (unk* field
 the event block, every flag bit not named in names/flags.tsv).  The game does load an edited save: tried with
 a level-99 edit and with a chest item added to an end-game save.
 """
+import base64
 import datetime
 import glob
 import os
@@ -49,6 +52,12 @@ DEFAULT_ROOTS = [
 ]
 DEFAULT_OUT_ROOT = "edited"
 
+# Saves opened with the page's file picker.  The browser sends their bytes, not where they are, so they live in memory only
+# and an edited one goes back as a download.  n -> {file, raw, edited}; the page calls one "open/<n>".
+OPENED = ("open", "Opened files", "", False)
+OPENED_MAX = 50
+_opened = {}
+
 _roots = None
 _write_lock = threading.Lock()
 
@@ -77,8 +86,8 @@ def configure(spec=None):
             ro = rid.strip() == "backup" or PROTECTED in path or PROTECTED in os.path.realpath(path)
             labels = {d[0]: d[1] for d in DEFAULT_ROOTS}
             roots.append((rid.strip(), labels.get(rid.strip(), rid.strip()), path, not ro))
-        if len({r[0] for r in roots}) != len(roots):
-            raise SystemExit("--save-roots: duplicate id")
+        if len({r[0] for r in roots} | {OPENED[0]}) != len(roots) + 1:
+            raise SystemExit("--save-roots: an id is there twice, or is 'open'")
     else:
         roots = [r for r in DEFAULT_ROOTS if r[2]]
         roots += [("backup" if i == 0 else "backup%d" % (i + 1), "Backup of real saves", p, False)
@@ -195,6 +204,8 @@ def _gcis(path):
 def locations():
     """Every directory the page can pick: each root, plus its immediate subdirectories that hold saves."""
     out = []
+    if _opened:
+        out.append({"id": "open", "root": "open", "label": OPENED[1], "path": "", "writable": False, "exists": True, "count": len(_opened)})
     for rid, label, path, writable in roots():
         out.append({"id": rid, "root": rid, "label": label, "path": path, "writable": writable,
                     "exists": os.path.isdir(path), "count": len(_gcis(path))})
@@ -213,6 +224,8 @@ def roots_json():
 
 
 def list_dir(d):
+    if d == "open":
+        return {"dir": d, "path": "", "writable": False, "exists": True, "saves": _opened_rows()}
     r, path = dir_path(d)
     saves = []
     if os.path.isdir(path):
@@ -230,7 +243,52 @@ def list_dir(d):
     return {"dir": d, "path": path, "writable": r[3], "exists": os.path.isdir(path), "saves": saves}
 
 
+def _keep(name, raw, edited=False):
+    n = max(_opened, default=0) + 1
+    _opened[n] = {"file": name, "raw": bytes(raw), "edited": edited}
+    while len(_opened) > OPENED_MAX:
+        del _opened[min(_opened)]
+    return "open/%d" % n
+
+
+def open_file(req):
+    """A save picked in the page: {name, data: base64}.  Returns its ref; the same file opened again keeps the one it has."""
+    name = os.path.basename(str(req.get("name") or "").replace("\\", "/"))
+    try:
+        raw = base64.b64decode(req.get("data") or "", validate=True)
+    except ValueError:
+        raise ApiError("%s: could not be read" % name) from None
+    if len(raw) >= 0x80000 and len(raw) % 0x2000 == 0:
+        raise ApiError("%s is a whole memory card. Export the save from it first: in Dolphin, Tools, Memory Card Manager" % name)
+    if len(raw) != SE.GCI_SIZE:
+        raise ApiError("%s is not a Skies of Arcadia Legends save (a .gci file of %s bytes)" % (name, format(SE.GCI_SIZE, ",")))
+    try:
+        SE.Save(raw, name)
+    except SE.SaveError:
+        raise ApiError("%s is a save of another game" % name) from None
+    stem = re.sub(r"[^A-Za-z0-9._ +()-]", "_", os.path.splitext(name)[0]).lstrip(".")[:76] or "save"
+    with _write_lock:
+        for n, o in _opened.items():
+            if o["raw"] == raw and o["file"] == stem + ".gci":
+                return {"ok": True, "ref": "open/%d" % n}
+        return {"ok": True, "ref": _keep(stem + ".gci", raw)}
+
+
+def _opened_rows():
+    rows = []
+    for n, o in list(_opened.items()):
+        row = SE.summary(SE.Save(o["raw"], o["file"]))
+        row.update({"ref": "open/%d" % n, "file": o["file"], "edited": o["edited"]})
+        rows.append(row)
+    return rows
+
+
 def load_save(ref):
+    if isinstance(ref, str) and ref.startswith("open/"):
+        o = _opened.get(int(ref[5:])) if ref[5:].isdecimal() else None
+        if o is None:
+            raise ApiError("this file is no longer open: open it again")
+        return OPENED, o["file"], SE.Save(o["raw"], o["file"])
     r, path = resolve_ref(ref)
     s = SE.Save.load(path)
     return r, path, s
@@ -452,6 +510,13 @@ def write(req):
         return _write(req)
 
 
+def _out_name(req, src_path):
+    name = req.get("out_name") or os.path.basename(src_path)
+    if not NAME_RE.match(name) or name.startswith("."):
+        raise ApiError("output name %r: letters, digits, . _ - + ( ) space, ending in .gci" % name)
+    return name
+
+
 def _write(req):
     """Apply `assigns` to the save `ref` and write it.
 
@@ -459,16 +524,24 @@ def _write(req):
       (default: the source file name).  A destination that already exists needs `replace: true`, and is
       backed up first.  The destination being the source itself is refused here: that is 'overwrite'.
     mode 'overwrite': back up the source to <file>.bak-<stamp>, then write it in place.
+    mode 'download': write nothing; the edited save goes back in `data` (base64) for the browser to download, and stays open.
     """
     ref = req.get("ref")
     mode = req.get("mode", "saveas")
-    if mode not in ("saveas", "overwrite"):
-        raise ApiError("mode must be saveas or overwrite")
+    if mode not in ("saveas", "overwrite", "download"):
+        raise ApiError("mode must be saveas, overwrite or download")
     src_root, src_path, s = load_save(ref)
     res = _apply(s, req.get("assigns", []))
     if res["errors"]:
         res["ok"] = False
         return res
+    if mode == "download":
+        name = _out_name(req, src_path)
+        s.fix_checksum()
+        return {"ok": True, "mode": mode, "file": name, "data": base64.b64encode(s.raw).decode(), "ref": _keep(name, s.raw, True),
+                "checksum_ok": s.checksum_ok(), "warnings": res["warnings"], "notes": res["notes"], "errors": []}
+    if src_root is OPENED:
+        raise ApiError("an opened file can only be downloaded")
     backup = None
     if mode == "overwrite":
         if not src_root[3]:
@@ -482,9 +555,7 @@ def _write(req):
         dest_root, dest_dir = dir_path(out_dir)
         if not dest_root[3]:
             raise ApiError("%s is read-only" % dest_root[0])
-        name = req.get("out_name") or os.path.basename(src_path)
-        if not NAME_RE.match(name) or name.startswith("."):
-            raise ApiError("output name %r: letters, digits, . _ - + ( ) space, ending in .gci" % name)
+        name = _out_name(req, src_path)
         dest = os.path.join(dest_dir, name)
         d_ref = out_dir.rstrip("/") + "/" + name
         if os.path.realpath(dest) == os.path.realpath(src_path):

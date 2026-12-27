@@ -206,7 +206,7 @@ function banner(strong, text) {
   for (const b of document.querySelectorAll("#modes button"))
     b.onclick = () => { location.hash = lastHash[b.dataset.mode] || MODES[b.dataset.mode][0]; };
   // the page comes fresh from the disk, the server is whatever was started: an old one would answer in old shapes
-  const WANT_API = 30;
+  const WANT_API = 31;
   try {
     const v = await (await fetch("/api/version", { cache: "no-store" })).json();
     APIV = v.api;

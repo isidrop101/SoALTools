@@ -46,7 +46,7 @@ import levelapi                                                  # noqa: E402
 
 # The page is read from disk on every request, but the API is the Python that was imported when the server started.
 # After an update a server that still runs would answer the new page in the old shapes; /api/version lets the page notice.
-API = 30         # bump whenever the shape of an /api response changes
+API = 31         # bump whenever the shape of an /api response changes
 STARTED = time.strftime("%H:%M:%S")
 
 _files = {}
@@ -421,6 +421,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         route = self.path.split("?")[0]
         n = int(self.headers.get("Content-Length", 0))
+        if n > 1 << 26:                         # larger than any memory card
+            return self.send_error(413)
         try:
             req = json.loads(self.rfile.read(n) or b"{}")
             if route.startswith("/api/label"):
@@ -431,6 +433,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 out = {"ok": True, "count": len(labels)}
             elif route.startswith("/api/save/") and not self.save_guard(post=True):
                 raise PermissionError("cross-site or non-JSON request refused")
+            elif route == "/api/save/open":
+                out = saveapi.open_file(req)
             elif route == "/api/save/check":
                 out = saveapi.check(req.get("ref"), req.get("assigns", []))
             elif route == "/api/save/flagrow":
