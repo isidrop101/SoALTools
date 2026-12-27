@@ -1,0 +1,163 @@
+# Japanese enemy name (as stored in the record) -> English name.
+#
+# The English strings are on neither the disc nor the DOL in any encoding we
+# have tested, so they are recovered by joining our
+# extracted records against the stat tables of the fan wiki.
+#
+# The `evidence` column is the tier: `vector` = the wiki row and the record
+# agree on all 14 numeric fields, which is conclusive; `name` = the Japanese
+# names match exactly but no stat vector did; `kana` = they match after folding
+# dakuten and small kana; `hand` = curated from play and overriding
+# the join; `UNRESOLVED` = the wiki table has no such enemy.
+#
+# file	japanese	english	evidence
+battle/ecinit000.dat	軍艦兵	Soldier	name
+battle/ecinit001.dat	警備兵	Guard	hand
+battle/ecinit002.dat	ミクラステル	Seeker	vector
+battle/ecinit003.dat	マロッカ	Marocca	vector
+battle/ecinit004.dat	アーアペプ	Grouder	vector
+battle/ecinit007.dat	煌術兵Ａ１	Spell Warden	hand
+battle/ecinit008.dat	レトモニケ	Flestik	vector
+battle/ecinit009.dat	レイチア	Basallish	vector
+battle/ecinit010.dat	カイライ	Mind Stealer	vector
+battle/ecinit011.dat	フォカラルガ	Walrenk	vector
+battle/ecinit012.dat	ギジェリガー	Varkris	vector
+battle/ecinit013.dat	アスフール	Azbeth	vector
+battle/ecinit014.dat	盗掘者	Zivilyn Bane	hand
+battle/ecinit015.dat	ヌルコンドウ	Ghastling	hand
+battle/ecinit016.dat	モクズ	Florast	vector
+battle/ecinit017.dat	ツィツィ	Tsirat	kana
+battle/ecinit018.dat	セベスク	Thorkryn	vector
+battle/ecinit019.dat	ユールマラー	Scorfly	vector
+battle/ecinit020.dat	イルドゥス	Centralk	vector
+battle/ecinit021.dat	ベルクロード	Feralisk	vector
+battle/ecinit022.dat	ベルハウンド	Ferlith	kana
+battle/ecinit023.dat	ガトー	Crylhound	vector
+battle/ecinit024.dat	デシェレト	Magma Tiki	vector
+battle/ecinit025.dat	イアールト	Salamander	vector
+battle/ecinit026.dat	パラミス	Baroo	vector
+battle/ecinit027.dat	コロガス	Dung Fly	vector
+battle/ecinit028.dat	マータ	Death's Head	vector
+battle/ecinit029.dat	エルモ	Looper	vector
+battle/ecinit030.dat	エルモック	Loopalon	vector
+battle/ecinit031.dat	ヘムヘム	Tsurak	vector
+battle/ecinit032.dat	調査兵	Enforcer	vector
+battle/ecinit033.dat	ガランガラン	Serpantis	vector
+battle/ecinit034.dat	マブルール	Dralnog	vector
+battle/ecinit035.dat	クチュ	Que'lak	vector
+battle/ecinit036.dat	ソピローテ	Pinalisk	vector
+battle/ecinit037.dat	シーサー	Crylbeast	vector
+battle/ecinit038.dat	レジボン	Slothstra	vector
+battle/ecinit039.dat	ミラドール	Polraxis	vector
+battle/ecinit040.dat	ラフレシア	Roseln	vector
+battle/ecinit041.dat	エルモンテ	Elooper	vector
+battle/ecinit042.dat	フードン	Grapor	vector
+battle/ecinit043.dat	フィモソマ	Sphyrus	vector
+battle/ecinit044.dat	プジョット	Iridzu	vector
+battle/ecinit045.dat	モペール	Flyst	vector
+battle/ecinit046.dat	メスカリナ	Medulizk	vector
+battle/ecinit047.dat	プラニナ	Lucich	vector
+battle/ecinit048.dat	デ式ディガー	Digger	vector
+battle/ecinit049.dat	レナウト	Flat Fiend	vector
+battle/ecinit050.dat	ブブロッカ	Burocca	vector
+battle/ecinit051.dat	アイガムハ	Drogerp	vector
+battle/ecinit052.dat	ニウニウ	Nadnarb	vector
+battle/ecinit053.dat	ニャカラガ	Nairad	vector
+battle/ecinit054.dat	カネヅル	Kanezl	vector
+battle/ecinit055.dat	メメゾーレ	Mantoid	vector
+battle/ecinit056.dat	ヒュドラ煌兵	Sorcerer	vector
+battle/ecinit057.dat	イラブ	Slithar	vector
+battle/ecinit058.dat	ゴーヤエルモ	Golooper	vector
+battle/ecinit059.dat	ナマトヌカ	Alusphere	vector
+battle/ecinit060.dat	モノノフ	Soldier	vector
+battle/ecinit061.dat	ヴィヒム	Delzool	vector
+battle/ecinit062.dat	ヒュドラ将兵	Defender	vector
+battle/ecinit063.dat	シュリヌール	Ghrost	vector
+battle/ecinit064.dat	デモンヌール	Graver	vector
+battle/ecinit065.dat	マウルティア	Shrilp	vector
+battle/ecinit066.dat	ギャルブ	Cerosik	vector
+battle/ecinit067.dat	ガジュマ	Carnilak	vector
+battle/ecinit068.dat	ヴァルガンド	Valgand	vector
+battle/ecinit069.dat	デ式特機兵	Berserker	vector
+battle/ecinit070.dat	ガンドロフス	Lurgel Tank	vector
+battle/ecinit071.dat	テンコウ	Tenkou	vector
+battle/ecinit072.dat	警備士	Patrol Guard	vector
+battle/ecinit073.dat	採掘士	Mine Patrol	vector
+battle/ecinit074.dat	アスヒモス	Frost Worm	vector
+battle/ecinit075.dat	デ式レーダー	Destroyer	vector
+battle/ecinit076.dat	ヒュドラ機兵	Marauder	hand
+battle/ecinit077.dat	テンペリオス	Guardian	vector
+battle/ecinit078.dat	テルヴァ	Telsor	vector
+battle/ecinit079.dat	ドゥムス	Dorntak	vector
+battle/ecinit080.dat	ニンギルス	Linark	vector
+battle/ecinit081.dat	ヌックア	Dolthstra	vector
+battle/ecinit082.dat	サムンドラ	Dracolurg	vector
+battle/ecinit083.dat	ギラロッシ	Garagor	vector
+battle/ecinit084.dat	シデンクワイ	Kilite	vector
+battle/ecinit085.dat	イモヅル	Imezl	vector
+battle/ecinit086.dat	ブライヌール	Lurker	vector
+battle/ecinit087.dat	クベンシス	Jellikra	vector
+battle/ecinit088.dat	エリュオン	Scorpon	vector
+battle/ecinit089.dat	アークエルモ	Arclooper	vector
+battle/ecinit090.dat	キュキュ	Tsorok	vector
+battle/ecinit091.dat	デ式レイバー	Sentry	vector
+battle/ecinit092.dat	ランギット	Langry	vector
+battle/ecinit093.dat	ヘベレル	Durel Beetle	vector
+battle/ecinit094.dat	マヌー	Totelm	vector
+battle/ecinit095.dat	ケベスク	Thryllak	vector
+battle/ecinit096.dat	ロッキ	Stonebeak	vector
+battle/ecinit097.dat	キクシック	Razorbeak	vector
+battle/ecinit098.dat	マセラウト	Stalk Fiend	vector
+battle/ecinit099.dat	アルシノ	Kantor	vector
+battle/ecinit100.dat	アサシン	Shadow	vector
+battle/ecinit101.dat	イレイザー	Assassin	vector
+battle/ecinit102.dat	要塞将兵	Officer	vector
+battle/ecinit103.dat	要塞煌兵	Mage Warden	vector
+battle/ecinit104.dat	要塞兵	Shock Troop	vector
+battle/ecinit105.dat	ベレーザ兵	Red Guard	vector
+battle/ecinit106.dat	工作兵	Elite Guard	hand
+battle/ecinit107.dat	ワーン	Jynnus	vector
+battle/ecinit108.dat	ヒュドラ巨兵	Hydra Elite	hand
+battle/ecinit109.dat	イエルモー	Yulooper	vector
+battle/ecinit110.dat	シュルラット	Hunter	vector
+battle/ecinit111.dat	盗掘者シモン	Zivilyn Bane	vector
+battle/ecinit117.dat	盗掘王シモン	Lord Bane	hand
+battle/ecinit121.dat	エルシアン	Elucian	hand
+battle/ebinit000.dat	アントニオ	Antonio	vector
+battle/ebinit001.dat	アガタウマス	Sentinel	vector
+battle/ebinit002.dat	イマゴタリア	Bleigock	vector
+battle/ebinit003.dat	獄長	Executioner	vector
+battle/ebinit004.dat	ガルシアン	Galcian	hand
+battle/ebinit005.dat	護送将兵	Royal Guard	vector
+battle/ebinit006.dat	ラァス	Rockwyrm	vector
+battle/ebinit008.dat	アントニオＪｒ	Antonio 2	vector
+battle/ebinit009.dat	ディアトリマ	Rik'talish	vector
+battle/ebinit010.dat	シニストラ	Sinistra	vector
+battle/ebinit011.dat	デクストラ	Destra	vector
+battle/ebinit012.dat	ラミレス	Ramirez	hand
+battle/ebinit013.dat	ビゴロ	Vigoro	vector
+battle/ebinit014.dat	ブラキロフス	Dralkor Tank	vector
+battle/ebinit016.dat	ディーゴ	Tortigar	vector
+battle/ebinit017.dat	ジャオ	Jao	vector
+battle/ebinit018.dat	マオ	Mao	vector
+battle/ebinit019.dat	ムラジ	Muraji	vector
+battle/ebinit020.dat	ニルヴィナス	Veltarn	vector
+battle/ebinit022.dat	ホルシ−ド	Dracoslyth	kana
+battle/ebinit026.dat	ラプラタヌス	Eliminator	vector
+battle/ebinit027.dat	ドブラ	Gordo	vector
+battle/ebinit028.dat	ウォン三兄弟	Mad Chef	vector
+battle/ebinit030.dat	ピアストル	Piastol	vector
+battle/ebinit050.dat	タラ	Tara	name
+battle/ebinit055.dat	リラ	Lira	name
+battle/ebinit060.dat	プラ	Pera	name
+battle/ebinit065.dat	ダイコクヤ	Daikokuya	name
+battle/ebinit070.dat	ルピー	Rupee	name
+battle/ebinit080.dat	バーツ	Barta	name
+battle/ebinit085.dat	バイス	Vize	name
+battle/ebinit090.dat	アニタ	Anita	name
+battle/ebinit095.dat	フィーラ	Faina	name
+battle/ebinit105.dat	ガンナーム	Gunarm	name
+battle/ebinit115.dat	デスハウンド	DeathHound	kana
+battle/ebinit119.dat	ヨウジン	Youjin	name
+battle/ebinit121.dat	ボゥ	Boo	kana
+battle/ebinit125.dat	フロック	Frock	name

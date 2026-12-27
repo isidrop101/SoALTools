@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skies of Arcadia Legends: assets and saves</title>
+<link rel="icon" href="data:,">
+<script>
+  // before the first paint, so the page never flashes in the other theme
+  try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) { /* private window */ }
+</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="save.css">
+<link rel="stylesheet" href="level.css">
+<body>
+<header id="top">
+  <a id="brand" href="#enemies">Skies of Arcadia Legends</a>
+  <nav id="modes" aria-label="Sections">
+    <button data-mode="assets">Assets</button>
+    <button data-mode="save">Save editor</button>
+  </nav>
+  <div id="find">
+    <input id="findbox" type="search" placeholder="Search everything (Ctrl K)" autocomplete="off" aria-label="Search everything">
+    <div id="findlist" hidden></div>
+  </div>
+  <div id="dock" hidden>
+    <button id="dockstop" aria-label="Stop the sound">Stop</button>
+    <a id="dockname"></a>
+    <span id="docktime"></span>
+  </div>
+  <span id="version" title="The version of the game on your disc"></span>
+  <button id="theme" title="Change between light, dark and your system's setting"></button>
+</header>
+<div id="app">
+  <nav id="sidebar" aria-label="Lists">
+    <div id="views"></div>
+    <input id="navfilter" type="search" placeholder="Filter this list" autocomplete="off" aria-label="Filter this list">
+    <ul id="nav"></ul>
+  </nav>
+  <main id="main">
+    <header id="head"></header>
+    <div id="tools">
+      <input id="rowfilter" type="search" placeholder="Filter by name; -word leaves out" autocomplete="off" aria-label="Filter the table">
+      <label id="hidebox" hidden><input type="checkbox" id="hideempty" checked> <span id="hidetext"></span></label>
+      <div id="modbar" hidden></div>
+    </div>
+    <div id="modlog" role="status" hidden></div>
+    <div id="gridwrap"><table id="grid"></table></div>
+  </main>
+  <div id="gutter" title="Drag to resize, double-click to reset"></div>
+  <aside id="detail" aria-label="Details"></aside>
+</div>
+<script src="mesh.js"></script>
+<script src="core.js"></script>
+<script src="sound.js"></script>
+<script src="assets.js"></script>
+<script src="save.js"></script>
+<script src="level.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

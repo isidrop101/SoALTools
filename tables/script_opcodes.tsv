@@ -1,0 +1,267 @@
+opcode	word0	word1	handler	addr	size	shared	calls	reads	strings
+0	1	0	scptIf	0x801F6044	0x80	1	scptAnarize		
+1	1	0	scptSTUB	0x801F60F0	0x30	9	fldWarnf	scptStubCodeErrMsg	scptSTUB: code error!
+2	1	0	scptSTUB	0x801F60F0	0x30	9	fldWarnf	scptStubCodeErrMsg	scptSTUB: code error!
+3	1	0	scptSwitch	0x801F5F50	0xf4	1	scptAnarize, __cvt_fp2unsigned		
+4	1	0	scptSTUB	0x801F60F0	0x30	9	fldWarnf	scptStubCodeErrMsg	scptSTUB: code error!
+5	1	0	scptSetBVar	0x801F5EB4	0x9c	1	scptAnarize	gameEventBlock	
+6	1	0	scptSetIVar	0x801F5D7C	0x138	1	scptAnarize, VyseTitleIndex	gScpt, gCharaWork	
+7	1	0	scptSetFVar	0x801F5D08	0x74	1	scptAnarize	gScpt	
+8	1	0	scptSTUB	0x801F60F0	0x30	9	fldWarnf	scptStubCodeErrMsg	scptSTUB: code error!
+9	1	0	scptSkipBlock	0x801F60C4	0x2c	1			
+10	1	0	scptGoto	0x801F5CCC	0x3c	1			
+11	1	0	scptGOSUB	0x801F5C30	0x9c	1	fldWarnf	gScpt, scptGosubStackOverMsg	GOSUB: Stack over flow
+12	0	0	scptReturn	0x801F5BD0	0x60	1		gScpt	
+13	1	0	scptSTUB	0x801F60F0	0x30	9	fldWarnf	scptStubCodeErrMsg	scptSTUB: code error!
+14	1	0	scptSTUB	0x801F60F0	0x30	9	fldWarnf	scptStubCodeErrMsg	scptSTUB: code error!
+15	0	0	scptYield	0x801F5BB4	0x1c	1			
+16	1	0	scptWait	0x801F570C	0xec	1	scptAnarize	scptWaitFrames, gScptWaitTotal	
+17	1	0	scptFlagSet	0x801F5B14	0xa0	1	scptAnarize	gGameFlags	
+18	1	0	scptFlagClr	0x801F5A74	0xa0	1	scptAnarize	gGameFlags	
+19	1	0	scptFlagRev	0x801F59C0	0xb4	1	scptAnarize	gGameFlags	
+20	1	0	scptAddItem	0x801F593C	0x84	1	scptAnarize, InventoryAddAuto		
+21	1	0	scptDelItem	0x801F58B8	0x84	1	scptAnarize, InventoryRemove		
+22	1	0	scptNop22	0x801F58B0	0x8	1			
+23	0	0	scptObjLoad	0x801FF13C	0xa4	1	fldObjLoadPath, fldObjCancelLoad		
+24	0	65536	scptPRINT	0x8020A938	0x170	1	memCallocField, fldWarnf, scptMsgPostRaw, scptHookAdd	gScpt, scptPrintMallocFailMsg, scptPrintPostTimeoutMsgs	scptPRINT: malloc failed 1 | scptPRINT: message post timed out
+25	0	65536	scptSELECT1	0x8020A584	0x1a8	1	scptAnarize, memCallocField, fldWarnf, scptMsgPostRaw, scptHookAdd	gScpt, scptSELECT1MallocFailMsg, scptPrintPostTimeoutMsgs	scptSELECT1: malloc failed | scptPRINT: message post timed out
+26	1	65536	scptEnter	0x802088D8	0x148	1	scptAnarize, tolObjSendEnter, scptHookAdd, fldWarnf	scptEnterPostTimeoutFmt, gScpt	scptEnter: message post time out %d
+27	1	65536	scptLetsTalk	0x80208774	0x164	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptLetsTalkMallocFailMsg, gScpt, scptLetsTalkPostTimeoutMsg	scptLet'sTalk: malloc failed | scptLetsTalk: message post time out
+28	1	131072	scptDefMO	0x801FBBA8	0x1f4	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptDefMOMallocFailMsg, gScpt, scptDefMOPostTimeoutMsg	scptDefMO: malloc failed | scptDefMO: message post time out
+29	0	131072	scptPlayMO	0x801FBF90	0x1f4	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptPlayMOMallocFailMsg, gScpt, scptPlayMOPostTimeoutMsg	scptPlayMO: malloc failed | PlayMO: message post time out
+30	0	131072	scptFace	0x802085CC	0x1a8	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptFaceMallocFailMsg, gScpt, scptFacePostTimeoutMsg	scptFace: malloc failed | scptFace: message post time out
+31	0	327680	scptPutA	0x80208234	0x1f0	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptPutAMallocFailMsg, gScpt, scptPutAPostTimeoutMsg	scptPutA: malloc failed | scptPutA: message post time out
+32	0	327680	scptPutP	0x80208044	0x1f0	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptPutPMallocFailMsg, gScpt, scptPutPPostTimeoutMsg	scptPutP: malloc failed | scptPutP: message post time out
+33	0	4294836224	scptMVCB2	0x80203FFC	0x9c0	1	scptCamSplineFree, memCallocField, fldWarnf, sysTan, vecOrbitPos, scptAnarize, pathMakeTangents, vecLookAngles, memFreeField, pathBezierEval	scptMVCB2MallocFailMsg, fldCamView, gScpt	scptMVCB2: malloc failed
+34	0	327680	scptMVR	0x801FC68C	0x420	1	memCallocField, fldWarnf, scptAnarize, scptHookFind, memFreeField, scptMsgPost, scptHookAdd	gScptMoveStrings, gScpt	scptMVR: malloc failed | scptMVR Node: malloc failed | scptMVR: message post time out
+35	0	327680	scptMV	0x801FCAAC	0x544	1	memCallocField, fldWarnf, scptAnarize, fldObjGetTaskByNo, sbGeffWpFillGround, sbGeffPathBuild, memFreeField, scptHookFind, scptMsgPost, scptHookAdd, sbGeffPathFree	gScptMoveStrings, fldPlayerEnt, gScpt	scptMV: malloc failed | scptMV Node: malloc failed | scptMV: message post time out
+36	0	327680	scptRollA	0x801FC408	0x284	1	memCallocField, fldWarnf, scptAnarize, scptHookFind, memFreeField, scptMsgPost, scptHookAdd	scptRollAMallocFailMsg, gScpt, scptRollAPostTimeoutMsgs	scptRollA: malloc failed | scptRollA: message post time out
+37	0	327680	scptRollP	0x801FC184	0x284	1	memCallocField, fldWarnf, scptAnarize, scptHookFind, memFreeField, scptMsgPost, scptHookAdd	scptRollPMallocFailMsg, gScpt, scptRollPPostTimeoutMsg	scptRollP: malloc failed | scptRollP: message post time out
+38	0	131072	necM	0x80207CD0	0x200	1	scptAnarize, memCallocField, fldWarnf, scptMsgPost, scptHookAdd	scptNecMMallocFailMsg, gScpt, scptNecMPostTimeoutMsg	NecM: malloc failed | necM: message post timed out
+39	0	131072	scptNecA	0x80207ED0	0x174	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptNecAMallocFailMsg, gScpt, scptNecAPostTimeoutMsg	scptNecA: malloc failed | scptNecA: message post time out
+40	0	65536	scptCamEntity	0x80206EA8	0x14c	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqObj, fldCamReqBlend	gGameFlags	
+41	1	65536	scptRet	0x80207A40	0x1ec	1	scptAnarize, scptSendRet, tolObjSendWait, scptHookAdd, fldWarnf, scptSlotFind	gScpt, scptRetPostTimeoutFmt, scptRetNoEnterTblFmt	scptRet: message post time out %d | scptRet: no use enter table!!! No:%d
+42	1	65536	scptCl	0x80207830	0x210	1	scptAnarize, scptClBroadcast, memCallocField, fldWarnf, scptMsgPost, scptTskAdd, scptHookAdd	gScpt, scptClMallocFailFmt, scptClPostTimeoutMsg	Cl: malloc failed %d | scptCl: message post time out
+43	0	0	scptWarp	0x802073B4	0x74	1	fldWarpToNoRestore		
+44	1	393216	scptHalt	0x801FEDC8	0x8	1			
+45	0	65536	scptCamTakeOver	0x8020726C	0xb0	1	scptCamSplineFree, fldCamReqMode	fldCamView, gScpt	
+46	0	4294836224	scptCamRotTo	0x8020549C	0x20c	1	scptCamSplineFree, scptAnarize, memCallocField	gScpt	
+47	0	4294836224	scptCamTurnTo	0x80204F8C	0x244	1	scptCamSplineFree, scptAnarize, vecLookAngles, memCallocField	gScpt	
+48	0	65536	scptSetReg12	0x802051D0	0xac	1	scptAnarize	gScpt	
+49	0	4294836224	scptCamFov	0x80204F04	0x88	1	scptAnarize, camFovEaseTo		
+50	1	4294836224	scptCamSetPosAng	0x80204CD0	0x158	1	scptCamSplineFree, scptAnarize	gScpt	
+51	1	65536	scptSePlay	0x801FA060	0x170	1	scptAnarize, sndSePlay	gScpt	
+52	1	4294836224	scptCamLookAt	0x80204BE8	0xe8	1	scptCamSplineFree, scptAnarize, vecLookAngles	gScpt	
+53	1	327680	scptMvj	0x801FA630	0x5ac	1	memCallocField, fldWarnf, scptAnarize, scptHookFind, memFreeField, scptMsgPost, scptHookAdd	gScptMoveStrings, gScpt	scptMvj: malloc failed | scptMvj Node: malloc failed | scptMvj NodeSub: malloc failed | scptMVJ: message post time out
+54	1	65536	scptSeqBankLoad	0x801FA4C0	0x170	1	scptAnarize, strlen, memCallocField, strcpy, strcat, sndSeqBankLoadStub, memFreeField	scptSoundDirPtr, scptMpbExt, scptMsbExt	.mpb | .msb
+55	1	65536	scptBgmPlay	0x801FA398	0x128	1	scptAnarize, sndBgmRequest		
+56	1	65536	scptBgmFadeOut	0x801FA290	0x108	1	scptAnarize, ceil, sndFadeOutMs	sysRetraceDiv	
+57	1	65536	scptInsBg	0x801FEF18	0x30	1	fldWarnf	scptInsBgSyntaxErrMsg	scptINS BG: SYNTAX ERROR!!!
+58	1	65536	scptDellBg	0x801FEEE8	0x30	1	fldWarnf	scptDellBgSyntaxErrMsg	scptDELL BG: SYNTAX ERROR!!!
+59	0	65536	scptFadeOut	0x8020170C	0x140	1	scptAnarize, fadeOutNow	fadeRate, fadeLevel, fadeDir, fadeBusy	
+60	0	65536	scptFadeIn	0x802015AC	0x160	1	scptAnarize, fadeInNow	gGameFlags, fadeLevel, fadeRate, fadeDir, fadeBusy	
+61	0	262144	scptHopen	0x802021B8	0x204	1	memCallocField, fldWarnf, scptAnarize, scptMsgPostRaw, scptHookAdd	scptHopenMallocFailMsg, gScpt, scptHopenPostTimeoutMsg	scptHopen: malloc failed | scptHopen: message post time out
+62	0	262144	scptHclose	0x80202004	0x1b4	1	memCallocField, fldWarnf, scptAnarize, scptMsgPostRaw, scptHookAdd	scptHcloseMallocFailMsg, gScpt, scptHclosePostTimeoutMsg	scptHclose: malloc failed | scptHclose: message post time out
+63	0	262144	scptHchange	0x80201E54	0x1b0	1	memCallocField, fldWarnf, scptAnarize, scptMsgPostRaw, scptHookAdd	scptHchangeMallocFailMsg, gScpt, scptHchangePostTimeoutMsg	scptHchange: malloc failed | scptHchange: message post time out
+64	0	262144	scptHread	0x80201CE0	0x174	1	memCallocField, fldWarnf, scptAnarize, scptMsgPostRaw, scptHookAdd	scptHreadMallocFailMsg, gScpt, scptHreadPostTimeoutMsg	scptHread: malloc failed | scptHread: message post time out
+65	0	262144	scptHset	0x802019F8	0x174	1	memCallocField, fldWarnf, scptAnarize, scptMsgPostRaw, scptHookAdd	scptHsetMallocFailMsg, gScpt, scptHsetPostTimeoutMsg	scptHset: malloc failed | scptHset: message post time out
+66	0	65536	scptSePlayDefault	0x801F9708	0x144	1	scptAnarize, sndSePlayDefault	gScpt	
+67	0	65536	scptKill	0x801FF1E0	0x30	1	fldWarnf	scptKillSyntaxErrMsg	scptKill: SYNTAX ERROR!!!
+68	0	65536	scptGetMotionGroup	0x8020A2C8	0x70	1	fldMotionGroup	gScpt	
+69	0	65536	scptSndBankLoad	0x801FA1D0	0xc0	1	strlen, memCallocField, strcpy, strcat, sndBankLoad, memFreeField	scptSoundDirPtr, scptMltExt	.mlt
+70	0	65536	scptCamNormalPos	0x80207130	0x13c	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqEyePos, fldCamReqBlend		
+71	0	65536	scptCamNormalOfs	0x80206FF4	0x13c	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqEyeOfs, fldCamReqBlend		
+72	0	65536	scptCamSpring	0x80206CBC	0x1ec	1	scptCamSplineFree, memCallocField, scptAnarize, fldCamReqMode, fldCamReqEyeOfs, fldCamReqTgtOfs, fldCamReqSpring, fldCamReqDamping, fldCamReqBlend		
+73	0	65536	scptCamOrbit	0x80206AB0	0x20c	1	scptCamSplineFree, fldCamReqMode, scptAnarize, fldCamReqEyeOfs, fldCamReqTgtOfs, fldCamReqDistHeight, fldCamReqObjSub, fldCamReqBlend		
+74	0	65536	scptCamFixedEye	0x80206904	0x1ac	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqEyePos, fldCamReqTgtOfs, fldCamReqBlend		
+75	0	65536	scptCamOrbitHold	0x8020660C	0x2f8	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqTgtPos, fldCamReqTgtOfs, fldCamReqDist, fldCamReqEyeRot, fldCamReqYawOfs, fldCamReqSpring, fldCamReqDamping, fldCamReqBlend		
+76	0	65536	scptCamRelease	0x802056A8	0x138	1	scptCamSplineFree, scptAnarize, fldCamGetMode, fldCamReqRelease, fldCamReqBlend	gGameFlags	
+77	0	65536	scptPlPlace	0x8020A048	0x120	1	scptAnarize, fldPlPlaceReqSet		
+78	0	131072	scptPlayColMO	0x801FBD9C	0x1f4	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptPlayColMOMallocFailMsg, gScpt, scptPlayColMOPostTimeoutMsg	scptPlayColMO: malloc failed | scptPlayColMO: message post time out
+79	1	65536	scptFogSet	0x80201228	0x230	1	scptAnarize, fldFogSetPlanes, fldFogFadeColor, fldFogFadeRange, fldFogEnable		
+80	1	65536	scptFogOff	0x80200F88	0x3c	1	fldFogEnable		
+81	1	65536	scptLightMain	0x80200DF4	0x194	1	scptAnarize, sysLightSetMain	gScpt	
+82	1	65536	scptLightAmbient	0x80200CE4	0x110	1	scptAnarize, sysLightSetAmbient	gScpt	
+83	1	65536	scptLightDir	0x80200B90	0x154	1	scptAnarize, sysLightSetDir	gScpt	
+84	1	65536	scptLightPoint	0x802009C4	0x1cc	1	scptAnarize, sysLightSetPoint		
+85	1	65536	scptUkisuguR	0x8020D848	0x1e4	1	scptAnarize, memCallocField, fldWarnf, scptMsgPostRaw, scptTskAdd, scptHookAdd	gScpt, scptUkisuguRMallocFailMsg, scptUkisuguRPostTimeoutMsg	scptUkisuguR: malloc failed 1 | scptUkisuguR: message post timed out
+86	1	65536	scptUkisugu1	0x8020D668	0x1e0	1	scptAnarize, memCallocField, fldWarnf, scptMsgPostRaw, scptTskAdd, scptHookAdd	gScpt, scptUkisugu1MallocFailMsg, scptUkisugu1PostTimeoutMsg	Ukisugu1: malloc failed 1 | Ukisugu1: message post timed out
+87	1	65536	scptUkinoru	0x8020D488	0x1e0	1	scptAnarize, memCallocField, fldWarnf, scptMsgPostRaw, scptTskAdd, scptHookAdd	gScpt, scptUkinoruMallocFailMsg, scptUkinoruPostTimeoutMsg	Ukinoru: malloc failed 1 | Ukinoru: message post timed out
+88	1	65536	scptUkitome	0x8020D2A8	0x1e0	1	scptAnarize, memCallocField, fldWarnf, scptMsgPostRaw, scptTskAdd, scptHookAdd	gScpt, scptUkitomeMallocFailMsg, scptUkitomePostTimeoutMsg	Ukitome: malloc failed 1 | Ukitome: message post timed out
+89	0	327680	scptMVF	0x801FB664	0x544	1	memCallocField, fldWarnf, scptAnarize, fldObjGetTaskByNo, sbGeffWpFillGround, sbGeffPathBuildSpeed, memFreeField, scptHookFind, scptMsgPost, scptHookAdd, sbGeffPathFree	gScptMoveStrings, fldPlayerEnt, gScpt	scptMVF: malloc failed | scptMVF Node: malloc failed | scptMVF: message post time out
+90	0	327680	scptMVS	0x801FB120	0x544	1	memCallocField, fldWarnf, scptAnarize, fldObjGetTaskByNo, sbGeffWpFillGround, sbGeffPathBuild, memFreeField, scptHookFind, scptMsgPost, scptHookAdd, sbGeffPathFree	gScptMoveStrings, fldPlayerEnt, gScpt	scptMVS: malloc failed | scptMVS Node: malloc failed | scptMVS: message post time out
+91	1	65536	scptGndProbeMaskSet	0x8020D1C0	0xe8	1	scptAnarize, fldGndProbeMaskSet		
+92	1	65536	scptFogReqUseHit	0x801FFEF0	0xb4	1	scptAnarize, fldFogReqUseHit		
+93	1	65536	scptFogReqId	0x801FFE3C	0xb4	1	scptAnarize, fldFogReqId		
+94	1	65536	scptSightObjSet	0x801FFDB4	0x88	1	scptAnarize, fldSightObjSet		
+95	1	65536	scptCamNormalPosEx	0x80206424	0x1e8	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqEyePos, fldCamReqTgtOfs, fldCamReqHeight, fldCamReqYaw, fldCamReqBlend		
+96	1	65536	scptCamNormalOfsEx	0x8020623C	0x1e8	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqEyeOfs, fldCamReqTgtOfs, fldCamReqHeight, fldCamReqYaw, fldCamReqBlend		
+97	1	65536	scptChangeParts	0x80208A20	0x1e8	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptChangePartsMallocFailMsg, gScpt, scptChangePartsPostTimeoutMsg	scptChangeParts: malloc failed | ChangeParts: message post time out
+98	1	65536	scptTaskOn	0x801FFC20	0x194	1	memCallocField, scptAnarize, fldObjGetTaskByNo, scptMsgPost, scptTskAdd, scptHookAdd	gScpt	
+99	1	65536	scptTaskOff	0x801FFA60	0x1c0	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptTskAdd, scptHookAdd	gScpt, scptTaskOffMallocFailFmt, scptTaskOffPostTimeoutMsg	TaskOff: malloc failed %d | TaskOff: message post time out
+100	0	65536	TextChange	0x80208C08	0x194	1	scptAnarize, memCallocField, fldWarnf, scptMsgPost, scptHookAdd	scptTextChangeMallocFailMsg, gScpt, scptTextChangePostTimeoutMsg	TextChabne: malloc failed | TextChange: message post timed out
+101	1	65536	scptSeStop	0x801F984C	0x9c	1	scptAnarize, sndStop		
+102	1	65536	scptSndStop	0x801F9668	0xa0	1	scptAnarize, sndStop		
+103	1	65536	scptSeStopAll	0x801F9614	0x54	1	sndSeStopAllAlt		
+104	1	4294836224	scptQuakeStart	0x801F9454	0x16c	1	scptAnarize, fldCamQuake1Fade, fldCamQuake0Fade, scptVibRequest	gScptQuakeState	
+105	1	4294836224	scptQuakeStop	0x801F934C	0x108	1	scptAnarize, fldCamQuake1Fade, fldCamQuake0Fade, scptVibRequest	gScptQuakeState	
+106	1	65536	scptParentOn	0x801F9120	0x22c	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptParentOnMallocFailMsg, gScpt, scptParentOnPostTimeoutMsgs	scptParentOn: malloc failed | scptParentOn: message post time out
+107	1	65536	scptParentOff	0x801F8F7C	0x1a4	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptParentOffMallocFailMsg, gScpt, scptParentOffPostTimeoutMsg	scptParentOff: malloc failed | scptParentOff: message post time out
+108	1	327680	scptMVSF	0x801FABDC	0x544	1	memCallocField, fldWarnf, scptAnarize, fldObjGetTaskByNo, sbGeffWpFillGround, sbGeffPathBuildSpeed, memFreeField, scptHookFind, scptMsgPost, scptHookAdd, sbGeffPathFree	gScptMoveStrings, fldPlayerEnt, gScpt	scptMVSF: malloc failed | scptMVSF Node: malloc failed | scptMVSF: message post time out
+109	1	65536	scptFogSetPlanes	0x80200FC4	0x264	1	scptAnarize, fldFogSetPlanes, fldFogFadeColor, fldFogFadeRange, fldFogEnable		
+110	1	65536	scptObjUnload	0x801FF0F8	0x44	1	fldObjUnloadPath		
+111	1	4294836224	scptCamMapObj	0x802060D4	0x168	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqObjAnim, fldCamReqObj2Anim		
+112	1	65536	scptEncountForce	0x801FF210	0x170	1	scptAnarize, fldEncountForce		
+113	0	65536	scptObjLoadWait	0x801FF05C	0x9c	1	fldObjCancelLoad		
+114	0	65536	scptGndNodePartSet	0x801FEF80	0xdc	1	scptAnarize, gndGetNodePart		
+115	0	65536	scptWarpToStart	0x801FEF48	0x38	1	fldWarpToStart		
+116	0	65536	scptSndEmitSpawn	0x801F9EA8	0x1b8	1	scptAnarize, sndEmitSpawn		
+117	0	65536	CWait	0x80208D9C	0x194	1	scptAnarize, memCallocField, fldWarnf, scptMsgPost, scptHookAdd	scptCWaitMallocFailMsg, gScpt, scptCWaitPostTimeoutMsg	CWait: malloc failed | CWait: message post timed out
+118	0	65536	scptFin	0x80209330	0x218	1	scptAnarize, scptFinBroadcast, memCallocField, fldWarnf, scptMsgPost, scptTskAdd, scptHookAdd	gScpt, scptFinMallocFailFmt, scptFinPostTimeoutMsg	fin: malloc failed %d | scptFin: message post time out
+119	0	65536	scptClF	0x80209028	0x210	1	scptAnarize, scptClFBroadcast, memCallocField, fldWarnf, scptMsgPost, scptTskAdd, scptHookAdd	gScpt, scptClFMallocFailFmt, scptClFPostTimeoutMsg	ClF: malloc failed %d | scptClF: message post time out
+120	0	131072	scptPlayMO3	0x801F8608	0x2cc	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptPlayMO3MallocFailMsg, gScpt, scptPlayMO3PostTimeoutMsgs	scptPlayMO3: malloc failed | PlayMO3: message post time out
+121	0	4294836224	scptMVCA	0x802034B0	0xb4c	1	scptCamSplineFree, memCallocField, fldWarnf, sysTan, vecOrbitPos, scptAnarize, pathMakeTangents, vecLookAngles, memFreeField, pathBezierEval	scptMVCAMallocFailMsg, fldCamView, gScpt	scptMVCA: malloc failed
+122	0	65536	scptCamAutoYaw	0x80205F14	0x1c0	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqDist, fldCamReqTgtOfs, fldCamReqEyeRot, fldCamReqBlend		
+123	0	4294836224	scptTrackUp	0x8020527C	0x220	1	scptAnarize, memCallocField, fldWarnf, vecRotate	gScpt, scptTrackUpMallocFailMsg, scptTrackUpVec	TrackUp: malloc failed
+124	0	4294836224	scptCamFovTo	0x80204E28	0xdc	1	scptAnarize, camFovEaseTo		
+125	0	4294836224	scptCamStop	0x8020731C	0x4c	1	scptTskDestructCam, scptCamSplineFree	gScpt	
+126	0	65536	scptMoveStop	0x80207554	0xdc	1	scptAnarize, scptTskDestructObj		
+127	0	65536	scptStopMO	0x80207630	0x108	1	scptAnarize, scptTskDestructObj, fldEntFromNo, sbGeffHasModel, sbGeffModel		
+128	0	131072	scptPlayMO2	0x801F8D0C	0x270	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptPlayMO2MallocFailMsg, gScpt, scptPlayMO2PostTimeoutMsg	scptPlayMO2: malloc failed | PlayMO2: message post time out
+129	0	65536	scptWWW	0x801F57F8	0xb8	1	scptAnarize, scptDelayAdd, fldWarnf	scptWWWNoEmptyMsg	scptWWW: No Empty LazyBuffer
+130	0	327680	scptMV2	0x801F88D4	0x438	1	memCallocField, fldWarnf, scptAnarize, fldObjGetTaskByNo, sbGeffWpFillGround, sbGeffPathBuildSpeed, memFreeField, scptHookFind, scptMsgPost, scptHookAdd, sbGeffPathFree	gScptMoveStrings, fldPlayerEnt, gScpt	scptMV2: malloc failed | scptMV2 Node: malloc failed | scptMV2: message post time out
+131	0	65536	scptLightAmbientPath	0x80200634	0x18c	1	scptAnarize, sysLightSetAmbient	gScpt, sysLights	
+132	0	65536	scptLightDirPath	0x80200460	0x1d4	1	scptAnarize, sysLightSetDir	gScpt, sysLights	
+133	0	65536	scptLightPointPath	0x802001F8	0x268	1	scptAnarize, sysLightSetPoint	gScpt, sysLights	
+134	0	131072	Proll	0x80209548	0x278	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptProllMallocFailMsg, gScpt, scptProllPostTimeoutMsg	Proll: malloc failed | Proll: message post timed out
+135	0	65536	scptEntListFlagSet	0x80201458	0x154	1	scptAnarize, fldEntFromNo		
+136	0	327680	Scale	0x80209B94	0x1e0	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptScaleMallocFailMsg, gScpt, scptScalePostTimeoutMsg	Scale: malloc failed | Scale: message post timed out
+137	0	65536	scptPlayerSwitch	0x80207C2C	0xa4	1	scptAnarize, fldPlayerSwitchReq		
+138	0	65536	scptSaveScreenOpen	0x801FED58	0x70	1	fldSaveScreenOpen	saveScreenReq	
+139	0	4294836224	scptMVCALP	0x80202DEC	0x6c4	1	scptCamSplineFree, memCallocField, fldWarnf, sysTan, vecOrbitPos, scptAnarize, pathMakeTangents	gScpt, scptMVCALPMallocFailMsg, fldCamView	scptMVCALP: malloc failed
+140	0	65536	scptFadeInGrey	0x801FE960	0x1a8	1	scptAnarize	gScpt	
+141	0	65536	scptFadeOutGrey	0x801FE7A0	0x1c0	1	scptAnarize	gGameFlags, gScpt	
+142	0	65536	scptFadeInColor	0x801FE560	0x240	1	scptAnarize	gScpt	
+143	0	65536	scptNop143	0x8020A72C	0x8	1			
+144	0	65536	scptPRINTMES	0x8020A734	0x204	1	scptAnarize, fldWarnf, memCallocField, strlen, scptMsgPostRaw, scptHookAdd	scptFinBroadcastTok, gScpt	scptPRINT MES: NO LABEL! | scptPRINT MES: malloc failed 1 | scptPRINT(MES): message post timed out
+145	0	65536	scptVarRand	0x801FE21C	0xf4	1	scptAnarize, rand	gScpt	
+146	0	65536	scptObjXformGet	0x801FE06C	0x1b0	1	scptAnarize, fldEntFromNo, sbGeffModel	gScpt	
+147	0	65536	scptSndEmitSpawnRange	0x801F9C18	0x290	1	scptAnarize, sndEmitSpawnRange		
+148	0	65536	scptLightMainPath	0x802007C0	0x204	1	scptAnarize, sysLightSetMain	gScpt, sysLights	
+149	0	65536	scptChildrenEnter	0x801FF604	0x110	1	scptAnarize, fldObjGetTaskByNo, fldEntFromNo, scptSendEnter		
+150	0	65536	scptChildrenRet	0x801FF470	0x194	1	scptAnarize, fldObjGetTaskByNo, memCallocField, memcpy, fldEntFromNo, scptSendRet, memFreeField		
+151	0	65536	scptEffDrawModeSet	0x801FF380	0xf0	1	scptAnarize, fldObjGetTaskByNo		
+152	0	65536	scptObjResetPose	0x8020CEB4	0x30c	1	scptAnarize, fldEntFromNo, sbGeffModel, hitObjUpdate		
+153	1	65536	scptVibPattern	0x801FD264	0x1e8	1	vibPadChannel, scptAnarize	gScpt	
+154	0	65536	scptTREASURE	0x8020C390	0x814	1	scptAnarize, fldEntFromNo, fldWarnf, ItemGetCount, sprintf, ItemGetRecord, scptSendPRINT, scptSendEnter, scptSendDefMO, scptSendPlayMO2, InventoryAddAuto, scptSendPlayMO, scptSendRollA, scptSendFace, scptSendRet	scptHakkenTextPool, gCharaWork, gGameFlags, gScpt, scptMsgBuf, fldAreaCur, fldCamView	OP TREASURE:No Task | %s gold
+155	0	65536	scptSELECTCHOSE	0x8020A338	0x24c	1	scptAnarize, fldWarnf, memCallocField, strlen, scptMsgPostRaw, scptHookAdd	scptFinBroadcastTok, gScpt	scptSELECT CHOSE: NO LABEL! | scptSELECT1: malloc failed | scptPRINT: message post timed out
+156	0	65536	scptPlayerRestorePos	0x801FED04	0x38	1	fldPlayerRestorePos		
+157	1	65536	scptPartyJoin	0x801FEC80	0x84	1	scptAnarize, fldPartyJoin		
+158	1	65536	scptPartyLeaveNoReturn	0x801FEBFC	0x84	1	scptAnarize, fldPartyLeaveNoReturn		
+159	0	4294836224	scptMVCA3	0x802023BC	0xa30	1	scptCamSplineFree, memCallocField, fldWarnf, scptAnarize, vecOrbitPos, pathMakeTangents, vecLookAngles, memFreeField, pathEase, pathBezierEval	scptMVCA3MallocFailMsg, gScpt	scptMVCA3: malloc failed
+160	0	65536	scptPlPlaceTilt	0x8020A168	0x160	1	scptAnarize, fldPlPlaceReqTilt		
+161	0	327680	scptMV3	0x801F8158	0x4b0	1	memCallocField, fldWarnf, scptAnarize, fldObjGetTaskByNo, sbGeffWpFillGround, sbGeffPathBuildSpeed, memFreeField, scptHookFind, scptMsgPost, scptHookAdd, sbGeffPathFree	gScptMoveStrings, fldPlayerEnt, gScpt	scptMV3 Node: malloc failed | scptMV3: message post time out
+162	1	65536	scptCamRail	0x80205E48	0xcc	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqBlend		
+163	1	65536	scptCamFraming	0x80205C24	0x224	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqSlotSpeed, fldCamReqTgtOfs, fldCamReqEyeRot, fldCamReqBlend		
+164	1	65536	scptHclr	0x8020184C	0x1ac	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptHclrMallocFailMsg, gScpt, scptHclrPostTimeoutMsg	HCLR: malloc failed | HCLR: message post timed out
+165	1	65536	scptSbScene	0x80215590	0x450	1	scptAnarize, SbScene		
+166	1	65536	scptSbShipPathBind	0x80215368	0xdc	1	scptAnarize, sbShipPathBind		
+167	1	65536	scptSbInputStart	0x802150BC	0x40	1	sbScptInputStart		
+168	1	65536	scptModelLightAuto	0x801FDF0C	0xac	1	scptAnarize, mdlLightLevelSet		
+169	1	65536	scptModelColorSet	0x801FDE70	0x9c	1	scptAnarize, mdlColorSet		
+170	1	65536	scptSbClockRun	0x8021507C	0x40	1	sbScptClockRun		
+171	1	65536	scptSbClockPause	0x8021503C	0x40	1	sbScptClockPause		
+172	1	65536	scptSbSceneTableStart	0x80214FAC	0x90	1	scptAnarize, sbSceneTableStart		
+173	1	65536	scptSbSceneTableEnd	0x80214F1C	0x90	1	scptAnarize, sbSceneTableEnd		
+174	1	65536	scptSbSetCurrentScene	0x80214E8C	0x90	1	scptAnarize, sbSetCurrentScene		
+175	0	65536	scptQuadBurst	0x801F5468	0x2a4	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd, memFreeField	scptBuildInfoStrs, gScpt	Malloc Failed : %s : %d | rdt_scriptact.c | Timeout Error : %d
+176	0	65536	PartsScale	0x80209974	0x220	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptPartsScaleMallocFailMsg, gScpt, scptPartsScalePostTimeoutMsg	PartsScale: malloc failed | PartsScale: message post timed out
+177	0	65536	scptGetHakken	0x8020DD1C	0xc68	1	fldObjGetTaskByNo, scptSendTaskOff, scptAnarize, scptCamFromField, memCallocField, scptCamSetPosAngDirect, fldEntFromNo, fldWarnf, scptSendTaskOn, scptSendCl, scptSePlayKeepHandle, sprintf, fldObjLoadPath, fldHakkenInit, scptTskIsOpRunning, sbGeffModel, sbGeffVerbWait, scptSlotFind, fldObjCancelLoad, scptHakkenCaptionDraw, sndStreamBusy, fldCamReqMode, fldCamReqSlot, fldCamReqBlend, (+8 more)	scptHakkenTextPool, gGameFlags, scptHakkenCrewIds, hakkenRecs, gameEventBlock, gScpt, jumptable_802F7914, padActivePort, padRecPtrs, padActionMask, fldAreaCur, fldPlayerEnt, scptMsgBuf	scptGetHakken(%d) actptr == NULL  | hakken%02d.mld
+178	1	65536	scptCamEntityEye	0x802049BC	0x22c	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqObj, fldCamReqEyeOfs, fldCamReqTgtOfs, fldCamReqEyePos, fldCamReqBlend		
+179	1	65536	scptCamNormalZoom	0x802058F8	0x144	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqEyeOfs, fldCamReqGroundZoom, fldCamReqBlend		
+180	0	65536	scptHSetTask	0x80201B6C	0x174	1	memCallocField, fldWarnf, scptAnarize, scptMsgPostRaw, scptHookAdd	scptHSetTaskMallocFailMsg, gScpt, scptHSetTaskPostTimeoutMsg	scptHSetTask: malloc failed | scptHtaskset: message post time out
+181	0	65536	scptBountyShopOpen	0x801FDDB0	0xc0	1	scptAnarize, BountyOpenShop	tasLayerSnd, bountyScreenOpen	
+182	0	65536	scptSTUB	0x801F60F0	0x30	9	fldWarnf	scptStubCodeErrMsg	scptSTUB: code error!
+183	1	65536	scptItemCountGet	0x801FDFB8	0xb4	1	scptAnarize, ItemGetCount	gScpt	
+184	1	65536	scptCamFixedAngle	0x802057E0	0x118	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqSlot, fldCamReqBlend		
+185	1	65536	scptSkyBgShow	0x8020BCF4	0xbc	1	scptAnarize, menuSky2SetCommand, menuSky1SetCommand		
+186	1	65536	scptSkyBgHide	0x8020BC38	0xbc	1	scptAnarize, menuSky2SetCommand, menuSky1SetCommand		
+187	1	65536	scptSky3Show	0x8020BB8C	0xac	1	scptAnarize, menuSky3SetCommand		
+188	1	65536	scptSky3Hide	0x8020BAE0	0xac	1	scptAnarize, menuSky3SetCommand		
+189	0	65536	scptSTUB	0x801F60F0	0x30	9	fldWarnf	scptStubCodeErrMsg	scptSTUB: code error!
+190	1	65536	scptMapDefMO	0x802097C0	0x1b4	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptMapDefMOMallocFailMsg, gScpt, scptMapDefMOPostTimeoutMsg	scptMapDefMO: malloc failed | scptMapDefMO: message post time out
+191	1	65536	scptSbGetInfo	0x80214DFC	0x90	1	scptAnarize, sbGetInfo		
+192	1	65536	scptSbNop192	0x80214D6C	0x90	1	scptAnarize, scptSbNop192Stub		
+193	1	65536	scptSbNop193	0x80214CDC	0x90	1	scptAnarize, scptSbNop193Stub		
+194	1	65536	scptSbNop194	0x80214C04	0xd8	1	scptAnarize, scptSbNop194Stub		
+195	0	65536	scptKeyWait	0x801FDAB8	0x1b8	1	memCallocField, fldWarnf, scptAnarize	scptKeyWaitMallocFailMsg, padRecPtrs	scptKeyWait: malloc failed
+196	1	65536	scptCamResume	0x80207368	0x4c	1	fldCamResume		
+197	1	65536	scptSbCamPathSet	0x8021528C	0xdc	1	scptAnarize, sbCamPathSet		
+198	1	65536	SetShadow	0x80209ED8	0x170	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptScaleMallocFailMsg, gScpt, scptSetShadowPostTimeoutMsgs	Scale: malloc failed | SetShadow: message post timed out
+199	1	65536	ReSetShadow	0x80209D74	0x164	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptReSetShadowMallocFailMsg, gScpt, scptReSetShadowPostTimeoutMsg	ReSetShadow: malloc failed | ReSetShadow: message post timed out
+200	0	65536	scptSTUB	0x801F60F0	0x30	9	fldWarnf	scptStubCodeErrMsg	scptSTUB: code error!
+201	1	65536	scptPartyFullHeal	0x801FD9B0	0xc0	1		gGameFlags, gCharaWork	
+202	1	65536	scptPartyFullMp	0x801FD8F0	0xc0	1		gGameFlags, gCharaWork	
+203	0	65536	scptSndEmitStop	0x801F98E8	0xa0	1	scptAnarize, sndEmitStopId		
+204	1	65536	scptSbNop204	0x80214B28	0xdc	1	scptAnarize, scptSbNop204Stub		
+205	1	65536	scptSbNop205	0x80214AA0	0x88	1	scptAnarize, scptSbNop205Stub		
+206	1	65536	scptSbClockSave	0x80214A60	0x40	1	sbScptClockToVar		
+207	1	65536	scptSetVolume	0x8020BDB0	0x138	1	scptAnarize, sndApplyVolume		
+208	1	65536	scptSbCamResume	0x80214A20	0x40	1	sbScptCamAnimOn		
+209	1	65536	scptSbCamSuspend	0x802149E0	0x40	1	sbScptCamAnimOff		
+210	1	65536	scptSbWarpEnter	0x80214994	0x4c	1	sbScptBattleStart		
+211	1	65536	scptSbWarpReturn	0x80214954	0x40	1	sbScptBattleReturn		
+212	1	65536	scptSbCommandEnemy	0x802150FC	0x190	1	scptAnarize, SbCommandEnemy		
+213	1	65536	scptSbBTSetArea	0x80215444	0x14c	1	scptAnarize, sbBTSetArea		
+214	0	65536	scptWarpReset	0x80207428	0x88	1	fldWarpToNoRestore, scptSetEntryCode	fldLeaving	
+215	1	65536	scptStreamPlay	0x801FEE54	0x94	1	scptAnarize, sndStreamPlayFile		
+216	1	65536	scptStreamStart	0x801FEDD0	0x84	1	scptAnarize, sndStreamRearm		
+217	1	65536	scptSonarCommand	0x8020B9EC	0xf4	1	scptAnarize, sonarCommand		
+218	1	65536	scptCrewJoin	0x8020B94C	0xa0	1	scptAnarize, crewJoin		
+219	1	65536	scptSkyMapConvert	0x801FD850	0xa0	1	scptAnarize, skyMapConvert		
+220	1	65536	scptParentOnD	0x801FD668	0x1e8	1	scptAnarize, fldObjGetTaskByNo, fldWarnf, sbGeffMotionArm	scptParentOnDNoTaskFmt	scptParentOnD: task nothing #%d
+221	1	65536	scptParentOffD	0x801FD584	0xe4	1	scptAnarize, fldObjGetTaskByNo, fldWarnf, sbGeffMotionRun	scptParentOffDNoTaskFmt	scptParentOffD: task nothing #%d
+222	1	65536	scptShipInstall	0x8020B8AC	0xa0	1	scptAnarize, shipInstall		
+223	1	65536	scptSbCamNoTblSet	0x80214270	0x698	1	scptAnarize, sbCamNoTblSetCur		
+224	1	65536	scptSbCamBaseSet	0x80213FE8	0x288	1	scptAnarize, sbCamBaseSetCur		
+225	1	65536	scptSbScenePathsSet	0x80213DD0	0x218	1	scptAnarize, sbScenePathsSet		
+226	1	65536	scptSbInputSetArea	0x80213920	0xd8	1	scptAnarize, sbScptInputSetArea		
+227	1	65536	scptPartyLeave	0x801FEB78	0x84	1	scptAnarize, fldPartyLeave		
+228	1	65536	scptPartySwapSaved	0x801FEB40	0x38	1	PartySwapSavedBlock		
+229	1	65536	scptPartyMergeSaved	0x801FEB08	0x38	1	PartyMergeSavedBlock		
+230	1	65536	scptCamFollow	0x80205A3C	0x1e8	1	scptCamSplineFree, scptAnarize, fldCamReqMode, fldCamReqEyeOfs, fldCamReqTgtOfs, fldCamReqHeight, fldCamReqYaw, fldCamReqBlend		
+231	0	65536	scptBountyGuildOpen	0x801FDCDC	0xd4	1	scptAnarize, scptGetProgress, BountyOpenGuild	tasLayerSnd, bountyScreenOpen	
+232	1	65536	scptSbCamAutoSet	0x802139F8	0x3d8	1	scptAnarize, sbCamAutoSetCur		
+233	0	65536	scptChamGet	0x8020CBA4	0x310	1	scptAnarize, scptSePlayKeepHandle, scptSendEnter, scptSendRollA, scptSendFace, scptSendPlayMO, fldEntFromNo, ItemGetRecord, sprintf, scptSendPRINT, InventoryAddAuto	gGameFlags, fldCamView, scptChamGetCode, scptChamGetReceivedFmt, scptMsgBuf, gScpt	
+234	0	65536	scptNop	0x801FED3C	0x1c	1			
+235	1	65536	scptKmapChange	0x8020B80C	0xa0	1	scptAnarize, fldKmapChange		
+236	1	65536	scptKmapSetMark	0x8020B670	0x19c	1	scptAnarize, fldKmapSetMark		
+237	0	65536	scptWarpRequest	0x801FD54C	0x38	1	fldWarpRequest		
+238	0	65536	scptShipWarpA099	0x802074B0	0xa4	1	scptAnarize, fldShipWarpA099		
+239	1	65536	scptVibFadeOut	0x801FD1D0	0x94	1	scptAnarize	gScpt	
+240	1	65536	scptScreenWave	0x801F7D2C	0x26c	1	scptAnarize, effWaveStart, effScreenFxStart		
+241	1	65536	scptEffRenderInit	0x801F7CD8	0x54	1	effRenderInit		
+242	1	65536	scptSkillToFlag	0x801FCFF0	0x1e0	1	scptAnarize, CharaHasSkill	gGameFlags, gCharaWork	
+243	0	65536	scptSndEmitSpawnKind	0x801F9988	0x290	1	scptAnarize, sndEmitSpawnKind		
+244	0	65536	scptTreasureFlag	0x8020BEE8	0x4a8	1	scptAnarize, ItemGetCount, sprintf, scptSendDefMO, scptSendPlayMO2, ItemGetRecord, scptSendPRINT, InventoryAddAuto, scptSendRollA, scptSendFace, scptSendPlayMO	scptHakkenTextPool, gCharaWork, gGameFlags, gScpt, scptMsgBuf, fldCamView	%s gold
+245	1	65536	scptTaskOnNoWait	0x801FF8D4	0x18c	1	memCallocField, scptAnarize, scptMsgPost, scptTskAdd, scptHookAdd	gScpt	
+246	1	65536	scptTaskOffNoWait	0x801FF714	0x1c0	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptTskAdd, scptHookAdd	gScpt, scptTaskOffMallocFailFmt, scptTaskOffPostTimeoutMsg	TaskOff: malloc failed %d | TaskOff: message post time out
+247	0	65536	scptSndStopAll	0x801F95C0	0x54	1	sndStopAll		
+248	0	65536	scptSndBankLoadPost	0x801F7C18	0xc0	1	strlen, memCallocField, strcpy, strcat, sndBankLoadPostNoBuf, memFreeField	scptSoundDirPtr, scptMltExt	.mlt
+249	1	65536	scptNormalFace	0x80208424	0x1a8	1	memCallocField, fldWarnf, scptAnarize, scptMsgPost, scptHookAdd	scptNormalFaceMallocFailMsg, gScpt, scptNormalFacePostTimeoutMsg	scptNormalFace: malloc failed | scptNormalFace: message post time out
+250	0	65536	scptSndBankLoadWait	0x801F7B14	0x104	1	strlen, memCallocField, strcpy, strcat, sndLoadIdle, memFreeField	scptSoundDirPtr, scptMltExt	.mlt
+251	1	65536	scptLightDirFlicker	0x8020014C	0xac	1	scptAnarize	gScpt	
+252	1	65536	scptLightAmbientFlicker	0x802000A0	0xac	1	scptAnarize	gScpt	
+253	1	65536	scptLightPointFlicker	0x801FFFA4	0xfc	1	scptAnarize	gScpt	
+254	1	65536	scptSbCmdScreenOpen	0x802138E0	0x40	1	sbCmdScreenOpen		
+255	1	65536	scptSbInputFxRelease	0x802138A0	0x40	1	sbPlayerInputFxRelease		
+256	0	65536	scptNopArg	0x801FDC70	0x6c	1	scptAnarize		
+257	1	65536	scptSbWarpTo	0x80214908	0x4c	1	sbScptWarpTo		
+258	1	65536	scptObjDestroy	0x801FD44C	0x100	1	scptAnarize, fldObjGetTaskByNo		
+259	0	65536	scptSenninRating	0x8020B4AC	0x1c4	1	scptAnarize, scptSenninCaption, memCallocField, fldWarnf, scptMsgPostRaw, scptHookAdd, memFreeField	gScpt, scptSenninPrintFailMsgs, scptSenninPostTimeoutMsgs	scptPRINT: malloc failed 1 | scptSENNIN: message post timed out
+260	0	65536	scptShipFullHeal	0x801FDA70	0x48	1		gPartyStatBlock, gCharaWork	
+261	0	65536	scptSENNIN	0x8020AE04	0x188	1	scptSenninCaption, memCallocField, fldWarnf, scptMsgPostRaw, scptHookAdd, memFreeField	gScpt, scptSenninPrintFailMsgs, scptSenninPostTimeoutMsgs	scptPRINT: malloc failed 1 | scptSENNIN: message post timed out
+262	0	65536	scptFadeOutColor	0x801FE310	0x250	1	scptAnarize	gScpt	
+263	0	65536	scptSndStreamVerb	0x802137D0	0xd0	1	scptAnarize, sndStreamVerb		
+264	0	327680	scptSetXform	0x801F7F98	0x1c0	1	memCallocField, scptAnarize, scptMsgPost, scptHookAdd	gScpt	
+265	0	65536	scptPrintFameList	0x8020AAA8	0x35c	1	memCallocField, scptAnarize, fldWarnf, memAlloc, strlen, fldLnTestLoad, scptMsgPostRaw, fldLnTestDraw, scptFameListDraw, scptHookAdd, fldLnTestFree, memFree	scptHakkenTextPool, scptFameListSlot, gScpt, scptFameListMsg, scptFameTbl	scptPRINT: malloc failed 1 | scptPRINT(MES): message post timed out | Mighty Cannon Vigoro

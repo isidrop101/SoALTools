@@ -1,0 +1,120 @@
+chest	flag	contents	item_id	count	area	stage	variants	area_jp	x	y	z	obj_id	also
+0	2048	Sacri Crystal x3	240	3	Pirate Isle	002	abc	空賊島	-27	0	208	4900	a019b
+1	2049	Sacri Crystal x3	240	3	Pirate Isle	002	abc	空賊島	-64	363	-103	4901	
+2	2050	Magic Droplet x2	244	2	Pirate Isle	002	abc	空賊島	386	144	-114	4902	
+3	2051	150 gold		150	Pirate Isle	002	de	空賊島地下港	297	96	157	4100	
+4	2052	Moonberry x1	258	1	Pirate Isle	002	de	空賊島地下港	225	256	-295	4101	
+5	2053	200 gold		200	Sailors' Island	004	a	船乗り島	-30	66	71	4600	
+6	2054	Repair Kit x3	490	3	Sailors' Island	004	a	船乗り島	209	32	-146	4610	
+7	2055	Sacres Crystal x2	241	2	Valua Lower City	005	a	バルア下級都市(町側)	-149	22	61	4200	
+8	2056	Moonberry x1	258	1	Valua Lower City	005	b	バルア下級都市(倉庫街)	-66	-95	94	4200	
+9	2057	Magic Droplet x3	244	3	Maramba	008	a	マランバ(町)	-120	32	178	4600	
+10	2058	Slipara Box x1	281	1	Maramba	008	a	マランバ(町)	-50	32	-120	4601	
+11	2059	300 gold		300	Maramba	008	a	マランバ(町)	525	48	698	4602	
+12	2060	Moonberry x1	258	1	Maramba	008	a	マランバ(町)	302	0	-95	4603	
+13	2061	Nasr Combat Mail x1	122	1	Maramba	008	a	マランバ(町)	92	2	147	4606	
+14	2062	Gem of Fluidity x1	184	1	Maramba	008	a	マランバ(町)	660	-64	48	4604	
+15	2063	Excavation Arm x1	55	1	Maramba	008	a	マランバ(町)	335	-64	48	4605	
+16	2064	Moonberry x1	258	1	Horteka	010	a	ホルテカ(町)	-338	176	-20	4019	
+17	2065	Sacri Box x1	275	1	Horteka	010	a	ホルテカ(町)	-884	-54	-52	4020	
+18	2066	Paranta Seed x1	260	1	Horteka	010	a	ホルテカ(町)	-324	96	608	4021	
+19	2067	Sacri Crystal x25	240	25	Horteka	010	b	ホルテカ(サンチーム船)	-54	30	-26	4002	
+20	2068	Sylph Seed x1	264	1	Nasr (Nasrad)	013	c	ナスラード(港部分～町の端)	-156	72	-485	4900	
+21	2069	Moonberry x1	258	1	Nasr (Nasrad)	013	e	ナスラード(町部分A)	230	0	-416	4900	
+22	2070	1827 gold		1827	Crescent Isle (base)	017	a	本拠地(港)	184	-32	-424	4950	
+23	2071	Moonberry x1	258	1	Crescent Isle (base)	017	a	本拠地(港)	24	-32	-501	4951	
+24	2072	Moonberry x1	258	1	Esperanza	018	a	エスペランザ(街)	229	33	-91	4402	
+25	2073	Valuan Uniform x3	87	3	Esperanza	018	a	エスペランザ(街)	138	43	36	4401	
+26	2074	2248 gold		2248	Esperanza	018	b	エスペランザ(港)	-371	-12	-104	4400	
+27	2075	Moonberry x1	258	1	Yafutoma	019	b	ヤフトマーの街(町１)	-365	-2	-118	4400	
+28	2076	3000 gold		3000	Yafutoma	019	b	ヤフトマーの街(町１)	-84	0	-19	4401	
+29	2077	Silver Armor x1	131	1	Great Silver Temple?	028	b	銀の大神殿2	0	-578	145	4300	
+30	2078	Moonberry x1	258	1	Great Silver Temple?	028	b	銀の大神殿2	-12	-264	0	4301	
+31	2079	Moonberry x1	258	1	Great Silver Temple?	028	b	銀の大神殿2	-208	304	120	4302	
+32	2080	Silver Armor x1	131	1	Great Silver Temple?	028	b	銀の大神殿2	32	300	-144	4303	
+33	2081	Moonberry x1	258	1	Delphinus	034	adg	デルフィナス通常状態１	56	32	-56	4006	a035dg
+34	2082	Sacri Crystal x1	240	1	Valuan Battleship	101	b	バルア戦艦(戦艦内)	-40	16	-125	4113	
+35	2083	Sacri Crystal x2	240	2	Valuan Battleship	101	b	バルア戦艦(戦艦内)	78	16	195	4112	
+36	2084	50 gold		50	Valuan Battleship	101	b	バルア戦艦(戦艦内)	78	64	540	4110	
+37	2085	Magic Droplet x2	244	2	Valuan Battleship	101	b	バルア戦艦(戦艦内)	-45	64	100	4111	
+38	2086	Sacri Crystal x2	240	2	Shrine Island	103	a	神殿島上陸地点	177	56	32	4900	a131a
+39	2087	Moonberry x1	258	1	Shrine Island	103	c	神殿島神殿内部(水位中)	122	-96	-289	4900	
+40	2088	Sacres Crystal x2	241	2	Shrine Island	103	b	神殿島神殿内部(水位高)	-96	32	150	4900	
+41	2089	Pyri Box x1	267	1	Catacombs / execution grounds	106	a	カタコンベと処刑場(下水道１)	-480	-32	1657	4000	
+42	2090	Heavy Armor x1	125	1	Catacombs / execution grounds	106	a	カタコンベと処刑場(下水道１)	-928	-32	2585	4001	
+43	2091	Curia Crystal x3	249	3	Catacombs / execution grounds	106	a	カタコンベと処刑場(下水道１)	-480	-32	1737	4002	
+44	2092	Assassin Blade x1	4	1	Catacombs / execution grounds	106	a	カタコンベと処刑場(下水道１)	-848	-32	2585	4003	
+45	2093	527 gold		527	Temple of Pyrynn	109	b	ピュラミス神殿(神殿内部１)	1744	200	-593	4600	
+46	2094	Ancient Robe x1	126	1	Temple of Pyrynn	109	b	ピュラミス神殿(神殿内部１)	2681	65	-270	4610	
+47	2095	Sacres Crystal x3	241	3	Temple of Pyrynn	109	c	ピュラミス神殿(神殿内部2)	162	0	-210	4630	
+48	2096	Dancing Arc x1	25	1	Temple of Pyrynn	109	c	ピュラミス神殿(神殿内部2)	112	0	-350	4600	
+49	2097	774 gold		774	Temple of Pyrynn	109	c	ピュラミス神殿(神殿内部2)	-168	0	-370	4610	
+50	2098	Moonberry x1	258	1	Temple of Pyrynn	109	c	ピュラミス神殿(神殿内部2)	-291	-72	56	4620	a013f
+51	2099	Magic Droplet x5	244	5	Temple of Pyrynn	109	d	ピュラミス神殿(溶岩地帯)	37	128	-93	4021	
+52	2100	Rune of Ill Omen x1	283	1	Temple of Pyrynn	109	d	ピュラミス神殿(溶岩地帯)	-842	84	-424	4020	
+53	2101	800 gold		800	Moonstone Mine	111	c	月Ж石採掘場(本道)	368	208	-1328	4900	
+54	2102	De Loco Mail x1	127	1	Moonstone Mine	111	c	月Ж石採掘場(本道)	808	-48	-785	4901	
+55	2103	Moonberry x1	258	1	Moonstone Mine	111	c	月Ж石採掘場(本道)	724	80	-708	4902	
+56	2104	Zaal Seed x1	262	1	Moonstone Mine	111	c	月Ж石採掘場(本道)	184	80	-784	4903	
+57	2105	3"Blaster x1	411	1	Moonstone Mine	111	c	月Ж石採掘場(本道)	184	-48	-1144	4904	
+58	2106	De Loco Drill x1	54	1	Moonstone Mine	111	c	月Ж石採掘場(本道)	652	-176	-1004	4905	
+59	2107	Curia Crystal x4	249	4	Moonstone Mine	111	c	月Ж石採掘場(本道)	184	208	-1144	4906	
+60	2108	Glyph of Might x4	252	4	Moonstone Mine	111	d	月Ж石採掘場(釣り天井)	944	-144	-324	4900	
+61	2109	Healing Salve x2	254	2	Moonstone Mine	111	d	月Ж石採掘場(釣り天井)	688	-144	-228	4901	
+62	2110	Glyph of Speed x4	253	4	Moonstone Mine	111	d	月Ж石採掘場(釣り天井)	688	-144	-324	4902	
+63	2111	Ruin Arm x1	56	1	Rixis (ancient city)?	112	b	ドラド古代都市(古代都市)	-271	96	-436	4000	
+64	2112	Golden Mask x1	284	1	Rixis (ancient city)?	112	b	ドラド古代都市(古代都市)	-186	32	-385	4001	
+65	2113	Light Coat x1	136	1	Rixis (ancient city)?	112	b	ドラド古代都市(古代都市)	81	32	-385	4002	
+66	2114	Moonberry x1	258	1	Rixis (ancient city)?	112	b	ドラド古代都市(古代都市)	128	-32	-385	4003	
+67	2115	Icyl Seed x1	261	1	Rixis (ancient city)?	112	b	ドラド古代都市(古代都市)	-177	96	-545	4004	
+68	2116	1186 gold		1186	Rixis (ancient city)?	112	b	ドラド古代都市(古代都市)	-271	-32	-578	4005	
+69	2117	Sacrulen Crystal x2	243	2	Rixis (ancient city)?	112	b	ドラド古代都市(古代都市)	159	32	-137	4006	
+70	2118	Stonecutter x1	10	1	Rixis (ancient city)?	112	b	ドラド古代都市(古代都市)	-191	-64	220	4007	
+71	2119	Risan Crystal x3	250	3	Rixis (ancient city)?	112	b	ドラド古代都市(古代都市)	255	-96	359	4008	
+72	2120	Sacrulen Crystal x2	243	2	Daccat's Island	115	b	宝島(仕掛け部分)	120	152	764	4500	
+73	2121	Skywing x1	17	1	Daccat's Island	115	b	宝島(仕掛け部分)	-88	184	980	4501	
+74	2122	2001 gold		2001	Daccat's Island	115	b	宝島(仕掛け部分)	90	-120	772	4502	
+75	2123	Soul Crystal x1	247	1	Daccat's Island	115	b	宝島(仕掛け部分)	97	-152	1042	4503	
+76	2124	Daccat's Armor x1	128	1	Daccat's Island	115	b	宝島(仕掛け部分)	-56	-168	472	4504	
+77	2125	Magic Droplet x4	244	4	Daccat's Island	115	b	宝島(仕掛け部分)	-0	-72	520	4505	
+78	2126	Maiden's Armor x2	124	2	Daccat's Island	115	b	宝島(仕掛け部分)	-49	120	520	4506	
+79	2127	Magic Dew x1	245	1	Daccat's Island	115	b	宝島(仕掛け部分)	56	168	472	4507	
+80	2128	Moonberry x1	258	1	Daccat's Island	115	b	宝島(仕掛け部分)	-134	112	276	4508	
+81	2129	Moonberry x1	258	1	Daccat's Island	115	b	宝島(仕掛け部分)	-162	-149	310	4509	
+82	2130	Risan Crystal x2	250	2	Daccat's Island	115	b	宝島(仕掛け部分)	-24	-131	216	4510	
+83	2131	Electrum Box x1	274	1	Daccat's Island	115	b	宝島(仕掛け部分)	162	-159	371	4511	
+84	2132	Vidal Seed x1	265	1	Daccat's Island	115	b	宝島(仕掛け部分)	110	144	238	4512	
+85	2133	Unholy Dagger x1	248	1	Grand Fortress	116	e	ガルガンチュア要塞	144	160	128	4900	
+86	2134	Moonberry x1	258	1	Grand Fortress	116	e	ガルガンチュア要塞	144	64	-352	4901	
+87	2135	Windsong Orb x1	256	1	Mt. Kazai	121	b	フガク(ダンジョン内部)	352	-264	1512	4100	
+88	2136	Moonberry x1	258	1	Mt. Kazai	121	c	フガク(山頂湖)	-408	0	-324	4000	
+89	2137	Dream Cutlass x1	11	1	Sargasso	122	a	サルガッソー	-6605	329	7506	4600	
+90	2138	Magus Seed x1	266	1	Sargasso	122	a	サルガッソー	-7302	-144	7236	4601	
+91	2139	Moss Armor x1	129	1	Sargasso	122	a	サルガッソー	-7820	368	6967	4602	
+92	2140	Moonberry x1	258	1	Sargasso	122	a	サルガッソー	-7556	125	13179	4603	
+93	2141	Chalice of Blood x1	255	1	Sargasso	122	a	サルガッソー	-7355	278	14177	4604	
+94	2142	Aura of Valor x1	246	1	Sargasso	122	a	サルガッソー	-6785	-180	14388	4605	
+95	2143	2731 gold		2731	Sargasso	122	a	サルガッソー	-2215	196	238	4606	
+96	2144	Moonberry x1	258	1	Sargasso	122	b	サルガッソー(ロビンソン難破船)	0	0	0	4001	
+97	2145	Ice Splitter x1	19	1	Glacia	123	b	氷のダンジョン(氷の街)	0	-162	420	4150	
+98	2146	Winter Orb x1	257	1	Glacia	123	b	氷のダンジョン(氷の街)	576	-162	612	4151	
+99	2147	Frostblade x1	62	1	Glacia	123	b	氷のダンジョン(氷の街)	-192	42	420	4152	
+100	2148	Moonberry x1	258	1	Glacia	123	b	氷のダンジョン(氷の街)	-384	54	1500	4153	a013b
+101	2149	Moonberry x1	258	1	Glacia	123	b	氷のダンジョン(氷の街)	384	6	228	4154	
+102	2150	Magic Dew x2	245	2	Galcian's flagship	130	b	ガルシアン艦内部・1	-104	-320	524	4902	
+103	2151	4000 gold		4000	Dangral Island	126	b	ダングラール基地・基地中	344	-224	-647	4101	
+104	2152	Moonberry x1	258	1	Dangral Island	126	b	ダングラール基地・基地中	241	-224	-444	4102	
+105	2153	Sacrum Crystal x2	242	2	Dangral Island	126	b	ダングラール基地・基地中	240	-224	-644	4103	
+106	2154	X Cannon x1	409	1	Galcian's flagship	130	b	ガルシアン艦内部・1	104	-320	523	4903	
+107	2155	Imperial Blade x1	60	1	Dangral Island	126	b	ダングラール基地・基地中	144	-224	-443	4105	
+108	2156	Sacrulen Crystal x3	243	3	Galcian's flagship	130	b	ガルシアン艦内部・1	526	-320	-104	4900	
+109	2157	Moonberry x1	258	1	Galcian's flagship	130	b	ガルシアン艦内部・1	447	-320	299	4901	
+110	2158	Orb of Serenity x1	293	1	Soltis (final dungeon)	131	e	ラストダンジョン(内部３)	0	104	334	4033	
+111	2159	Moonberry x1	258	1	Soltis (final dungeon)	131	e	ラストダンジョン(内部３)	0	296	-308	4030	
+112	2160	Moonberry x1	258	1	Soltis (final dungeon)	131	e	ラストダンジョン(内部３)	0	392	-296	4031	
+113	2161	Dexus Seed x1	263	1	Yellow Moon Temple?	125	a	黄の神殿(ダンジョンフィールド部分)	5943	-235	-4970	4000	
+114	2162	Moonberry x1	258	1	Yellow Moon Temple?	125	a	黄の神殿(ダンジョンフィールド部分)	-4552	-242	-8047	4001	
+115	2163	Sacri Crystal x4	240	4	Catacombs / execution grounds	106	c	カタコンベと処刑場(下水道２)	-1048	-80	3648	4000	
+116	2164	Magic Droplet x4	244	4	Catacombs / execution grounds	106	c	カタコンベと処刑場(下水道２)	-1014	-80	3648	4001	
+117	2165	Sacrulen Crystal x4	243	4	Yafutoma	019	d	ヤフトマーの街(王宮)	546	0	-344	4400	
+118	2166	Sacrum Crystal x3	242	3	Sargasso	122	a	サルガッソー	-2742	-587	388	4607	

@@ -1,0 +1,41 @@
+index	address   	name            	ship_mask	category	element	attack	hit  	limit	sp_cost	bonus_type	+0x1B	bonus_value	price	sell_rate_pct	sort_key_b	sort_key_a	+0x23
+0    	0x802D7E4C	Main Cannon     	48       	0       	6      	35    	80   	0    	4      	-1        	0    	0          	450  	50           	0         	26        	0
+1    	0x802D7E70	Standard Cannon 	48       	0       	6      	40    	83   	0    	4      	-1        	0    	0          	1000 	50           	1         	35        	0
+2    	0x802D7E94	Heavy Cannon    	48       	0       	6      	45    	85   	0    	5      	-1        	0    	0          	1900 	50           	2         	21        	0
+3    	0x802D7EB8	G-Type Cannon   	48       	0       	6      	50    	85   	0    	5      	-1        	0    	0          	3000 	70           	3         	18        	0
+4    	0x802D7EDC	B-Type Cannon   	48       	0       	6      	75    	90   	0    	6      	-1        	0    	0          	4000 	50           	4         	13        	0
+5    	0x802D7F00	Prototype Cannon	14       	0       	6      	100   	85   	0    	6      	-1        	0    	0          	5000 	50           	5         	31        	0
+6    	0x802D7F24	Advanced Cannon 	14       	0       	6      	150   	90   	0    	7      	-1        	0    	0          	5500 	50           	6         	10        	0
+7    	0x802D7F48	Yamato Spirit   	14       	0       	6      	250   	90   	0    	8      	-1        	0    	0          	6700 	70           	7         	39        	0
+8    	0x802D7F6C	Ancient Cannon  	14       	0       	6      	300   	95   	0    	9      	-1        	0    	0          	8500 	50           	8         	11        	0
+9    	0x802D7F90	X Cannon        	14       	0       	6      	400   	97   	0    	10     	-1        	0    	0          	11000	50           	9         	38        	0
+10   	0x802D7FB4	3"Cannon        	48       	1       	6      	70    	80   	1    	2      	-1        	0    	0          	700  	50           	10        	6         	0
+11   	0x802D7FD8	3"Blaster       	48       	1       	6      	80    	83   	1    	2      	-1        	0    	0          	1015 	50           	11        	5         	0
+12   	0x802D7FFC	5"Cannon        	48       	1       	6      	90    	80   	1    	3      	-1        	0    	0          	1330 	50           	12        	8         	0
+13   	0x802D8020	8"Cannon        	48       	1       	6      	100   	82   	2    	3      	-1        	0    	0          	2100 	50           	13        	9         	0
+14   	0x802D8044	12"Cannon       	14       	1       	6      	170   	77   	2    	4      	-1        	0    	0          	3500 	50           	14        	3         	0
+15   	0x802D8068	10"Cannon       	14       	1       	6      	200   	82   	3    	4      	-1        	0    	0          	3640 	50           	15        	0         	0
+16   	0x802D808C	10"Cannon Coil  	14       	1       	6      	220   	89   	3    	4      	-1        	0    	0          	3710 	50           	16        	1         	0
+17   	0x802D80B0	12"Blaster      	14       	1       	6      	250   	85   	2    	5      	-1        	0    	0          	3850 	50           	17        	2         	0
+18   	0x802D80D4	3'Cannon        	14       	1       	6      	280   	87   	3    	6      	-1        	0    	0          	4690 	50           	18        	4         	0
+19   	0x802D80F8	5'Cannon        	14       	1       	6      	330   	90   	2    	6      	-1        	0    	0          	5110 	50           	19        	7         	0
+20   	0x802D811C	Light Torpedo   	48       	2       	6      	120   	60   	2    	3      	-1        	0    	0          	1520 	50           	20        	25        	0
+21   	0x802D8140	Guided Torpedo  	48       	2       	6      	120   	70   	2    	2      	-1        	0    	0          	1760 	50           	21        	19        	0
+22   	0x802D8164	Shock Torpedo   	48       	2       	6      	160   	55   	2    	3      	-1        	0    	0          	2000 	50           	22        	34        	0
+23   	0x802D8188	Hunter Torpedo  	48       	2       	0      	160   	60   	3    	3      	-1        	0    	0          	2240 	50           	23        	23        	0
+24   	0x802D81AC	Valuan Torpedo  	14       	2       	6      	220   	60   	2    	3      	-1        	0    	0          	2400 	50           	24        	36        	0
+25   	0x802D81D0	Heavy Torpedo   	14       	2       	6      	250   	50   	3    	4      	-1        	0    	0          	4400 	50           	25        	22        	0
+26   	0x802D81F4	Serpent Torpedo 	14       	2       	6      	300   	65   	2    	4      	-1        	0    	0          	5360 	50           	26        	33        	0
+27   	0x802D8218	Flash Torpedo   	14       	2       	6      	350   	70   	3    	5      	-1        	0    	0          	6320 	50           	27        	17        	0
+28   	0x802D823C	Arcwhale Torpedo	14       	2       	6      	400   	70   	3    	6      	-1        	0    	0          	6800 	50           	28        	12        	0
+29   	0x802D8260	Dragon Torpedo  	14       	2       	6      	450   	60   	2    	7      	-1        	0    	0          	8800 	50           	29        	15        	0
+30   	0x802D8284	Harpoon Cannon  	32       	3       	6      	350   	65535	0    	15     	-1        	0    	0          	0    	0            	30        	20        	0
+31   	0x802D82A8	MoonStone Cannon	14       	3       	6      	800   	65535	0    	20     	-1        	0    	0          	0    	0            	31        	30        	0
+32   	0x802D82CC	Moon Cannon     	62       	0       	6      	500   	99   	0    	9      	-1        	0    	0          	1000 	100          	32        	27        	0
+33   	0x802D82F0	Moon Gun        	62       	1       	6      	400   	99   	3    	5      	-1        	0    	0          	1000 	100          	33        	28        	0
+34   	0x802D8314	Moon Torpedo    	62       	2       	6      	600   	75   	3    	3      	-1        	0    	0          	1000 	100          	34        	29        	0
+35   	0x802D8338	Pyril Cannon    	14       	0       	1      	200   	120  	0    	6      	-1        	0    	0          	13200	50           	35        	32        	0
+36   	0x802D835C	Wevl Cannon     	14       	1       	3      	180   	120  	3    	4      	-1        	0    	0          	10200	50           	36        	37        	0
+37   	0x802D8380	Electril Torpedo	14       	2       	4      	500   	50   	3    	2      	-1        	0    	0          	1000 	50           	37        	16        	0
+38   	0x802D83A4	Crystil Cannon  	14       	0       	2      	550   	60   	0    	4      	-1        	0    	0          	1000 	50           	38        	14        	0
+39   	0x802D83C8	Kazai Gun       	48       	1       	3      	50    	99   	2    	5      	-1        	0    	0          	1000 	50           	39        	24        	0

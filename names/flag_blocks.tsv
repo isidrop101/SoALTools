@@ -1,0 +1,29 @@
+lo	hi	block	group	status	evidence
+0	579	Story, parts A-L (50 per part; L = 550-579)	story	proven	event-id letter of every setting script (scriptflags.py zones) + the debug jump script ME355A sets exactly these blocks; 400 is a side-quest flag inside part I
+580	649	Side quests (q-events)	story	likely	581-599 are set only by side-quest q-events, 580 by the same script me260a; q-events set 600-606; mid-game saves have 580-596 set long before part L
+650	1023	(free: 2 script-only bits 1009/1010)	unused	likely	scripts touch 8 bits in 600-1023; no save sets anything above 604
+1024	1038	System and party (met 1026-1031, in party 1032-1037)	system	proven	party bits 1026-1037 (PartyAddMemberDefaultEquip); 1024/1025 scene + alarm
+1039	1060	Crew joined (22: 1039 + n)	collectible	proven	crewJoin (crew_flags.c) 0x40F + n; names gCrewTable; tables/crew.tsv; in the running game, hired Pow = 1057
+1061	1082	Crew active (one per post: n and n^1 share it)	collectible	proven	crewActivate 0x425 + n; in the running game, Pow active = 1079
+1083	1150	System, cutscene state, small per-area groups	system	proven	1087 script running (code), 1094 cutscene; script-used bits
+1151	1279	(free)	unused	likely	no script and no save touches them
+1280	1311	Places reached (one bit per location)	places	likely	per-place array: each bit set by one map's script (1280 Pirate Isle arrival); the debug jump sets 1280-1307
+1312	1479	World map explored: 12 x 14 grid	worldgrid	proven	fld_map_world.c: land[i][j] = flag 0x520 + (11-i)*14 + (13-j); in the running game, (sailing) lit a diagonal trail of cells; all 168 set at the end of the game
+1480	1535	World map (me099 scripts)	world	likely	55 script-used bits, all set in me099a (hak_mfune etc.)
+1536	1855	Dungeon / town progress (one small group per area)	places	likely	230 script-used bits, each group written by one area (flag_zones.tsv: 1553-1557 battleship, 1616-1640 Crescent Isle ...)
+1856	1950	Area-local scratch (reused per area, cleared on leaving)	scratch	likely	74 script-used bits shared by several areas (flag_zones.tsv 'shared'); seen cleared at zone changes in play
+1951	2047	Area progress, more (script-only)	places	candidate	12 script-used bits, never seen set in a save
+2048	2431	Chests (0x800 + chest number)	chests	proven	fldAct_treasure (src/game/field/actor/fld_act_treasure.c); tables/chests.tsv
+2432	2524	(free)	unused	likely	no script and no save touches them
+2525	2559	Places, second array (stage-number order)	places	candidate	per-place array, many bits only tested by scripts (written by code?)
+2560	2596	Chams (0xA00 + cham number)	collectible	proven	scptChamGet (opcode 233, scpteve.c): flag 0xA00 + n; tables/chams.tsv (tools/gamedata/collectibles.py)
+2597	2759	(free)	unused	likely	no script and no save touches them
+2760	2799	Misc progress (world map, side quests?)	world	candidate	script-used bits 2761-2778; saves set 2760-2774
+2800	2823	Moonfish caught (24)	collectible	proven	fldAct_moonfish (fld_act_moonfish.c): the moonfish placement record's flag (args + 0x3C); tables/moonfish.tsv
+2824	2899	Misc progress (late world map / side quests?)	world	candidate	script-used bits 2824-2860; saves set 2826, 2850-2860
+2900	2987	Discoveries found (88)	collectible	proven	scptGetHakken (scpteve.c): flag 0xB54 + i, counted into event 0x33; names hakkenRecs; tables/discoveries.tsv
+2988	2989	(free)	unused	likely	between the two discovery arrays
+2990	3077	Discoveries found past their story deadline	collectible	proven	scptGetHakken: flag 0xBAE + i when StoryProgress > hakkenRecs[i].point
+3078	3519	Unknown (code-written run 3170-3257)	unknown	candidate	one script bit (3002); the end-game save sets 3170-3257 (88 bits) and no minimap block covers them
+3520	23039	Minimaps: fog of war, 256 bits (16 x 16 tiles) per minimap	minimap	proven	fld_map_area.c: bit = kmap record arg 15 + 16*row + col; tables/minimaps.tsv (tools/gamedata/minimaps.py); seen in play: a walk on the battleship sets 21429-21431
+23040	27327	(free: never used)	unused	likely	no script, no save, no minimap block (the town records point at 24000 but towns have no fog)

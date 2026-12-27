@@ -1,0 +1,468 @@
+kind	id	class	confidence	reason
+flag	0	system	proven	hand row: category system
+flag	1-25	story	proven	hand row: category story
+flag	26-30	story	derived	story block: flags 0-49 are part A's (50 per part, flag_blocks.tsv)
+flag	31	story	proven	hand row: category story
+flag	32-49	story	derived	story block: flags 0-49 are part A's (50 per part, flag_blocks.tsv)
+flag	50	story	proven	hand row: category story
+flag	51	story	derived	story block: flags 50-99 are part B's (50 per part, flag_blocks.tsv)
+flag	52-58	story	proven	hand row: category story
+flag	59	story	derived	hand row: category story
+flag	60-62	story	proven	hand row: category story
+flag	63	story	derived	story block: flags 50-99 are part B's (50 per part, flag_blocks.tsv)
+flag	64	story	proven	hand row: category story
+flag	65-99	story	derived	story block: flags 50-99 are part B's (50 per part, flag_blocks.tsv)
+flag	100-119	story	proven	hand row: category story
+flag	120	story	derived	hand row: category story
+flag	121-124	story	proven	hand row: category story
+flag	125-149	story	derived	story block: flags 100-149 are part C's (50 per part, flag_blocks.tsv)
+flag	150-162	story	proven	hand row: category story
+flag	163-199	story	derived	story block: flags 150-199 are part D's (50 per part, flag_blocks.tsv)
+flag	200	story	proven	hand row: category story
+flag	201	story	derived	hand row: category story
+flag	202-205	story	proven	hand row: category story
+flag	206	story	derived	hand row: category story
+flag	207	story	derived	story block: flags 200-249 are part E's (50 per part, flag_blocks.tsv)
+flag	208	story	proven	hand row: category story
+flag	209-211	story	derived	hand row: category story
+flag	212	story	proven	hand row: category story
+flag	213	story	derived	hand row: category story
+flag	214	story	derived	story block: flags 200-249 are part E's (50 per part, flag_blocks.tsv)
+flag	215	story	proven	hand row: category story
+flag	216	story	derived	hand row: category story
+flag	217-220	story	proven	hand row: category story
+flag	221	story	derived	story block: flags 200-249 are part E's (50 per part, flag_blocks.tsv)
+flag	222	story	proven	hand row: category story
+flag	223	story	derived	hand row: category story
+flag	224	story	proven	hand row: category story
+flag	225	story	derived	hand row: category story
+flag	226-228	story	proven	hand row: category story
+flag	229-249	story	derived	story block: flags 200-249 are part E's (50 per part, flag_blocks.tsv)
+flag	250	story	derived	hand row: category story
+flag	251-252	story	proven	hand row: category story
+flag	253	story	derived	hand row: category story
+flag	254-264	story	proven	hand row: category story
+flag	265	story	derived	hand row: category story
+flag	266	story	proven	hand row: category story
+flag	267	story	derived	hand row: category story
+flag	268-273	story	proven	hand row: category story
+flag	274-275	story	derived	hand row: category story
+flag	276	story	proven	hand row: category story
+flag	277	story	derived	hand row: category story
+flag	278-288	story	proven	hand row: category story
+flag	289	story	derived	hand row: category story
+flag	290	story	proven	hand row: category story
+flag	291	story	derived	hand row: category story
+flag	292-299	story	derived	story block: flags 250-299 are part F's (50 per part, flag_blocks.tsv)
+flag	300-302	story	proven	hand row: category story
+flag	303	story	derived	hand row: category story
+flag	304-305	story	proven	hand row: category story
+flag	306-308	story	derived	hand row: category story
+flag	309	story	proven	hand row: category story
+flag	310	story	derived	hand row: category story
+flag	311-315	story	proven	hand row: category story
+flag	316	story	derived	hand row: category story
+flag	317-320	story	proven	hand row: category story
+flag	321	story	derived	hand row: category story
+flag	322-326	story	proven	hand row: category story
+flag	327-329	story	derived	hand row: category story
+flag	330-331	story	derived	story block: flags 300-349 are part G's (50 per part, flag_blocks.tsv)
+flag	332-334	story	proven	hand row: category story
+flag	335-336	story	derived	hand row: category story
+flag	337-338	story	proven	hand row: category story
+flag	339	story	derived	story block: flags 300-349 are part G's (50 per part, flag_blocks.tsv)
+flag	340	story	derived	hand row: category story
+flag	341-349	story	derived	story block: flags 300-349 are part G's (50 per part, flag_blocks.tsv)
+flag	350-351	story	derived	story block: flags 350-399 are part H's (50 per part, flag_blocks.tsv)
+flag	352	story	derived	hand row: category story
+flag	353-354	story	proven	hand row: category story
+flag	355	story	derived	hand row: category story
+flag	356-357	story	proven	hand row: category story
+flag	358	story	derived	hand row: category story
+flag	359-362	story	proven	hand row: category story
+flag	363	story	derived	story block: flags 350-399 are part H's (50 per part, flag_blocks.tsv)
+flag	364-365	story	derived	hand row: category story
+flag	366-371	story	proven	hand row: category story
+flag	372	story	derived	hand row: category story
+flag	373	story	proven	hand row: category story
+flag	374-375	story	derived	hand row: category story
+flag	376	story	proven	hand row: category story
+flag	377	story	derived	hand row: category story
+flag	378-381	story	proven	hand row: category story
+flag	382-399	story	derived	story block: flags 350-399 are part H's (50 per part, flag_blocks.tsv)
+flag	400-401	story	proven	hand row: category story
+flag	402	story	derived	story block: flags 400-449 are part I's (50 per part, flag_blocks.tsv)
+flag	403-404	story	proven	hand row: category story
+flag	405	story	derived	hand row: category story
+flag	406-409	story	proven	hand row: category story
+flag	410	story	derived	story block: flags 400-449 are part I's (50 per part, flag_blocks.tsv)
+flag	411	story	derived	hand row: category story
+flag	412-414	story	proven	hand row: category story
+flag	415-449	story	derived	story block: flags 400-449 are part I's (50 per part, flag_blocks.tsv)
+flag	450	story	proven	hand row: category story
+flag	451	story	derived	story block: flags 450-499 are part J's (50 per part, flag_blocks.tsv)
+flag	452-453	story	proven	hand row: category story
+flag	454	story	derived	hand row: category story
+flag	455	story	proven	hand row: category story
+flag	456	story	derived	story block: flags 450-499 are part J's (50 per part, flag_blocks.tsv)
+flag	457	story	derived	hand row: category story
+flag	458	story	proven	hand row: category story
+flag	459	story	derived	hand row: category story
+flag	460-461	story	proven	hand row: category story
+flag	462	story	derived	hand row: category story
+flag	463	story	proven	hand row: category story
+flag	464-466	story	derived	story block: flags 450-499 are part J's (50 per part, flag_blocks.tsv)
+flag	467-471	story	proven	hand row: category story
+flag	472	story	derived	hand row: category story
+flag	473-474	story	proven	hand row: category story
+flag	475-499	story	derived	story block: flags 450-499 are part J's (50 per part, flag_blocks.tsv)
+flag	500-507	story	proven	hand row: category story
+flag	508	story	derived	story block: flags 500-549 are part K's (50 per part, flag_blocks.tsv)
+flag	509-512	story	proven	hand row: category story
+flag	513-514	story	derived	story block: flags 500-549 are part K's (50 per part, flag_blocks.tsv)
+flag	515-516	story	proven	hand row: category story
+flag	517	story	derived	hand row: category story
+flag	518-525	story	proven	hand row: category story
+flag	526-549	story	derived	story block: flags 500-549 are part K's (50 per part, flag_blocks.tsv)
+flag	550-555	story	proven	hand row: category story
+flag	556	story	derived	hand row: category story
+flag	557-559	story	proven	hand row: category story
+flag	560	story	derived	story block: flags 550-599 are part L's (50 per part, flag_blocks.tsv)
+flag	561-566	story	proven	hand row: category story
+flag	567	story	derived	hand row: category story
+flag	568	story	proven	hand row: category story
+flag	569	story	derived	hand row: category story
+flag	570	story	proven	hand row: category story
+flag	571	story	derived	hand row: category story
+flag	572-579	story	derived	story block: flags 550-599 are part L's (50 per part, flag_blocks.tsv)
+flag	580-606	story	proven	hand row: category story
+flag	607-649	side	derived	side-quest block 580-649 (q-events set them; flag_blocks.tsv)
+flag	650-1009	system	guess	free / unused bit: no script site, block map says unused
+flag	1010	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1011-1023	system	guess	free / unused bit: no script site, block map says unused
+flag	1024	tempstory	derived	hand row: scene / cutscene temporary (set, then cleared by a later scene)
+flag	1025	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x20] &= ~2 (flag 1025)
+flag	1026-1031	story	proven	hand row: party member met / recruited
+flag	1032-1037	system	proven	hand row: party membership state (in party now)
+flag	1038	system	proven	hand row: category system
+flag	1039-1082	collectible	proven	crew block: crewJoin 1039+n / crewActivate 1061+n (crew_flags.c)
+flag	1083	system	derived	system block 1024-1150 (flag_blocks.tsv), no main-path test
+flag	1084	tempstory	derived	permanent range; scripts both set (7) and clear (9) it
+flag	1085-1086	system	derived	system block 1024-1150 (flag_blocks.tsv), no main-path test
+flag	1087	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x21] &= ~0x80000000 (flag 1087); hand row says scene
+flag	1088	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x22] &= ~1 (flag 1088)
+flag	1089	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x22] &= ~2 (flag 1089)
+flag	1090	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x22] &= ~4 (flag 1090)
+flag	1091	system	derived	system block 1024-1150 (flag_blocks.tsv), no main-path test
+flag	1092	system	proven	hand row: category system
+flag	1093	system	derived	set only by the New Game setup event a00 (me201aa00)
+flag	1094	tempstory	derived	hand row: scene / cutscene temporary (set, then cleared by a later scene)
+flag	1095-1096	system	derived	system block 1024-1150 (flag_blocks.tsv), no main-path test
+flag	1097	system	derived	hand row: category system
+flag	1098	system	guess	hand row: category system
+flag	1099	tempstory	derived	permanent range; scripts both set (47) and clear (40) it
+flag	1100	system	derived	system block 1024-1150 (flag_blocks.tsv), no main-path test
+flag	1101	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x22] &= ~0x2000 (flag 1101)
+flag	1102	system	derived	system block 1024-1150 (flag_blocks.tsv), no main-path test
+flag	1103	tempstory	guess	hand row: scene / cutscene temporary (set, then cleared by a later scene)
+flag	1104	nonperm	derived	set/cleared unconditionally in the init of 6 maps (re-initialised at map entry)
+flag	1105	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x22] &= ~0x20000 (flag 1105); hand row says scene
+flag	1106	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1107-1118	system	derived	system block 1024-1150 (flag_blocks.tsv), no main-path test
+flag	1119	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x22] &= ~0x80000000 (flag 1119)
+flag	1120	system	derived	system block 1024-1150 (flag_blocks.tsv), no main-path test
+flag	1121	tempstory	derived	permanent range; scripts both set (2) and clear (2) it
+flag	1122	tempstory	derived	permanent range; scripts both set (2) and clear (4) it
+flag	1123	tempstory	derived	permanent range; scripts both set (2) and clear (2) it
+flag	1124	tempstory	derived	permanent range; scripts both set (2) and clear (3) it
+flag	1125	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1126	tempstory	derived	permanent range; scripts both set (2) and clear (3) it
+flag	1127	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1128	tempstory	derived	permanent range; scripts both set (1) and clear (3) it
+flag	1129	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1130	tempstory	derived	permanent range; scripts both set (2) and clear (3) it
+flag	1131	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1132-1133	tempstory	derived	permanent range; scripts both set (1) and clear (3) it
+flag	1134-1150	system	derived	system block 1024-1150 (flag_blocks.tsv), no main-path test
+flag	1151-1279	system	guess	free / unused bit: no script site, block map says unused
+flag	1280-1305	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1306	story	derived	set mostly inside story events (me250al02)
+flag	1307-1311	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1312-1479	collectible	derived	world-map explored grid 12 x 14: 0x520 + (11-i)*14 + (13-j) (fld_map_world.c), map completion
+flag	1480-1483	tempstory	derived	permanent range; scripts both set (96) and clear (96) it
+flag	1484-1485	tempstory	derived	permanent range; scripts both set (48) and clear (144) it
+flag	1486-1489	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1490	tempstory	derived	permanent range; scripts both set (48) and clear (144) it
+flag	1491	tempstory	derived	permanent range; scripts both set (32) and clear (176) it
+flag	1492-1495	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1496-1497	tempstory	derived	permanent range; scripts both set (48) and clear (144) it
+flag	1498	tempstory	derived	permanent range; scripts both set (64) and clear (128) it
+flag	1499-1502	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1503	tempstory	derived	permanent range; scripts both set (160) and clear (32) it
+flag	1504-1510	tempstory	derived	permanent range; scripts both set (16) and clear (176) it
+flag	1511-1514	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1515	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1516-1519	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1520	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1521	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1522	tempstory	derived	permanent range; scripts both set (3) and clear (2) it
+flag	1523-1524	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1525	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1526	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	1527-1528	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1529	story	derived	tested on the main path: condition of 334 in me018a:sisikaba3
+flag	1530	tempstory	derived	permanent range; scripts both set (1) and clear (3) it
+flag	1531	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1532	tempstory	derived	permanent range; scripts both set (160) and clear (32) it
+flag	1533	tempstory	derived	permanent range; scripts both set (144) and clear (48) it
+flag	1534-1537	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1538	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1539-1545	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1546	tempstory	derived	hand row: scene / cutscene temporary (set, then cleared by a later scene)
+flag	1547-1549	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1550-1551	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1552	side	guess	hand row says area-local but scptUnload does not clear it; permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1553	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1554	tempstory	derived	permanent range; scripts both set (2) and clear (2) it
+flag	1555	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1556	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1557-1558	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1559	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1560-1563	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1564	tempstory	derived	permanent range; scripts both set (2) and clear (1) it
+flag	1565-1571	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1572	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1573	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1574-1575	tempstory	derived	permanent range; scripts both set (1) and clear (6) it
+flag	1576	tempstory	derived	permanent range; scripts both set (1) and clear (3) it
+flag	1577-1578	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1579	story	derived	tested on the main path: warp gate a106c->a107a inside Valuan Capital (part C)
+flag	1580	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1581-1582	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1583-1588	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1589-1591	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1592-1600	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1601-1604	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1605	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1606	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1607-1609	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1610	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1611-1612	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1613-1616	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1617	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1618	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1619	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1620	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1621	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1622	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1623	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1624-1626	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1627	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1628-1629	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1630	tempstory	derived	permanent range; scripts both set (4) and clear (1) it
+flag	1631-1641	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1642	story	derived	tested on the main path: warp gate a017c->a017b inside Crescent Isle (part F)
+flag	1643	story	derived	tested on the main path: warp gate a103b->a103a inside Shrine Island (part A)
+flag	1644-1645	story	derived	tested on the main path: warp gate a103c->a103b inside Shrine Island (part A)
+flag	1646-1656	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1657-1659	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1660	tempstory	derived	permanent range; scripts both set (4) and clear (9) it
+flag	1661	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1662	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1663	tempstory	derived	permanent range; scripts both set (13) and clear (10) it
+flag	1664-1667	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1668	story	derived	tested on the main path: warp gate a017b->a017b inside Crescent Isle (part F)
+flag	1669	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1670-1723	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1724-1725	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1726-1727	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1728-1729	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1730-1732	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1733-1737	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1738-1739	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1740	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1741	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1742-1752	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1753	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1754	nonperm	derived	set/cleared unconditionally in the init of 3 maps (re-initialised at map entry)
+flag	1755	nonperm	derived	set/cleared unconditionally in the init of 2 maps (re-initialised at map entry)
+flag	1756-1760	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1761	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1762-1766	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1767	story	derived	tested on the main path: condition of ev 0x05 in me099f:loop
+flag	1768-1771	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1772	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1773-1787	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1788-1790	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1791	tempstory	derived	permanent range; scripts both set (1) and clear (4) it
+flag	1792	tempstory	derived	permanent range; scripts both set (1) and clear (5) it
+flag	1793-1794	tempstory	derived	permanent range; scripts both set (2) and clear (5) it
+flag	1795	nonperm	derived	set/cleared unconditionally in the init of 4 maps (re-initialised at map entry)
+flag	1796	tempstory	derived	permanent range; scripts both set (129) and clear (69) it
+flag	1797	nonperm	derived	set/cleared unconditionally in the init of 5 maps (re-initialised at map entry)
+flag	1798	tempstory	derived	permanent range; scripts both set (161) and clear (32) it
+flag	1799	nonperm	derived	set/cleared unconditionally in the init of 2 maps (re-initialised at map entry)
+flag	1800	nonperm	derived	set/cleared unconditionally in the init of 4 maps (re-initialised at map entry)
+flag	1801	nonperm	derived	set/cleared unconditionally in the init of 3 maps (re-initialised at map entry)
+flag	1802-1806	nonperm	derived	set/cleared unconditionally in the init of 2 maps (re-initialised at map entry)
+flag	1807	story	derived	tested on the main path: condition of 337 in me008a:M03015
+flag	1808-1809	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1810-1813	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1814	nonperm	derived	set/cleared unconditionally in the init of 3 maps (re-initialised at map entry)
+flag	1815	tempstory	derived	permanent range; scripts both set (2) and clear (2) it
+flag	1816	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1817	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	1818	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1819	tempstory	derived	permanent range; scripts both set (4) and clear (4) it
+flag	1820	tempstory	derived	permanent range; scripts both set (2) and clear (2) it
+flag	1821	tempstory	derived	permanent range; scripts both set (2) and clear (3) it
+flag	1822-1824	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1825-1842	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1843	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	1844-1845	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1846	tempstory	derived	permanent range; scripts both set (13) and clear (3) it
+flag	1847	tempstory	derived	permanent range; scripts both set (12) and clear (3) it
+flag	1848	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1849	tempstory	derived	permanent range; scripts both set (2) and clear (1) it
+flag	1850	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1851	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1852	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	1853-1855	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	1856-1859	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3A] (flags 1856-1887, the area-local / per-map block 1856-2047)
+flag	1860	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3A] (flags 1856-1887, the area-local / per-map block 1856-2047); hand row says scene
+flag	1861-1887	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3A] (flags 1856-1887, the area-local / per-map block 1856-2047)
+flag	1888-1919	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3B] (flags 1888-1919, the area-local / per-map block 1856-2047)
+flag	1920-1934	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3C] (flags 1920-1951, the area-local / per-map block 1856-2047)
+flag	1935	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3C] (flags 1920-1951, the area-local / per-map block 1856-2047); hand row says scene
+flag	1936-1951	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3C] (flags 1920-1951, the area-local / per-map block 1856-2047)
+flag	1952-1983	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3D] (flags 1952-1983, the area-local / per-map block 1856-2047)
+flag	1984-2015	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3E] (flags 1984-2015, the area-local / per-map block 1856-2047)
+flag	2016-2047	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gGameFlags[0x3F] (flags 2016-2047, the area-local / per-map block 1856-2047)
+flag	2048-2179	collectible	proven	hand row: category chest
+flag	2180-2195	system	derived	world-map name-tag (nafuda) bit stored in the chest block, set on map entry (hand row: chest number with no chest)
+flag	2196	collectible	proven	hand row: category chest
+flag	2197-2200	system	derived	world-map name-tag (nafuda) bit stored in the chest block, set on map entry (hand row: chest number with no chest)
+flag	2201	collectible	proven	hand row: category chest
+flag	2202-2203	system	derived	world-map name-tag (nafuda) bit stored in the chest block, set on map entry (hand row: chest number with no chest)
+flag	2204	collectible	proven	hand row: category chest
+flag	2205	system	derived	world-map name-tag (nafuda) bit stored in the chest block, set on map entry (hand row: chest number with no chest)
+flag	2206-2431	collectible	proven	hand row: category chest
+flag	2432-2524	system	guess	free / unused bit: no script site, block map says unused
+flag	2525	tempstory	derived	permanent range; scripts both set (1) and clear (2) it
+flag	2526-2527	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2528-2529	tempstory	derived	permanent range; scripts both set (148) and clear (80) it
+flag	2530	tempstory	derived	permanent range; scripts both set (52) and clear (16) it
+flag	2531	tempstory	derived	permanent range; scripts both set (148) and clear (80) it
+flag	2532	story	derived	tested on the main path: condition of 336 in me018b:M04001
+flag	2533	story	derived	tested on the main path: condition of 333 in me018a:syokuzai2
+flag	2534-2536	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2537	tempstory	derived	permanent range; scripts both set (2) and clear (2) it
+flag	2538-2546	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2547	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	2548-2554	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2555	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	2556	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	2557	system	guess	places block, but no script site and no hand row: written by code or unused
+flag	2558-2559	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2560-2596	collectible	proven	Cham block: scptChamGet sets 2560 + n (scpteve.c)
+flag	2597-2759	system	guess	free / unused bit: no script site, block map says unused
+flag	2760	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2761	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2762	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2763-2766	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2767-2769	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2770	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2771	tempstory	derived	permanent range; scripts both set (21) and clear (20) it
+flag	2772-2773	tempstory	derived	permanent range; scripts both set (32) and clear (16) it
+flag	2774	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2775	tempstory	derived	permanent range; scripts both set (16) and clear (10) it
+flag	2776	tempstory	derived	permanent range; scripts both set (16) and clear (8) it
+flag	2777	tempstory	derived	permanent range; scripts both set (16) and clear (5) it
+flag	2778	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	2779	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2780	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2781-2799	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2800-2823	collectible	proven	moonfish block: fldAct_moonfish sets its placement flag (fld_act_moonfish.c)
+flag	2824	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2825-2829	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2830	tempstory	derived	permanent range; scripts both set (119) and clear (17) it
+flag	2831	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	2832-2846	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2847	tempstory	derived	permanent range; scripts both set (15) and clear (13) it
+flag	2848-2849	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2850	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2851	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2852	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2853-2854	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2855	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2856	tempstory	derived	permanent range; scripts both set (1) and clear (1) it
+flag	2857	tempstory	derived	permanent range; scripts both set (3) and clear (3) it
+flag	2858-2859	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2860	side	guess	permanent + global; nothing on the main path tests it (first cut: a gate read by code, or a room switch inside a main dungeon, would also land here)
+flag	2861-2899	system	guess	world block, but no script site and no hand row: written by code or unused
+flag	2900-2987	collectible	proven	discovery found: scptGetHakken sets 2900 + i (scpteve.c)
+flag	2988-2989	system	guess	free / unused bit: no script site, block map says unused
+flag	2990-3077	collectible	proven	discovery found late: scptGetHakken sets 2990 + i (scpteve.c)
+flag	3078-3519	system	guess	free / unused bit: no script site, block map says unused
+flag	3520-23039	collectible	derived	minimap fog of war (fld_map_area.c): permanent exploration state
+flag	23040-27327	system	guess	free / unused bit: no script site, block map says unused
+event	0x00	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x01	tempstory	guess	hand row: scene variable (set during a scene, reset by another)
+event	0x02	story	derived	written mostly inside story events (me004ab05, me004ab06, me008bd02)
+event	0x03	story	derived	hand row: category story
+event	0x04	story	derived	tested on the main path: warp gate a101c->a028e inside Valuan Battleship (part A)
+event	0x05	story	derived	hand row: category story
+event	0x06	story	proven	hand row: category story
+event	0x07	story	derived	hand row: category story
+event	0x08	story	derived	written mostly inside story events (me250ak22, me250al02)
+event	0x09	story	derived	written mostly inside story events (me034ah30, me116cg07, me250al02)
+event	0x0A	story	derived	written mostly inside story events (me013bf29, me250ak22, me250al02)
+event	0x0B	story	derived	hand row: category story
+event	0x0C	story	derived	written mostly inside story events (me250ak22, me250al02)
+event	0x0D	story	derived	written mostly inside story events (me250al02)
+event	0x0E	story	derived	written mostly inside story events (me244ai12, me250al02)
+event	0x0F	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x10	story	derived	tested on the main path: warp gate a008a->a008b inside Maramba (part D)
+event	0x11	nonperm	derived	set unconditionally in the init of 22 maps (re-initialised at map entry)
+event	0x12-0x13	story	derived	tested on the main path: warp gate a115b->a115c inside Daccat's Island (part F)
+event	0x14-0x16	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x17-0x18	system	guess	event byte nothing sets or tests
+event	0x19-0x1E	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x1F-0x20	story	derived	tested on the main path: condition of 31 in me017f:poly
+event	0x21-0x25	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x26	system	guess	event byte nothing sets or tests
+event	0x27	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x28	system	guess	event byte nothing sets or tests
+event	0x29-0x2A	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x2B	story	derived	written mostly inside story events (me250ak22)
+event	0x2C	system	proven	hand row: category system
+event	0x2D	story	derived	hand row: category story
+event	0x2E-0x2F	story	derived	written mostly inside story events (me249al16, me250ak22)
+event	0x30-0x31	system	guess	event byte nothing sets or tests
+event	0x32	system	proven	hand row: category system
+event	0x33	collectible	proven	hand row: discoveries found (count of flags 2900-2987)
+event	0x34	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x35	system	guess	event byte nothing sets or tests
+event	0x36-0x38	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x39-0x3C	story	derived	written mostly inside story events (me250ak22)
+event	0x3D	story	derived	written mostly inside story events (me034ah30)
+event	0x3E	story	derived	written mostly inside story events (me250ak22)
+event	0x3F-0x40	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x41	nonperm	derived	set unconditionally in the init of 6 maps (re-initialised at map entry)
+event	0x42	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x43-0x4A	story	derived	written mostly inside story events (me250ak22)
+event	0x4B	story	derived	written mostly inside story events (me017cl03, me250ak22)
+event	0x4C-0x4D	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x4E-0x55	collectible	proven	fish caught count / total value (Hamachou Hermit, scptSenninCaption; scpteve.c)
+event	0x56	system	guess	event byte nothing sets or tests
+event	0x57	system	proven	hand row: category system
+event	0x58-0x63	system	guess	event byte nothing sets or tests
+event	0x64	side	proven	Wanted List bounty state (me004a wanted_guild; ev 0x64-0x6B bounties, 0x6C paid out): a side quest
+event	0x65-0x6C	side	derived	Wanted List bounty state (me004a wanted_guild; ev 0x64-0x6B bounties, 0x6C paid out): a side quest
+event	0x6D	collectible	proven	hand row: world map / collection counter
+event	0x6E	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x6F-0x70	system	guess	event byte nothing sets or tests
+event	0x71	side	guess	permanent event byte (< 0x80); nothing on the main path tests it (first cut)
+event	0x72-0x7F	system	guess	event byte nothing sets or tests
+event	0x80-0xFF	nonperm	proven	scptUnload (scpt_flow.c) runs on every field exit (fldLeave -> fldModeTerm) and zeroes gameEventBlock[0x80..0xFF] (event bytes 0x80-0xFF, 128 bytes)
+event	0x100-0x11F	system	guess	event bytes 0x100-0x11F: not cleared by scptUnload, written by ship-battle code, only tested by scripts

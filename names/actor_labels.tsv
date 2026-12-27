@@ -1,0 +1,8 @@
+# Curated actor names, keyed by the actor id in tables/actors.tsv.
+# Edited by hand: a name cannot be derived from the files.  `tools/gamedata/actors.py build` reads it, and it
+# wins over the name guessed from the `bchara/` container ids.
+#
+# actor	label	evidence
+hi000	Vyse (detailed rig)	the same character on a rig with twice the bones
+hi001	Aika (detailed rig)	87 `ht001NNN` expressions, all hers; carries her untied-hair mesh in a002aa26
+hi002	Fina (detailed rig)	`hi002NNN` is her white-and-gold palette; the id matches the party enum. Variant `454d9792` in `field/a298al21f.mld` only (textures `hi002011`-`hi002019`) is her pre-credits costume — confirmed in the game

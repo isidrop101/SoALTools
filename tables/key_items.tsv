@@ -1,0 +1,81 @@
+index	address   	name            	sell_rate_pct	sort_key_b	sort_key_a	price
+0    	0x802C8774	Green Crystal   	0            	7         	12        	0
+1    	0x802C878A	Red Crystal     	0            	6         	24        	0
+2    	0x802C87A0	Purple Crystal  	0            	9         	21        	0
+3    	0x802C87B6	Blue Crystal    	0            	8         	0         	0
+4    	0x802C87CC	Yellow Crystal  	0            	10        	33        	0
+5    	0x802C87E2	銀月晶             	0            	38        	255       	0
+6    	0x802C87F8	Green Moon Stone	0            	0         	13        	0
+7    	0x802C880E	Red Moon Stone  	0            	1         	25        	0
+8    	0x802C8824	Purple MoonStone	0            	2         	22        	0
+9    	0x802C883A	Blue Moon Stone 	0            	3         	1         	0
+10   	0x802C8850	Yellow MoonStone	0            	4         	34        	0
+11   	0x802C8866	Silver MoonStone	0            	5         	27        	0
+12   	0x802C887C	Underwater Suit 	0            	26        	28        	0
+13   	0x802C8892	Note in a Bottle	0            	12        	19        	0
+14   	0x802C88A8	Cannon Room Key 	0            	24        	3         	0
+15   	0x802C88BE	Ship Schematics 	0            	28        	26        	0
+16   	0x802C88D4	Gonzales' Map   	0            	21        	9         	0
+17   	0x802C88EA	Pedro's Map     	0            	22        	20        	0
+18   	0x802C8900	アルフォンソの鍵        	0            	39        	35        	0
+19   	0x802C8916	Golden Man's Eye	0            	16        	8         	0
+20   	0x802C892C	Great Bird's Eye	0            	17        	11        	0
+21   	0x802C8942	Raw Moon Stone  	0            	11        	23        	0
+22   	0x802C8958	Daccat's Coin   	100          	23        	5         	20000
+23   	0x802C896E	シシカバブ           	0            	35        	255       	0
+24   	0x802C8984	Kabal           	0            	32        	15        	0
+25   	0x802C899A	Gentum          	0            	33        	7         	500
+26   	0x802C89B0	Khale           	0            	34        	16        	0
+27   	0x802C89C6	究極のシシカバブ        	0            	36        	255       	0
+28   	0x802C89DC	Valuan Passport 	0            	13        	29        	0
+29   	0x802C89F2	Moon Stone Fuel 	0            	15        	18        	0
+30   	0x802C8A08	Clara's Purse   	0            	19        	4         	0
+31   	0x802C8A1E	Book of Polarity	0            	27        	2         	0
+32   	0x802C8A34	Velorium        	0            	29        	30        	0
+33   	0x802C8A4A	Velorium        	0            	30        	31        	0
+34   	0x802C8A60	最終兵器３           	0            	37        	255       	0
+35   	0x802C8A76	Harbor Key      	0            	25        	14        	0
+36   	0x802C8A8C	Magic Cannon    	0            	14        	17        	0
+37   	0x802C8AA2	Wages           	0            	20        	32        	0
+38   	0x802C8AB8	Grapor Meat     	0            	18        	10        	0
+39   	0x802C8ACE	Domingo's Title 	0            	31        	6         	0
+40   	0x802C8AE4	Moonfish        	0            	43        	254       	0
+41   	0x802C8AFA	Black Spot      	0            	39        	250       	0
+42   	0x802C8B10	Black Spot      	0            	40        	251       	0
+43   	0x802C8B26	Black Spot      	0            	41        	252       	0
+44   	0x802C8B3C	Black Spot      	0            	42        	253       	0
+45   	0x802C8B52	ダミークリア          	0            	255       	255       	0
+46   	0x802C8B68	ダミークリア          	0            	255       	255       	0
+47   	0x802C8B7E	ダミークリア          	0            	255       	255       	0
+48   	0x802C8B94	ダミークリア          	0            	255       	255       	0
+49   	0x802C8BAA	ダミークリア          	0            	255       	255       	0
+50   	0x802C8BC0	ダミークリア          	0            	255       	255       	0
+51   	0x802C8BD6	ダミークリア          	0            	255       	255       	0
+52   	0x802C8BEC	ダミークリア          	0            	255       	255       	0
+53   	0x802C8C02	ダミークリア          	0            	255       	255       	0
+54   	0x802C8C18	ダミークリア          	0            	255       	255       	0
+55   	0x802C8C2E	ダミークリア          	0            	255       	255       	0
+56   	0x802C8C44	ダミークリア          	0            	255       	255       	0
+57   	0x802C8C5A	ダミークリア          	0            	255       	255       	0
+58   	0x802C8C70	ダミークリア          	0            	255       	255       	0
+59   	0x802C8C86	ダミークリア          	0            	255       	255       	0
+60   	0x802C8C9C	ダミークリア          	0            	255       	255       	0
+61   	0x802C8CB2	ダミークリア          	0            	255       	255       	0
+62   	0x802C8CC8	ダミークリア          	0            	255       	255       	0
+63   	0x802C8CDE	ダミークリア          	0            	255       	255       	0
+64   	0x802C8CF4	ダミークリア          	0            	255       	255       	0
+65   	0x802C8D0A	ダミークリア          	0            	255       	255       	0
+66   	0x802C8D20	ダミークリア          	0            	255       	255       	0
+67   	0x802C8D36	ダミークリア          	0            	255       	255       	0
+68   	0x802C8D4C	ダミークリア          	0            	255       	255       	0
+69   	0x802C8D62	ダミークリア          	0            	255       	255       	0
+70   	0x802C8D78	ダミークリア          	0            	255       	255       	0
+71   	0x802C8D8E	ダミークリア          	0            	255       	255       	0
+72   	0x802C8DA4	ダミークリア          	0            	255       	255       	0
+73   	0x802C8DBA	ダミークリア          	0            	255       	255       	0
+74   	0x802C8DD0	ダミークリア          	0            	255       	255       	0
+75   	0x802C8DE6	ダミークリア          	0            	255       	255       	0
+76   	0x802C8DFC	ダミークリア          	0            	255       	255       	0
+77   	0x802C8E12	ダミークリア          	0            	255       	255       	0
+78   	0x802C8E28	ダミークリア          	0            	255       	255       	0
+79   	0x802C8E3E	ダミークリア          	0            	255       	255       	0

@@ -1,0 +1,17 @@
+section	group	step	title	maps	refs	checkpoint	note
+main	Valuan Battleship	vb01	Opening: Alfonso's flagship closes in on Fina's ship. The new game sets up the party (Vyse, Aika)	a201a	a00 a02		The game starts here (no flag 0: stage 299 is not part of a new game)
+main	Valuan Battleship	vb02	The Blue Rogues board the battleship: Vyse and Dyne face the deck soldiers (tutorial battle, 2 Soldiers)	a200a	a03		GameFAQs guide: the tutorial fight shows counterattacks
+main	Valuan Battleship	vb03	Below decks: the first chest (Sacri Crystal x1)	a101b	M04113 flag:1552		Entering a101b also runs init: its 'nahuda' (name tag) block sets the ten unconditional name-tag bits 2180-2194; first control in the hull also sets 1552 (me101b loop)
+main	Valuan Battleship	vb04	The first door	a101b	M04101		Needs the alarm off (it is, at this point)
+main	Valuan Battleship	vb05	The second door	a101b	M04100
+main	Valuan Battleship	vb06	Face-off with Alfonso, forced battle (4 Guards); the alarm sounds after it	a101b	M06500 a04add flag:1557		Walking into trigger 6500 runs event a04. From the alarm on, random battles (GameFAQs guide: only in the cannon galley)
+main	Valuan Battleship	vb07	Engine room chests: Sacri Crystal x2 and 50 gold (balcony)	a101b	M04112 M04110
+main	Valuan Battleship	vb08	Alfonso leaves the room (cutscene)	a101b	M06501
+main	Valuan Battleship	vb09	The alarm switch (optional: turns random battles off)	a101b	M04011		GameFAQs guide: leave it on to grind magic first (Pyri / Sacri by level 3)
+main	Valuan Battleship	vb10	Behind Alfonso's door: the save point and the Magic Droplet x2 chest	a101b	M04013 M04111 M04102	ship_save
+main	Valuan Battleship	vb11	The ladder room, out on the hull and back inside	a101b	M04104 M04105
+main	Valuan Battleship	vb12	Boss: Antonio. Then Alfonso escapes	a101c	a05 a06		GameFAQs guide: ~550 HP, Thunder of Fury ~180 damage; drops a Moonberry, 165 gold
+main	Valuan Battleship	vb13	Escape onto the Albatross	a028e a032a	me028e:a07 me032a:a08
+main	Valuan Battleship	vb14	Fina's name: the first Swashbuckler choice	a032a			+ "That's a great name" (+2 points), - "That's a strange name", neutral "So, where are you from?" -- no flag, only the Swashbuckler points
+main	Valuan Battleship	vb15	Aboard the Albatross: talk to the crew (optional)	a032a	M03100 M03017 M04000 M04001 M04002 flag:1546		Fina, Luke, the rooms: per-map scratch bits only (nothing kept)
+main	Valuan Battleship	vb16	Dyne on the bridge; Briggs hands Vyse the helm: the ship can be sailed (end of Valuan Battleship)	a032a	M03015 M03007		M03015 = Landis; M03007 puts the ship on the world map

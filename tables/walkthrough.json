@@ -1,0 +1,528 @@
+{
+ "checkpoints": [
+  {
+   "area_name": "event stage 201",
+   "events": {
+    "0x006": 4,
+    "0x064": 1
+   },
+   "flags": [
+    1,
+    1038,
+    1092,
+    1093,
+    1097,
+    1098,
+    2860
+   ],
+   "id": "start",
+   "kind": "start",
+   "level": 1,
+   "map": "a201a",
+   "note": "before the first fight; the flags the new game itself sets",
+   "part": "A",
+   "party": [
+    "Vyse",
+    "Aika"
+   ],
+   "title": "New game: the opening on the Valuan battleship"
+  },
+  {
+   "area_name": "Valuan Battleship",
+   "events": {
+    "0x003": 3,
+    "0x005": 4,
+    "0x006": 4,
+    "0x064": 1
+   },
+   "flags": [
+    1,
+    2,
+    3,
+    1025,
+    1038,
+    1092,
+    1093,
+    1097,
+    1098,
+    1552,
+    1553,
+    1554,
+    1555,
+    1556,
+    1557,
+    2860
+   ],
+   "id": "ship_save",
+   "kind": "save",
+   "level": 3,
+   "map": "a101b",
+   "note": "saved after the alarm room and the 4th chest",
+   "part": "A",
+   "party": [
+    "Vyse",
+    "Aika"
+   ],
+   "title": "Valuan battleship: first save point"
+  },
+  {
+   "area_name": "Pirate Isle",
+   "events": {
+    "0x003": 6,
+    "0x005": 9,
+    "0x006": 4,
+    "0x064": 1
+   },
+   "flags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    1038,
+    1092,
+    1093,
+    1097,
+    1098,
+    1280,
+    1480,
+    1482,
+    1496,
+    1497,
+    1498,
+    1503,
+    1532,
+    1533,
+    1552,
+    1553,
+    1554,
+    1555,
+    1556,
+    1557,
+    1795,
+    1796,
+    1797,
+    1798,
+    1799,
+    1800,
+    1801,
+    1802,
+    2528,
+    2529,
+    2531,
+    2553,
+    2771,
+    2772,
+    2773,
+    2860
+   ],
+   "id": "hideout",
+   "kind": "end",
+   "level": 4,
+   "map": "a002d",
+   "note": "not a save point",
+   "part": "A",
+   "party": [
+    "Vyse",
+    "Aika"
+   ],
+   "title": "Pirate Isle hideout: arrived, before seeing Vyse's father"
+  }
+ ],
+ "groups": {
+  "group1": {
+   "flags": [
+    1,
+    1038,
+    1092,
+    1093,
+    1097,
+    1098,
+    2860
+   ],
+   "lifetime": "kept"
+  },
+  "group2": {
+   "flags": [
+    2,
+    1552
+   ],
+   "lifetime": "kept"
+  },
+  "group3": {
+   "flags": [
+    1090,
+    1104
+   ],
+   "lifetime": "temporary"
+  },
+  "group4": {
+   "flags": [
+    1103,
+    1105
+   ],
+   "lifetime": "temporary"
+  },
+  "group5": {
+   "flags": [
+    1480,
+    1482,
+    1496,
+    1497,
+    1498,
+    1503,
+    1532,
+    1533,
+    1795,
+    1796,
+    1797,
+    1798,
+    1799,
+    1800,
+    1801,
+    1802,
+    2528,
+    2529,
+    2531,
+    2771,
+    2772,
+    2773
+   ],
+   "lifetime": "kept"
+  }
+ },
+ "segments": [
+  {
+   "changes": [
+    {
+     "group": "group2",
+     "id": 2,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the first battle is won"
+    },
+    {
+     "group": "group2",
+     "id": 1552,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the first battle is won"
+    },
+    {
+     "group": "",
+     "id": 1555,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the first door is open"
+    },
+    {
+     "from": 0,
+     "id": 3,
+     "kind": "event",
+     "step_note": "the forced battle starts, after the cutscene",
+     "to": 3
+    },
+    {
+     "from": 0,
+     "id": 5,
+     "kind": "event",
+     "step_note": "the forced battle starts, after the cutscene",
+     "to": 4
+    },
+    {
+     "group": "",
+     "id": 3,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the forced battle starts, after the cutscene"
+    },
+    {
+     "group": "",
+     "id": 1557,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the forced battle is won and the alarm sounds"
+    },
+    {
+     "group": "",
+     "id": 1553,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the cutscene: Alfonso leaves the room"
+    },
+    {
+     "group": "",
+     "id": 1025,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the alarm is switched off"
+    },
+    {
+     "group": "",
+     "id": 1554,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the alarm is switched off"
+    },
+    {
+     "group": "",
+     "id": 1556,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the fourth chest is open"
+    }
+   ],
+   "from": "start",
+   "to": "ship_save"
+  },
+  {
+   "changes": [
+    {
+     "group": "",
+     "id": 4,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the boss room, as its cutscene starts"
+    },
+    {
+     "group": "",
+     "id": 1025,
+     "kind": "flag",
+     "on": false,
+     "step_note": "the boss room, as its cutscene starts"
+    },
+    {
+     "group": "",
+     "id": 5,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the boss is beaten"
+    },
+    {
+     "from": 3,
+     "id": 3,
+     "kind": "event",
+     "step_note": "the cutscene on the Albatross",
+     "to": 6
+    },
+    {
+     "group": "",
+     "id": 6,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the cutscene on the Albatross"
+    },
+    {
+     "group": "",
+     "id": 7,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the cutscene on the Albatross"
+    },
+    {
+     "group": "group5",
+     "id": 1480,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1482,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1496,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1497,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1498,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1503,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1532,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1533,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1795,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1796,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1797,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1798,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1799,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1800,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1801,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 1802,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 2528,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 2529,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 2531,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 2771,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 2772,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "group5",
+     "id": 2773,
+     "kind": "flag",
+     "on": true,
+     "step_note": "Briggs hands over the helm: the world map"
+    },
+    {
+     "group": "",
+     "id": 2553,
+     "kind": "flag",
+     "on": true,
+     "step_note": "the first discovery, Pirate's Grave"
+    },
+    {
+     "from": 4,
+     "id": 5,
+     "kind": "event",
+     "step_note": "landing on Pirate Isle",
+     "to": 9
+    },
+    {
+     "group": "",
+     "id": 8,
+     "kind": "flag",
+     "on": true,
+     "step_note": "landing on Pirate Isle"
+    },
+    {
+     "group": "",
+     "id": 1280,
+     "kind": "flag",
+     "on": true,
+     "step_note": "landing on Pirate Isle"
+    },
+    {
+     "group": "",
+     "id": 9,
+     "kind": "flag",
+     "on": true,
+     "step_note": "arriving in the hideout"
+    }
+   ],
+   "from": "ship_save",
+   "to": "hideout"
+  }
+ ],
+ "world_blocks": [
+  "story",
+  "places",
+  "world",
+  "system",
+  "unknown",
+  "unused"
+ ]
+}

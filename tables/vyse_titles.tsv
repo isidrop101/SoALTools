@@ -1,0 +1,25 @@
+index	address   	name                  	+0x18	max_rating	attack_bonus	super_move_bonus	dodge_bonus	escape_bonus
+0    	0x802C8E54	Vyse the Ninny        	0    	5         	0           	0               	50         	200
+1    	0x802C8E76	Vyse the Coward       	0    	95        	-1          	-1              	1          	10
+2    	0x802C8E98	Vyse the Unimpressive 	0    	105       	0           	0               	0          	0
+3    	0x802C8EBA	Vyse the Blue Rogue   	0    	115       	1           	1               	-1         	-1
+4    	0x802C8EDC	Vyse the Competent    	0    	125       	1           	1               	-1         	-1
+5    	0x802C8EFE	Vyse the Determined   	0    	135       	1           	1               	-1         	-1
+6    	0x802C8F20	Vyse the Respected    	0    	145       	1           	1               	-1         	-1
+7    	0x802C8F42	Vyse the Admirable    	0    	155       	2           	2               	-2         	-2
+8    	0x802C8F64	Vyse the Bold         	0    	165       	2           	2               	-2         	-2
+9    	0x802C8F86	Vyse the Valiant      	0    	175       	2           	2               	-2         	-2
+10   	0x802C8FA8	Vyse the Daring       	0    	185       	2           	2               	-2         	-2
+11   	0x802C8FCA	Vyse the Dashing      	0    	195       	3           	3               	-3         	-3
+12   	0x802C8FEC	Vyse the Fearless     	0    	205       	3           	3               	-3         	-3
+13   	0x802C900E	Vyse the Hero         	0    	215       	3           	3               	-3         	-3
+14   	0x802C9030	Vyse, King of Rogues  	0    	225       	3           	3               	-3         	-3
+15   	0x802C9052	Vyse the Legend       	0    	250       	4           	4               	4          	4
+16   	0x802C9074	Vyse the Bounty King  	0    	250       	4           	3               	-4         	-10
+17   	0x802C9096	Exploration King Vyse 	0    	250       	3           	3               	0          	-3
+18   	0x802C90B8	Sky Battle King Vyse  	0    	250       	3           	3               	-3         	-3
+19   	0x802C90DA	Vyse the Fisher King  	0    	250       	3           	3               	-3         	-3
+20   	0x802C90FC	Vyse the Battle Lord  	0    	250       	4           	3               	-3         	-3
+21   	0x802C911E	Vyse the Extravagant  	0    	250       	2           	2               	-2         	-2
+22   	0x802C9140	Vyse the Charismatic  	0    	250       	3           	3               	-3         	-3
+23   	0x802C9162	Vyse the Fallen Pirate	0    	0         	-2          	-2              	-2         	200

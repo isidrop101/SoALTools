@@ -1,0 +1,1290 @@
+kind	id	part	zone	areas	n_set	n_clear	n_test	set_in	cleared_in	tested_in	values	debug_set
+event	0x000		shared	Pirate Isle Sailors' Island Maramba Shrine Island Temple of Pyrynn +1	42	0	0	me002a:M04444 me002b:M04444 me004a:M04500 me008a:M04120 me008b:M04100 me008b:D05Loop3 me103a:M04001 me103a:M04002 +31			20 21 40 80 81 1030 1031 1032 1090 1091 1092 1093 +2	
+event	0x001		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +12	130	0	74	me002a:M04200 me002a:M04400 me002a:M04444 me002b:M04200 me002b:M04201 me002b:M04444 me002c:M04202 me002c:M04200 +111		me002a me002b me002c me002d me002e me018a me018b me028a +16	0 1 2 3 4 5 6 7	
+event	0x002		shared	Sailors' Island Maramba Esperanza Little Jack Valuan Battleship +3	12	0	0	me004a:b05 me004a:b06 me008b:d02 me018a:g22 me033a:b08 me033a:d11 me101b:a04 me101c:loop +4			0 1 3 4 6	
+event	0x003		shared	Sailors' Island Maramba Esperanza Little Jack Valuan Battleship +3	12	0	0	me004a:b05 me004a:b06 me008b:d02 me018a:g22 me033a:b08 me033a:d11 me101b:a04 me101c:loop +4			1 2 3 4 5 6 8 11 12 22	
+event	0x004		shared	Sailors' Island Little Jack world map (sky) Valuan Battleship Cutscene stage 202 +1	13	0	2	me004a:b05 me004a:b06 me033a:b08 me033a:d11 me099a:kujira me099e:M04000 me099f:loop me099f:M06010 +5		me101c	0 1 3	
+event	0x005		shared	Sailors' Island Little Jack world map (sky) Valuan Battleship Cutscene stage 202 +1	13	0	2	me004a:b05 me004a:b06 me033a:b08 me033a:d11 me099a:kujira me099e:M04000 me099f:loop me099f:M06010 +5		me101c	0 1 3 4 5 7 9 12 13	
+event	0x006		099	Pirate Isle Sailors' Island Valua Lower City Maramba Nasr (Nasrad) +16	37	0	857	me002a:a13 me002c:c19 me004a:b05 me004a:b12 me005a:c24 me008b:d02 me013a:f25 me013a:f26 +29		me008b me033a me099a me099b me099c me099d me099e me099f +16	0 1 2 3 4 5 6 7 8 9 10 11 +5	ME355A:a ME355A:b ME355A:c ME355A:d ME355A:e ME355A:f ME355A:g ME355A:h +4
+event	0x007		shared	Crescent Isle (base) Delphinus Shrine Island Cutscene stage 202 Cutscene stage 249 +1	6	0	0	me017e:j10 me034b:i09 me103a:M04000 me202a:a12 me249a:l16 me250a:k22			1 2 3 4 5 6	ME355A:a ME355A:b ME355A:c ME355A:d ME355A:e ME355A:f ME355A:g ME355A:h +4
+event	0x008		250	Cutscene stage 250	2	0	0	me250a:k22 me250a:l02			1 2	
+event	0x009		shared	Delphinus Grand Fortress Cutscene stage 250	3	0	0	me034a:h30 me116c:g07 me250a:l02			1 2 4	ME355A:g ME355A:h ME355A:i ME355A:j ME355A:k ME355A:lpart
+event	0x00A		250	Nasr (Nasrad) Cutscene stage 250	3	0	0	me013b:f29 me250a:k22 me250a:l02			1 2 3	ME355A:f ME355A:g ME355A:h ME355A:i ME355A:j ME355A:k ME355A:lpart
+event	0x00B		109	Temple of Pyrynn	1	0	0	me109a:d09			1	ME355A:e ME355A:f ME355A:g ME355A:h ME355A:i ME355A:j ME355A:k ME355A:lpart
+event	0x00C		250	Cutscene stage 250	2	0	0	me250a:k22 me250a:l02			1 2	
+event	0x00D		250	Cutscene stage 250	1	0	0	me250a:l02			1	
+event	0x00E		shared	Cutscene stage 244 Cutscene stage 250	2	0	0	me244a:i12 me250a:l02			1 2	ME355A:j ME355A:k ME355A:lpart
+event	0x00F		017	Crescent Isle (base) Delphinus	7	0	0	me017b:bj22eve me017e:loop me017e:M06103 me017f:bj22eve me017h:k23 me017i:k23 me034a:h30			1 2 3 4	ME355A:i ME355A:j ME355A:k ME355A:lpart
+event	0x010		008	Maramba	0	0	19			me008a		
+event	0x011		099	world map (sky) Sargasso Yellow Moon Temple Deep Sky dungeon	22	0	0	me099a:init me099b:init me099c:init me099d:init me099e:init me099f:init me099g:init me099h:init +14			0 1 2	
+event	0x012		115	world map (sky) Daccat's Island	25	0	5	me099c:loop me099d:loop me099g:loop me099i:loop me099j:loop me099k:loop me099l:loop me099o:loop +16		me115b	0 1 2 3 4 5 8 9 10 11 12	
+event	0x013		115	world map (sky) Daccat's Island	23	0	9	me099c:loop me099d:loop me099g:loop me099i:loop me099j:loop me099k:loop me099l:loop me099o:loop +14		me115b	0 1 2 3 4 5 6 7 8 10 11 13	
+event	0x014		130	Galcian's flagship	11	0	11	me130b:M06010 me130b:M06011 me130b:M06021 me130b:M06023 me130b:M06025 me130b:M06027 me130b:M06029 me130c:M06000 +3		me130b me130c	1 2 3 4 5 6 7	
+event	0x015		115	Daccat's Island	20	0	4	me115b:loop me115b:M04040 me115b:aicol me115b:vaicol		me115b	0 1 2 3 4	
+event	0x016		115	Daccat's Island	39	0	12	me115b:loop me115b:M04041 me115b:M04042 me115b:aicol me115b:vaicol me115b:effecttest1		me115b	0 1 2 3	
+event	0x019		028	Great Silver Shrine	4	0	1	me028a:M04003 me028a:M04004 me028a:M04005 me028a:M04006		me028a	1 2 3 4	
+event	0x01A		017	Crescent Isle (base)	9	0	28	me017b:yaka_kk me017b:sudeiz me017b:yaka_ki me017b:sudekira me017e:M06103 me017f:sudeni me017f:sudeiz me017f:sudeni2 +1		me017b me017e me017f me250a me298a	1 2 3 4 2 -	
+event	0x01B		017	Crescent Isle (base)	1	0	243	me017f:init		me017f	ev[0x1A]	
+event	0x01C		017	Crescent Isle (base)	9	0	19	me017b:ura_kk me017b:sudeiz me017b:ura_ki me017b:sudekira me017e:M06103 me017f:ura_kk me017f:sudeiz me017f:ura_ki +1		me017b me017e me017f me250a me298a	1 2 3 4 2 -	
+event	0x01D		017	Crescent Isle (base)	1	0	20	me017f:init		me017f	ev[0x1C]	
+event	0x01E		017	Crescent Isle (base)	13	0	29	me017b:saka_kk me017b:sudeiz me017b:saka_ki me017b:sudekira me017e:M06103 me017f:merida me017f:saka_kk me017f:sudeiz +2		me017b me017e me017f me250a me298a	1 2 5 6 7 8 1 + 1 - 4 -	
+event	0x01F		017	Crescent Isle (base)	1	0	93	me017f:init		me017f	ev[0x1E]	
+event	0x020		017	Crescent Isle (base)	29	0	33	me017b:saka_kk me017b:saka_ki me017e:M06103 me017f:M06060 me017f:poly me017f:sentakusi1 me017f:urara me017f:saka_kk +1		me017e me017f	1 2 3 4 5 6 7 8 9 10 2 -	
+event	0x021		017	Crescent Isle (base)	6	0	17	me017e:M06103 me017f:hunsui me017f:hunsui2		me017e me017f	4 5 6 3 -	
+event	0x022		017	Crescent Isle (base)	1	0	7	me017f:init		me017f	ev[0x21]	
+event	0x023		017	Crescent Isle (base)	4	0	6	me017e:M06103 me017f:panda me017f:huram me017f:wani		me017e me017f	4 5 6 3 -	
+event	0x024		017	Crescent Isle (base)	1	0	2	me017f:init		me017f	ev[0x23]	
+event	0x025		017	Crescent Isle (base)	4	0	5	me017e:M06103 me017f:kaosentaku		me017e me017f	4 5 6 3 -	
+event	0x027		shared	Crescent Isle (base)	9	0	57	me017a:g19 me017b:Frag_v me017b:Frag_a me017b:Frag_f me017f:Frag_v me017f:Frag_a me017f:Frag_f		me017b me017e me017f me034a me034d me034g me035d me099i +8	0 1 2	
+event	0x029		103	Shrine Island	11	0	1	me103b:M06010 me103b:M06011 me103b:M06012 me103b:M06013 me103b:M06014 me103b:M06015 me103b:M06016 me103b:M06017 +3		me103b	1 +	
+event	0x02A		099	world map (sky) Deep Sky dungeon	5	0	0	me099l:init me099o:init me099p:init me099q:init me127b:ERIA_IN			10	
+event	0x02B		250	Cutscene stage 250	1	0	0	me250a:k22			1	
+event	0x02C		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +22	59	0	5	me002a:M04411 me002b:M04411 me002c:M04411 me002d:M04411 me002e:M04411 me004a:M04900 me005a:M04110 me005b:M04100 +50		me010a me122a me125a	0 1 2 3 4 5 6 7 8 9 10 11 +37	
+event	0x02D		shared	Pirate Isle Catacombs / execution grounds Cutscene stage 249 Cutscene stage 250	4	0	0	me002a:a15 me106c:c07 me249a:l16 me250a:k22			1 2 3 4	ME355A:a ME355A:b ME355A:c ME355A:d ME355A:e ME355A:f ME355A:g ME355A:h +4
+event	0x02E		shared	Cutscene stage 249 Cutscene stage 250	2	0	0	me249a:l16 me250a:k22			1 2	ME355A:lpart
+event	0x02F		shared	Cutscene stage 249 Cutscene stage 250	2	0	0	me249a:l16 me250a:k22			1 2	ME355A:lpart
+event	0x032				0	0	0					ME355A:g
+event	0x033		shared	Pirate Isle Sailors' Island Maramba Nasr (Nasrad) Crescent Isle (base) +1	0	0	40			me002d me002e me004a me008a me008b me013e me017c me236a		
+event	0x034		121	Mt. Kazai	4	0	10	me121b:zousui1 me121b:zousui2 me121b:zousui3 me121b:zousui4		me121b	1 +	
+event	0x036		099	world map (sky)	2	0	2	me099q:loop me099q:M06499		me099q	0 4	
+event	0x037		019	Yafutoma	3	0	1	me019b:M03020		me019b	1 2 3	
+event	0x038		121	Mt. Kazai	2	0	2	me121b:M06001 me121b:M06005		me121c	1 2	
+event	0x039		250	Cutscene stage 250	1	0	0	me250a:k22			1	ME355A:lpart
+event	0x03A		250	Cutscene stage 250	1	0	0	me250a:k22			1	ME355A:lpart
+event	0x03B		250	Cutscene stage 250	1	0	0	me250a:k22			1	ME355A:lpart
+event	0x03C		250	Cutscene stage 250	1	0	0	me250a:k22			1	ME355A:lpart
+event	0x03D		034	Delphinus	1	0	0	me034a:h30			1	ME355A:h ME355A:lpart
+event	0x03E		250	Cutscene stage 250	1	0	0	me250a:k22			1	ME355A:lpart
+event	0x03F		122	Sargasso Yellow Moon Temple	2	0	5	me122a:init me125a:init		me122a me125a	ev[0x06]	
+event	0x040		121	Mt. Kazai	10	0	9	me121b:M06800 me121b:M06801 me121b:M06802 me121b:M06803 me121b:M06804 me121b:M06805 me121b:M06806 me121b:M06807 +2		me121b	0 1 2 4 5	
+event	0x041		shared	Sargasso Yellow Moon Temple Deep Sky dungeon	6	0	1	me122a:init me125a:init me125b:init me125d:init me127a:init me127b:init		me035d	1 2 3 4 5 6	
+event	0x042		131	Soltis (final dungeon)	11	0	1	me131e:loop me131e:M06000 me131e:M06003 me131e:M06004 me131e:M06005 me131e:M06006 me131e:M06007 me131e:M06008 +1		me131e	1 2 3 4 5	
+event	0x043		250	Cutscene stage 250	1	0	0	me250a:k22			1	
+event	0x044		250	Cutscene stage 250	1	0	0	me250a:k22			1	
+event	0x045		250	Cutscene stage 250	1	0	0	me250a:k22			1	
+event	0x046		250	Cutscene stage 250	1	0	0	me250a:k22			1	
+event	0x047		250	Cutscene stage 250	1	0	0	me250a:k22			1	
+event	0x048		250	Cutscene stage 250	1	0	0	me250a:k22			1	
+event	0x049		250	Cutscene stage 250	1	0	0	me250a:k22			1	
+event	0x04A		250	Cutscene stage 250	1	0	0	me250a:k22			1	
+event	0x04B		shared	Crescent Isle (base) Cutscene stage 250	2	0	0	me017c:l03 me250a:k22			1 2	
+event	0x04C		shared	Cutscene stage 250 Cutscene stage 298	2	0	0	me250a:L21Syuryou me298a:L21Syuryou			76	
+event	0x04D		017	Crescent Isle (base)	6	0	10	me017c:domin me017c:MADA2 me017c:MADA3 me017c:MADA4		me017c	1 2 3	
+event	0x064		shared	Sailors' Island Maramba Nasr (Nasrad) Little Jack Cutscene stage 201	6	0	8	me004a:wanted_guild me008b:wanted_guild me013b:wanted_guild me013e:wanted_guild me033a:b08 me201a:a00		me004a me008b me013b me013e	1 2 3	
+event	0x065		shared	Sailors' Island Maramba Nasr (Nasrad)	5	0	8	me004a:wanted_guild me008b:wanted_guild me008b:q17 me013b:wanted_guild me013e:wanted_guild		me004a me008b me013b me013e	2 3	
+event	0x066		shared	Sailors' Island Maramba Nasr (Nasrad) Little Jack	5	0	8	me004a:wanted_guild me008b:wanted_guild me013b:wanted_guild me013e:wanted_guild me033a:f02		me004a me008b me013b me013e	2 3	
+event	0x067		shared	Sailors' Island Maramba Nasr (Nasrad)	5	0	8	me004a:Q21_end me004a:wanted_guild me008b:wanted_guild me013b:wanted_guild me013e:wanted_guild		me004a me008b me013b me013e	2 3	
+event	0x068		shared	Sailors' Island Maramba Nasr (Nasrad) Cutscene stage 250	5	0	8	me004a:wanted_guild me008b:wanted_guild me013b:wanted_guild me013e:wanted_guild me250a:q19		me004a me008b me013b me013e	2 3	
+event	0x069		shared	Sailors' Island Maramba Nasr (Nasrad) Cutscene stage 250	6	0	30	me004a:wanted_guild me008b:wanted_guild me013b:wanted_guild me013e:wanted_guild me013e:Q25_end me250a:i01lp1com		me002d me002e me004a me008a me008b me013b me013e me017d +4	1 2 3	
+event	0x06A		shared	Sailors' Island Maramba Nasr (Nasrad) Cutscene stage 250	5	0	8	me004a:wanted_guild me008b:wanted_guild me013b:wanted_guild me013e:wanted_guild me250a:Q23_end		me004a me008b me013b me013e	2 3	
+event	0x06B		shared	Sailors' Island Maramba Nasr (Nasrad) Soltis (final dungeon) Ship battle 557	10	0	10	me004a:wanted_guild me008b:wanted_guild me013b:wanted_guild me013e:wanted_guild me131e:M04033 me557a:init me557a:_TURN_CHK me557a:_EV_TURN3		me004a me008b me013b me013e me557a	0 1 2 3	
+event	0x06C		shared	Sailors' Island Maramba Nasr (Nasrad)	32	0	42	me004a:wanted_guild me008b:wanted_guild me013b:wanted_guild me013e:wanted_guild		me002d me002e me004a me008a me008b me013b me013e	1 +	
+event	0x06D		099	world map (sky)	176	0	17	me099a:M08502 me099a:M08500 me099a:M08503 me099a:M08504 me099a:M08505 me099a:M08506 me099a:M08507 me099a:M08508 +168		me002d me002e me004a me008a me008b me013e	1 +	
+event	0x06E		099	Cutscene stage 260	3	0	45	me260a:loop me260a:debug0 me260a:doc00_main01		me099a me099b me099c me099d me099e me099f me099g me099h +9	0 1 +	
+event	0x071		004	Sailors' Island	14	0	14	me004a:wanted_check me004a:moonLP0 me004a:manaLP0 me004a:gutsLP0 me004a:capLP0 me004a:camuLP0 me004a:peroLP0 me004a:kojiLP0		me004a	3 24 25 30 50 ev[0x71] - 1	
+event	0x080		shared	Crescent Isle (base) Cutscene stage 260 Ship battle: Baltor Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 +64	429	0	93	me017a:a017a_t_mes me017a:a017a_g_mes me260a:hama_iget me260a:itemlp0 me260a:itemlp1 me260a:debug0 me260a:moonLP0 me500a:init +162		me017a me260a me500a me501a me503a me504a me506a me507a +61	0 1 2 3 4 5 6 7 8 9 10 11 +6	
+event	0x081		shared	Crescent Isle (base) Ship battle: Baltor Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 +63	207	0	70	me017e:hseibi me017e:a017e_rels me500a:init me500a:loop me500a:_WAIT_LOOP me501a:init me501a:loop me501a:_WAIT_LOOP +195		me017e me500a me501a me503a me504a me506a me507a me509a +60	0 1 2	
+event	0x082		shared	Crescent Isle (base) Cutscene stage 260 Ship battle: Baltor Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 +64	322	0	198	me017e:hseibi me017e:a017e_rels me260a:doc00_init01 me500a:init me500a:_TURN_CHK me500a:_EV_TURN2 me500a:_EV_TURN4 me501a:init +173		me017e me260a me500a me501a me503a me504a me506a me507a +60	0 1 2 3 4 5 6 7 8 9 10 11 +1	
+event	0x083		shared	Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 Ship battle: Belleza Ship battle: De Loco A Ship battle: Valuan fleet 4 +48	89	0	35	me501a:init me503a:init me507a:_EV_TURN4 me507a:_RND me509a:init me510a:init me510a:teki_mawarikomi me513a:init +65		me507a me510a me514a me520a me524a me525a me527a me530a +20	0 1 2 3 4 5 6 7 8 9 10 11 +7	
+event	0x084		shared	Ship battle: Valuan fleet 1 Ship battle: De Loco B Ship battle: Grendel Ship battle: Valuan fleet 9 Ship battle: Giant moray +20	34	0	29	me501a:init me501a:_TURN_CHK me514a:init me515a:init me515a:select_tactics2 me520a:init me524a:init me524a:_TURN_CHK +25		me501a me514a me515a me520a me524a me525a me530a me532a +17	0 1 2	
+event	0x085		shared	Ship battle: Valuan fleet 1 Ship battle: Valuan fleet 4 Ship battle: De Loco B Ship battle: Grendel Ship battle: Valuan fleet 9 +19	29	0	23	me501a:init me501a:_TURN_CHK me510a:init me514a:init me515a:init me515a:_go_hell me520a:init me524a:init +20		me501a me514a me520a me524a me525a me532a me540a me542a +14	0 1	
+event	0x086		shared	Ship battle: Valuan fleet 4 Ship battle: Grendel Ship battle: Giant moray Ship battle: Zelos Ship battle 559 +3	26	0	12	me510a:init me510a:_TURN_CHK me510a:mawarikomi me510a:teki_mawarikomi me515a:init me515a:_go_hell me524a:init me524a:selectC +8		me510a me515a me524a me547a me559a me565a me568a me572a	0 1 1 +	
+event	0x087		524	Ship battle: Grendel Ship battle: Giant moray	3	0	1	me515a:init me524a:init me524a:loop		me515a	0 iv37	
+event	0x088		515	Ship battle: Grendel Ship battle: Giant moray	3	0	1	me515a:init me515a:select_tactics me524a:init		me515a	0 1	
+event	0x089		524	Ship battle: Grendel Ship battle: Giant moray	12	0	6	me515a:init me515a:select_tactics me524a:init me524a:_TURN_CHK me524a:selectB me524a:selectD me524a:selectF		me515a me524a	0 1	
+event	0x08A		524	Ship battle: Valuan fleet 4 Ship battle: Grendel Ship battle: Giant moray	19	0	32	me510a:init me510a:check_syoukaku me515a:init me515a:select_tactics2 me524a:init me524a:_TURN_CHK me524a:_damege me524a:_damege2 +5		me510a me515a me524a	0 1 2 3 4 5 6 8 11 12 13 14 +1	
+event	0x08B		shared	Ship battle: Valuan fleet 4 Ship battle: Grendel	4	0	2	me510a:init me510a:mawarikomi me515a:init me515a:select_tactics2		me510a me515a	0 1	
+event	0x08C		shared	Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Belleza Ship battle: De Loco A +39	68	0	16	me501a:init me503a:init me504a:init me504a:_CAM_CHK me507a:init me509a:init me510a:init me510a:_CAM_CHK +50		me504a me510a me519a me523a me544a me556a me557a me563a +4	0 30 40 50 60 70 80 10 - ev[0x8D]	
+event	0x08D		shared	Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Belleza Ship battle: De Loco A +39	56	0	40	me501a:init me503a:init me504a:init me504a:_CAM_CHK me507a:init me509a:init me510a:init me510a:_CAM_CHK +48		me504a me510a me519a me523a me544a me556a me557a me563a +4	0 1 + ev[0x109]	
+event	0x08E		shared	Ship battle: Roc Ship battle: Valuan fleet 8 Ship battle: Gregorio's flagship Ship battle: Bluheim Ship battle: Yeligar +5	41	0	19	me513a:init me513a:_TURN_CHK me513a:_EV_TURN3 me513a:_EV_TURN4 me513a:_EV_TURN5_1 me518a:init me522a:init me522a:_EV_TURN3 +19		me513a me522a me531a me535a me547a me576a	0 1 2 3 4 5 6 7 8 30 50 85 +1	
+event	0x08F		shared	Ship battle: Valuan fleet 8 Ship battle: Gregorio's flagship Ship battle: Yafutoman pirates 1 Ship battle: Bluheim Ship battle: Yeligar +4	59	0	10	me518a:init me522a:init me522a:_TURN_CHK me522a:_EV_TURN3 me522a:_EV_TURN5 me522a:_EV_TURN6 me522a:_EV_TURN7 me525a:_TURN_CHK +20		me522a me525a me531a me535a me561a	0 1 2 3 4 5 6 7 8 9 10 11 +2	
+event	0x096		shared	Ship battle: De Loco A Ship battle: Giant looper Ship battle: Valuan fleet 15 Ship battle 557 Ship battle 563 +2	33	0	8	me509a:init me509a:_DM_DELO me509a:_EV_TURN2 me509a:_EV_TURN4 me509a:_TXT_TURN1 me527a:init me527a:loop me527a:_TURN_CHK +11		me527a me557a me563a me569a me578a	0 1 2 30 50 ev[0x111] +	
+event	0x097		509	Ship battle: De Loco A Ship battle: Giant looper Ship battle 578	4	0	2	me509a:init me509a:_DM_DEL1 me527a:init me578a:init		me509a	0 ev[0x106]	
+event	0x09D		shared	Ship battle: Roc Ship battle 576	2	0	0	me513a:init me576a:init			0	
+event	0x0C0		shared	Ship battle: Grendel Ship battle: Giant moray Ship battle: Yeligar Ship battle: Zelos	8	0	0	me515a:_DGrun me524a:Deru me524a:Kaeru me535a:_EV_TURN2 me547a:_EV_TURN3 me547a:TUME me547a:_HP_CHK			0 1 2	
+event	0x0C5		202	Cutscene stage 202	3	0	2	me202a:a12 me202a:a12newmain		me202a	0 1	
+event	0x0C8		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +32	48	0	1	me500a:_GET_PLY me503a:_GET_PLY me504a:init me504a:_GET_PLY me504a:ransuu me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY +36		me504a	0 1 2 iv37	
+event	0x0C9		shared	Pirate Isle Crescent Isle (base) Temple of Pyrynn Rixis Cutscene stage 219 +38	119	0	81	me002a:soundsakadume me002a:A15MVLOOP me002a:a15 me002a:a20 me002c:soundsakadume me017b:l05 me017b:l06 me017f:l05 +49		me002a me002c me017b me017f me109a me112b me219a me247a +1	0 1 2 3 ev[0xC9] + 1 iv38	
+event	0x0CA		shared	Pirate Isle Cutscene stage 250 Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 +33	43	0	13	me002a:A15MVLOOP me002a:a15 me250a:l19 me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY +31		me002a me250a	0 1 50 ev[0xCA] + 1 iv39	
+event	0x0CB		shared	Cutscene stage 250 Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen +32	40	0	6	me250a:l19 me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY +29		me250a	0 1 2 iv40	
+event	0x0CC		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY me513a:_GET_PLY +28			iv41	
+event	0x0CD		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY me513a:_GET_PLY +28			iv42	
+event	0x0CE		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY me513a:_GET_PLY +28			iv43	
+event	0x0CF		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY me513a:_GET_PLY +28			iv44	
+event	0x0D0		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY me513a:_GET_PLY +28			iv45	
+event	0x0D1		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY me513a:_GET_PLY +28			iv46	
+event	0x0D2		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY me513a:_GET_PLY +28			iv47	
+event	0x0D3		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY me513a:_GET_PLY +28			iv48	
+event	0x0D4		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_PLY me503a:_GET_PLY me504a:_GET_PLY me506a:_GET_PLY me507a:_GET_PLY me509a:_GET_PLY me510a:_GET_PLY me513a:_GET_PLY +28			iv49	
+event	0x0D5		shared	world map (sky) Cutscene stage 250 Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 +33	62	0	24	me099i:h06 me099i:h06loop1 me099i:h06loop2 me099i:h06loop3 me099i:h06loop4 me250a:h06 me250a:h06loop1 me250a:h06loop2 +38		me099i me250a	0 ev[0xD5] + 1 iv50	
+event	0x0D6		shared	world map (sky) Cutscene stage 250 Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 +33	54	0	30	me099i:h06 me099i:h06loop1 me099i:h06loop2 me099i:h06loop3 me099i:h06loop4 me250a:h06 me250a:h06loop1 me250a:h06loop2 +38		me099i me250a me510a me519a me544a me556a me557a me563a +1	0 ev[0xD6] + 1 iv51	
+event	0x0D8		028	Pirate Isle Great Silver Shrine Delphinus Cutscene stage 250	48	0	62	me002c:c19 me002c:MC0190042LOOP me002c:MC0190043LOOP me002c:MC0190044LOOP me028c:k13 me028c:MK0130003LOOP me028c:MK0130009LOOP me028c:MK0130013LOOP +15		me002c me028c me034a me250a	0 ev[0xD8] + 1	
+event	0x0D9		028	Great Silver Shrine Cutscene stage 250	16	0	15	me028c:MK0130019LOOP me028c:MK0130020LOOP me028c:MK0130021LOOP me028c:MK0130022LOOP me250a:_k12_4 me250a:MK0120001LOOP me250a:MK0120002LOOP me250a:MK0120003LOOP		me028c me250a	0 ev[0xD9] + 1	
+event	0x0DA		028	Great Silver Shrine	4	0	4	me028c:k11 me028c:k11_mloop1 me028c:k11_mloop2		me028c	0 ev[0xDA] + 1	
+event	0x0DC		shared	Cutscene stage 240 Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen +32	39	0	1	me240a:f09 me240a:f09loop10 me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE +30		me240a	0 1 + iv37	
+event	0x0DD		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv38	
+event	0x0DE		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv39	
+event	0x0DF		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv40	
+event	0x0E0		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv41	
+event	0x0E1		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv42	
+event	0x0E2		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv43	
+event	0x0E3		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv44	
+event	0x0E4		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv45	
+event	0x0E5		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv46	
+event	0x0E6		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv47	
+event	0x0E7		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv48	
+event	0x0E8		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv49	
+event	0x0E9		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	0	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28			iv50	
+event	0x0EA		shared	Ship battle: Baltor Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: Belleza +31	36	0	14	me500a:_GET_ENE me503a:_GET_ENE me504a:_GET_ENE me506a:_GET_ENE me507a:_GET_ENE me509a:_GET_ENE me510a:_GET_ENE me513a:_GET_ENE +28		me510a me519a me544a me556a me557a me563a me569a	iv51	
+event	0x0FA		shared	Ship battle: Black Pirates 1 Ship battle: Roc Ship battle: Grendel Ship battle: Giant looper Ship battle: Yeligar +11	66	0	24	me503a:init me503a:toujyou me503a:ransuu me503a:ransuu_2 me513a:init me513a:ransuu me515a:init me527a:init +32		me503a me513a me527a me535a me537a me538a me554a me555a +7	0 1 2 3	
+event	0x101		shared	Ship battle: Baltor Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen +62	0	0	67			me500a me501a me503a me504a me506a me507a me509a me510a +59		
+event	0x102		shared	Ship battle: Baltor Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen +62	0	0	67			me500a me501a me503a me504a me506a me507a me509a me510a +59		
+event	0x105		shared	Ship battle: Baltor Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen +62	0	0	107			me500a me501a me503a me504a me506a me507a me509a me510a +59		
+event	0x106		shared	Ship battle: Baltor Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Belleza +61	0	0	161			me500a me501a me503a me504a me507a me509a me510a me513a +58		
+event	0x107		524	Ship battle: Giant moray	0	0	1			me524a		
+event	0x109		shared	Ship battle: Valuan fleet 2 Ship battle: Recumen Ship battle: De Loco A Ship battle: Valuan fleet 4 Ship battle: Fortress gate +10	0	0	28			me504a me506a me509a me510a me519a me524a me527a me544a +7		
+event	0x10A		shared	Ship battle: Baltor Ship battle: Valuan fleet 1 Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Recumen +62	292	0	67	me500a:_SP_ATTACK me501a:_SP_ATTACK me503a:_SP_ATTACK me504a:_SP_ATTACK me504a:_CAM_CHK me506a:_SP_ATTACK me507a:_SP_ATTACK me509a:_SP_ATTACK +81		me500a me501a me503a me504a me506a me507a me509a me510a +59	0	
+event	0x10B		shared	Ship battle: Valuan fleet 4 Ship battle: Fortress gate Ship battle: Valuan fleet 15 Ship battle 556 Ship battle 557 +2	28	0	0	me510a:_CAM_CHK me519a:_CAM_CHK me544a:_CAM_CHK me556a:_CAM_CHK me557a:_CAM_CHK me563a:_CAM_CHK me569a:_CAM_CHK			0 1	
+event	0x10C		shared	Ship battle: Roc Ship battle: Grendel Ship battle: Giant moray Ship battle: Bluheim Ship battle: Horned creature +8	0	0	40			me513a me515a me524a me531a me532a me535a me547a me576a +5		
+event	0x10D		shared	Ship battle: Valuan fleet 8 Ship battle: Deep Sky enemy 1 Ship battle: Deep Sky enemy 2 Ship battle 562	4	0	37	me518a:init me537a:init me538a:init me562a:init		me503a me504a me513a me523a me527a me532a me537a me538a +29	0	
+event	0x10F		524	Ship battle: Giant moray	0	0	1			me524a		
+event	0x111		509	Ship battle: De Loco A Ship battle: Giant looper Ship battle 578	0	0	5			me509a me527a me578a		
+event	0x113		506	Ship battle: Recumen	1	0	3	me506a:_LASER_CHK		me506a me522a	0	
+flag	0	A	299	Cutscene stage 299	1	0	0	me299a:a00				
+flag	1	A	201	Cutscene stage 201	1	0	1	me201a:a02		me201a		ME355A:a
+flag	2	A	200	Cutscene stage 200	1	0	1	me200a:a03		me200a		ME355A:a
+flag	3	A	101	Valuan Battleship	1	0	2	me101b:a04		me101b		ME355A:a
+flag	4	A	101	Valuan Battleship	1	0	1	me101c:a05		me101c		ME355A:a
+flag	5	A	101	Valuan Battleship	1	0	1	me101c:a06		me101c		ME355A:a
+flag	6	A	shared	Great Silver Shrine Valuan Battleship	2	0	1	me028e:a07 me101c:loop		me032a		ME355A:a
+flag	7	A	032	Albatross	1	0	5	me032a:a08		me002a me028e me032a		ME355A:a
+flag	8	A	099	Pirate Isle	1	0	26	me002a:a09		me002a me002d me033a me099a me099b me099c me099d me099e +14		ME355A:a
+flag	9	A	002	Pirate Isle	1	0	7	me002d:a10		me002d me002e		ME355A:a
+flag	10	A	002	Pirate Isle	2	1	27	me002d:a11 me002d:a16________	me002d:a11________	me002a me002d me002e		ME355A:a
+flag	11	A	002	Cutscene stage 202	1	0	37	me202a:a12		me002a me002d me202a		ME355A:a
+flag	12	A	099	Pirate Isle	1	0	98	me002a:a13		me002a me002d me099a me099b me099c me099d me099e me099f +10		ME355A:a
+flag	13	A	099	Shrine Island	1	0	45	me103b:a14		me002a me099a me099b me099c me099d me099e me099f me099g +11		ME355A:a
+flag	14	A	002	Pirate Isle	2	0	147	me002a:a15 me002d:a16________		me002a me002d me002e me099a		ME355A:a
+flag	15	A	002	Pirate Isle	1	0	8	me002d:a16		me002b me002d		ME355A:a
+flag	16	A	002	Cutscene stage 213	1	0	41	me213a:a17		me002b me002d me002e me099a me099e me213a		ME355A:a
+flag	17	A	099	Pirate Isle	1	0	39	me002b:a18		me002b me002d me099a me099b me099c me099d me099e me099f +10		ME355A:a
+flag	18	A	103	Shrine Island	1	0	2	me103a:a19		me103a		ME355A:a
+flag	19	A	002	Pirate Isle	1	0	13	me002a:a20		me002a		ME355A:a
+flag	20	A	103	Shrine Island	1	0	4	me103b:a21		me103b		ME355A:a
+flag	21	A	002	Pirate Isle	1	0	4	me002a:a25		me002a		ME355A:a
+flag	22	A	002	Pirate Isle	1	0	3	me002a:a26		me002a		ME355A:a
+flag	23	A	002	Pirate Isle	1	0	2	me002d:a27		me002d		ME355A:a
+flag	24	A	002	Pirate Isle	1	0	3	me002a:a28		me002a		
+flag	25	A	103	Shrine Island	1	0	2	me103b:a29		me103b		
+flag	31	A	017	Crescent Isle (base)	1	0	0	me017f:poly				
+flag	50	B	205	Cutscene stage 205	1	0	3	me205a:b01		me002b me205a		ME355A:b
+flag	52	B	033	Little Jack	1	0	6	me033a:b03		me002b me033a		ME355A:b
+flag	53	B	033	Little Jack	1	0	2	me033a:b14		me033a		ME355A:b
+flag	54	B	033	Little Jack	1	0	6	me033a:b11		me033a		ME355A:b
+flag	55	B	099	Little Jack	1	0	51	me033a:b04		me002d me033a me033b me099a me099b me099c me099d me099e +12		ME355A:b
+flag	56	B	004	Sailors' Island	1	0	6	me004a:b12		me004a me099f		ME355A:b
+flag	57	B	004	Sailors' Island	1	0	8	me004a:b05		me004a		ME355A:b
+flag	58	B	shared	Sailors' Island	1	0	9	me004a:b06		me004a me099f		ME355A:b
+flag	59	B	033	world map (sky)	1	0	11	me099f:loop		me033a me033b me099f me205a		ME355A:b
+flag	60	B	shared	Cutscene stage 205	1	0	5	me205a:b07		me033a me099f me205a		ME355A:b
+flag	61	B	033	Little Jack	1	0	9	me033a:b08		me033a me099f		ME355A:b
+flag	62	B	099	world map (sky)	1	0	13	me099f:b09		me033a me099f		ME355A:b
+flag	64	B	004	Sailors' Island	1	0	4	me004a:sentakusi6.8		me004a		ME355A:b
+flag	100	C	243	Cutscene stage 243	1	0	2	me243a:c01		me099f me243a		ME355A:c
+flag	101	C	116	Grand Fortress	1	0	3	me116d:c02		me116d		ME355A:c
+flag	102	C	243	Cutscene stage 243	1	0	3	me243a:c03		me005a me243a		ME355A:c
+flag	103	C	005	Valua Lower City	1	0	2	me005a:c24		me005a		ME355A:c
+flag	104	C	005	Valua Lower City	1	0	31	me005b:c04		me005a me005b		ME355A:c
+flag	105	C	005	Valua Lower City	1	0	24	me005b:c05		me005b		ME355A:c
+flag	106	C	005	Valua Lower City	1	0	2	me005b:c22		me005a me005b		ME355A:c
+flag	107	C	106	Catacombs / execution grounds	1	0	0	me106b:c06				ME355A:c
+flag	108	C	106	Catacombs / execution grounds	1	0	11	me106b:c21		me005a me106a		ME355A:c
+flag	109	C	106	Catacombs / execution grounds	1	0	11	me106c:c07		me005a me106a me106c		ME355A:c
+flag	110	C	106	Catacombs / execution grounds	1	0	3	me106a:c08		me106a me106c		ME355A:c
+flag	111	C	230	Cutscene stage 230	1	0	1	me230a:c09		me230a		ME355A:c
+flag	112	C	107	Valua Upper City / railway	1	0	1	me107a:c10		me106a		ME355A:c
+flag	113	C	253	Cutscene stage 253	1	0	1	me253a:c11		me253a		ME355A:c
+flag	114	C	107	Valua Upper City / railway	1	0	1	me107a:c12		me209a		ME355A:c
+flag	115	C	209	Cutscene stage 209	1	0	2	me209a:c13		me107d me209a		ME355A:c
+flag	116	C	107	Valua Upper City / railway	1	0	0	me107e:c14				ME355A:c
+flag	117	C	209	Cutscene stage 209	1	0	1	me209a:c15		me209a		ME355A:c
+flag	118	C	243	Cutscene stage 243	1	0	1	me243a:c16		me243a		ME355A:c
+flag	119	C	243	Cutscene stage 243	1	0	1	me243a:c17		me243a		ME355A:c
+flag	120	C	shared	Cutscene stage 243	1	0	5	me243a:c18		me002c me002e me243a		ME355A:c
+flag	121	C	002	Pirate Isle	1	0	162	me002c:c19		me002a me002c me002d me002e me033a me033b		ME355A:c
+flag	122	C	099	Pirate Isle	1	0	327	me002e:c20		me002a me002c me002d me002e me004a me008b me013b me013e +18		ME355A:c
+flag	123	C	005	Valua Lower City	2	1	3	me005a:M03005 me005b:c04YES	me005b:c04NO	me005a me005b		
+flag	124	C	209	Cutscene stage 209	1	0	1	me209a:c25		me209a		ME355A:c
+flag	150	D	033	Little Jack	1	0	14	me033a:d01		me008b me033a me099h		ME355A:d
+flag	151	D	008	Maramba	1	0	2	me008b:d02		me008b		ME355A:d
+flag	152	D	008	Maramba	1	0	15	me008a:d03		me008a me008b		ME355A:d
+flag	153	D	008	Cutscene stage 203	1	0	16	me203a:d04		me008a me008b me203a		ME355A:d
+flag	154	D	099	Maramba	1	0	70	me008b:d05		me008a me008b me099a me099b me099c me099d me099e me099f +10		ME355A:d
+flag	155	D	109	Temple of Pyrynn	1	0	4	me109a:d06		me109a		ME355A:d
+flag	156	D	109	Temple of Pyrynn	1	0	9	me109e:d07		me109a me109e me109g		ME355A:d
+flag	157	D	109	Temple of Pyrynn	1	0	2	me109a:d08		me109a		ME355A:d
+flag	158	D	shared	Temple of Pyrynn	1	0	6	me109a:d09		me033a me099b me099h		ME355A:d
+flag	159	D	033	Little Jack	1	0	4	me033a:d10		me033a		ME355A:d
+flag	160	D	033	Little Jack	1	0	2	me033a:d11		me033a		ME355A:d
+flag	161	D	220	Cutscene stage 220	1	0	1	me220a:d12		me220a		ME355A:d
+flag	162	D	099	Cutscene stage 204	1	0	133	me204a:d13		me002c me004a me008a me008b me033a me033b me099a me099b +19		ME355A:d
+flag	200	E	099	Little Jack	1	0	73	me033a:e01		me033a me099a me099b me099c me099d me099e me099f me099g +9		ME355A:e
+flag	201	E	099	Horteka	1	0	19	me010a:e02		me004a me010a me099a me099b me099c me099d me099e me099f +10		ME355A:e
+flag	202	E	010	Horteka	1	0	11	me010b:e03		me010a me010b		ME355A:e
+flag	203	E	shared	Horteka	1	0	44	me010a:e04		me010a me033a me099a me099b me099c me099d me099e me099f +10		ME355A:e
+flag	204	E	241	Cutscene stage 241	1	0	3	me241a:e05		me099h me241a		ME355A:e
+flag	205	E	099	Cutscene stage 241	1	0	72	me241a:e06		me033a me099a me099b me099c me099d me099e me099f me099g +10		ME355A:e
+flag	206	E	099	Cutscene stage 235	1	0	29	me235a:e07		me010a me033a me099a me099b me099c me099d me099e me099f +11		ME355A:e
+flag	208	E	111	Moonstone Mine	1	0	4	me111a:e09		me111a me111b		ME355A:e
+flag	209	E	111	Moonstone Mine	1	0	2	me111d:e10		me111d		ME355A:e
+flag	210	E	111	Moonstone Mine	1	0	12	me111d:e11		me033a me111d me235a		ME355A:e
+flag	211	E	111	Moonstone Mine	1	0	2	me111d:e12		me111d		ME355A:e
+flag	212	E	111	Moonstone Mine	1	0	3	me111d:e13		me111d		ME355A:e
+flag	213	E	099	Cutscene stage 235	1	0	107	me235a:e14		me033a me099a me099b me099c me099d me099e me099f me099g +13		ME355A:e
+flag	214	E			0	0	0					ME355A:e
+flag	215	E	112	Rixis	1	0	3	me112b:e16		me112b me112c		ME355A:e
+flag	216	E	112	Rixis	1	0	2	me112c:e17		me112c		ME355A:e
+flag	217	E	208	Cutscene stage 208	1	0	2	me208a:e18		me208a me241a		ME355A:e
+flag	218	E	241	Cutscene stage 241	1	0	1	me241a:e19		me241a		ME355A:e
+flag	219	E	112	Cutscene stage 215	1	0	14	me215a:e20		me112a me112b me112c me215a		ME355A:e
+flag	220	E	241	Cutscene stage 241	2	0	1	me241a:e21 me241a:e22		me241a		ME355A:e
+flag	221	E			0	0	0					ME355A:e
+flag	222	E	099	Cutscene stage 235	1	0	166	me235a:e23		me010a me010b me033a me099a me099b me099c me099d me099e +14		ME355A:e
+flag	223	E	111	Moonstone Mine	1	0	7	me111c:e25		me111c		ME355A:e
+flag	224	E	111	Moonstone Mine	1	0	0	me111d:e26				ME355A:e
+flag	225	E	111	Moonstone Mine	1	0	33	me111d:e27		me010a me010b me033a me111a me111b me111c me111d		ME355A:e
+flag	226	E	112	Rixis	1	0	0	me112c:e28				ME355A:e
+flag	227	E	112	Rixis	2	0	14	me112c:loop me112c:e29		me112a me112b me112c		ME355A:e
+flag	228	E	112	Rixis	1	0	0	me112c:e30				ME355A:e
+flag	250	F	216	Cutscene stage 216	1	0	3	me216a:f01		me099h me216a		ME355A:f
+flag	251	F	033	Little Jack	1	0	13	me033a:f02		me033a me099h me205a		ME355A:f
+flag	252	F	shared	Cutscene stage 205	1	0	9	me205a:f03		me033a me099h me205a		ME355A:f
+flag	253	F	125	Yellow Moon Temple	2	0	2	me125c:f04 me125c:f05________		me099h me125c		ME355A:f
+flag	254	F	125	Yellow Moon Temple	1	0	4	me125c:f05		me099h me125c		ME355A:f
+flag	255	F	033	world map (sky)	1	0	25	me099h:loop		me033a me033b me099h		ME355A:f
+flag	256	F	033	Cutscene stage 292	1	0	30	me292a:f07		me033a me033b me099h me292a		ME355A:f
+flag	257	F	240	Cutscene stage 240	1	0	3	me240a:f08		me099h me240a		ME355A:f
+flag	258	F	099	Cutscene stage 240	1	0	99	me240a:f09		me033a me033b me099a me099b me099c me099d me099e me099f +11		ME355A:f
+flag	259	F	240	Cutscene stage 240	1	0	2	me240a:f10		me033a me240a		ME355A:f
+flag	260	F	017	Crescent Isle (base)	1	0	2	me017a:f11		me017a		ME355A:f
+flag	261	F	017	Crescent Isle (base)	1	0	3	me017a:f12		me017a		ME355A:f
+flag	262	F	017	Crescent Isle (base)	1	0	2	me017a:f13		me017a		ME355A:f
+flag	263	F	013	Cutscene stage 219	1	0	12	me219a:f14		me013a me013b me013c me017a me219a		ME355A:f
+flag	264	F	013	Nasr (Nasrad)	1	0	2	me013a:f15		me013a		ME355A:f
+flag	265	F	013	Nasr (Nasrad)	1	0	1	me013b:f16		me013b		ME355A:f
+flag	266	F	013	Crescent Isle (base)	1	0	11	me017a:f17		me013a me013b me013c me017a		ME355A:f
+flag	267	F	017	Crescent Isle (base)	1	0	1	me017a:f18		me017a		ME355A:f
+flag	268	F	017	Crescent Isle (base)	1	0	9	me017a:f19		me013b me017a		ME355A:f
+flag	269	F	099	Cutscene stage 222	1	0	36	me222a:f20		me017a me099a me099b me099c me099d me099e me099f me099g +10		ME355A:f
+flag	270	F	013	Cutscene stage 222	1	0	27	me222a:f21		me013a me013b me013c me099m me222a		ME355A:f
+flag	271	F	013	Nasr (Nasrad)	1	0	6	me013b:f24		me013a me013b		ME355A:f
+flag	272	F	013	Nasr (Nasrad)	1	0	41	me013b:f23		me013a me013b me013c		ME355A:f
+flag	273	F	013	Nasr (Nasrad)	1	0	33	me013a:f25		me013a me013b me013c		ME355A:f
+flag	274	F	013	Nasr (Nasrad)	1	0	25	me013a:f26		me013a me013b me013c me017a		ME355A:f
+flag	275	F	shared	Daccat's Island	1	0	21	me115c:f27		me013a me013b me013c me017a me099c me099m me115c		ME355A:f
+flag	276	F	099	world map (sky)	1	0	13	me099c:f28		me099c me099d me099g me099i me099j me099k me099l me099o +4		ME355A:f
+flag	277	F	013	Nasr (Nasrad)	1	0	2	me013b:f29		me013d me099c		ME355A:f
+flag	278	F	013	Nasr (Nasrad)	1	0	2	me013d:f30		me013d		ME355A:f
+flag	279	F	013	Nasr (Nasrad)	1	0	0	me013d:f31				ME355A:f
+flag	280	F	017	Crescent Isle (base)	1	0	10	me017a:f32		me017a		ME355A:f
+flag	281	F	017	Crescent Isle (base)	1	0	1	me017a:loop		me017a		ME355A:f
+flag	282	F	017	Crescent Isle (base)	1	0	11	me017a:f34		me017a		ME355A:f
+flag	283	F	017	Crescent Isle (base)	1	0	0	me017a:loop				ME355A:f
+flag	284	F	017	Crescent Isle (base)	1	0	7	me017a:f36		me017a		ME355A:f
+flag	285	F	017	Crescent Isle (base)	1	0	1	me017a:f12		me017a		
+flag	286	F	017	Crescent Isle (base)	1	0	10	me017a:f37		me017a		ME355A:f
+flag	287	F	013	Nasr (Nasrad)	1	0	3	me013a:f39		me013a		ME355A:f
+flag	288	F	115	Daccat's Island	1	0	9	me115c:f38		me017a me115a me115c		ME355A:f
+flag	289	F	013	Nasr (Nasrad)	1	0	31	me013b:f22		me013a me013b me013c		ME355A:f
+flag	290	F	013	Nasr (Nasrad)	1	0	5	me013b:aika_sarary_get		me013b		ME355A:f
+flag	291	F	115	Daccat's Island	1	0	1	me115a:f40		me115a		ME355A:f
+flag	300	G	230	Cutscene stage 230	1	0	1	me230a:g01		me230a		ME355A:g
+flag	301	G	116	Grand Fortress	1	0	2	me116a:g02		me116a		ME355A:g
+flag	302	G	116	Grand Fortress	1	0	0	me116a:g03				ME355A:g
+flag	303	G	116	Grand Fortress	1	0	1	me116a:g04		me116a		ME355A:g
+flag	304	G	116	Grand Fortress	1	0	7	me116a:g05		me116a		ME355A:g
+flag	305	G	116	Grand Fortress	1	0	7	me116a:g06		me116a		ME355A:g
+flag	306	G	116	Grand Fortress	1	0	1	me116c:g07		me116c		ME355A:g
+flag	307	G	116	Grand Fortress	1	0	3	me116d:g08		me116d		ME355A:g
+flag	308	G	116	Grand Fortress	1	0	8	me116d:g09		me116d me116g		ME355A:g
+flag	309	G	116	Grand Fortress	1	0	3	me116g:g10		me116d me116e me116g		ME355A:g
+flag	310	G	shared	Grand Fortress	1	0	4	me116e:g11		me002c me008b		ME355A:g
+flag	311	G	116	Grand Fortress	1	0	0	me116f:g12				ME355A:g
+flag	312	G	116	Grand Fortress	1	0	0	me116f:g13				ME355A:g
+flag	313	G	243	Cutscene stage 243	1	0	2	me243a:g14		me116e me243a		ME355A:g
+flag	314	G	116	Grand Fortress	1	0	2	me116d:g15		me035g		ME355A:g
+flag	315	G	035	Delphinus	1	0	16	me035g:g16		me002d me017a me034c me034f me035g me035h me035i		ME355A:g
+flag	316	G	099	Delphinus	1	0	510	me035g:g17		me002c me002d me002e me004a me005a me008b me010a me010b +38		ME355A:g
+flag	317	G	shared	Crescent Isle (base)	1	0	43	me017a:g18		me008a me008b me017a me034a me034c me034d me034f me035g +3		ME355A:g
+flag	318	G	017	Crescent Isle (base)	1	0	0	me017a:g19				
+flag	319	G	017	Crescent Isle (base)	1	0	2	me017a:g20		me034a		ME355A:g
+flag	320	G	shared	Delphinus	1	0	137	me034a:g21		me017a me034a me034b me034c me034d me034e me034f me035g +18		ME355A:g
+flag	321	G	018	Esperanza	1	0	12	me018a:g22		me018a me018b		ME355A:g
+flag	322	G	018	Cutscene stage 242	1	0	12	me242a:g23		me018a me018b me242a		ME355A:g
+flag	323	G	shared	Cutscene stage 242	1	0	5	me242a:g24		me018b me034a me242a		ME355A:g
+flag	324	G	034	Delphinus	1	0	2	me034a:g25		me034a		ME355A:g
+flag	325	G	242	Cutscene stage 242	1	0	3	me242a:g26		me034a me242a		ME355A:g
+flag	326	G	034	Delphinus	1	0	2	me034a:g27		me034a		ME355A:g
+flag	327	G	shared	Cutscene stage 242	1	0	90	me242a:g28		me018a me018b me034a me034b me034c me034d me034e me034f +20		ME355A:g
+flag	328	G	116	Grand Fortress	1	0	1	me116b:g30		me116b		ME355A:g
+flag	329	G	242	Cutscene stage 242	1	0	3	me242a:g31		me099i me242a		ME355A:g
+flag	332	G	018	Esperanza	1	0	2	me018a:sisikaba6		me008a		
+flag	333	G	099	Esperanza	1	0	66	me018a:syokuzai2		me013e me099a me099b me099c me099d me099e me099f me099g +10		
+flag	334	G	099	Esperanza	1	0	68	me018a:sisikaba3		me018a me018b me099a me099b me099c me099d me099e me099f +11		
+flag	335	G	018	Esperanza	1	0	5	me018b:M04001		me008a me018a me018b		
+flag	336	G	018	Esperanza	1	0	5	me018b:M04001		me008a me018a me018b		
+flag	337	G	008	Maramba	1	0	3	me008a:M03015		me008a me018a		
+flag	338	G	008	Maramba	1	0	4	me008a:M03015		me008a me018a		
+flag	340	G	116	Grand Fortress	1	0	2	me116d:g32		me116d		
+flag	352	H	099	world map (sky)	1	0	5	me099i:h03		me099i		ME355A:h
+flag	353	H	034	world map (sky)	1	0	95	me099i:h04		me034a me034b me034c me034d me034e me034f me035g me035h +3		ME355A:h
+flag	354	H	099	Cutscene stage 250	1	0	11	me250a:h05		me034b me099i me250a		ME355A:h
+flag	355	H	034	world map (sky) Cutscene stage 250	2	0	103	me099i:h06 me250a:h06		me019a me034a me034b me034c me034d me034e me034f me035g +3		ME355A:h
+flag	356	H	034	Yafutoma	1	0	32	me019a:h07		me019a me034b me034c me034e me034f me035i		ME355A:h
+flag	357	H	099	Cutscene stage 232	1	0	28	me232a:h08		me034b me034c me034e me034f me035i me099a me099b me099c +14		ME355A:h
+flag	358	H	121	Mt. Kazai	1	0	8	me121d:h09		me019a me019d me099i me121b me121d		ME355A:h
+flag	359	H	019	Cutscene stage 232	1	0	7	me232a:h10		me019a me019d me232a		ME355A:h
+flag	360	H	019	Yafutoma	1	0	6	me019d:h11		me019d me121c		ME355A:h
+flag	361	H	019	Cutscene stage 232	1	0	25	me232a:h12		me019a me019b me019c me019d me232a		ME355A:h
+flag	362	H	019	Yafutoma	1	0	12	me019a:h13		me019a me019b me019c me019d		ME355A:h
+flag	364	H	019	Cutscene stage 232	1	0	6	me232a:h15		me019d me232a		ME355A:h
+flag	365	H	019	world map (sky)	1	0	11	me099i:h16		me019b me019c me019d me020a		ME355A:h
+flag	366	H	020	Tenkou Island	1	0	5	me020b:h17		me020a me020b		ME355A:h
+flag	367	H	020	Tenkou Island	1	0	6	me020b:h18		me020a me020b me099i		ME355A:h
+flag	368	H	099	world map (sky)	1	0	6	me099i:h19		me020a me020b me099i		ME355A:h
+flag	369	H	247	Cutscene stage 247	1	0	4	me247a:h20		me034a me034d me035g me247a		ME355A:h
+flag	370	H	247	Cutscene stage 247	1	0	1	me247a:h21		me247a		ME355A:h
+flag	371	H	121	Mt. Kazai	1	0	1	me121a:h22		me121a		
+flag	372	H	247	Cutscene stage 247	1	0	3	me247a:h23		me035a me247a		ME355A:h
+flag	373	H	035	Delphinus	1	0	4	me035a:h24		me035a		ME355A:h
+flag	374	H	247	Cutscene stage 247	1	0	3	me247a:h25		me035a me247a		ME355A:h
+flag	375	H	247	Cutscene stage 247	1	0	1	me247a:h26		me247a		ME355A:h
+flag	376	H	247	Cutscene stage 247	1	0	1	me247a:h27		me247a		ME355A:h
+flag	377	H	019	Cutscene stage 232	1	0	25	me232a:h28		me019a me019b me019c me019d me020a me034a me232a		ME355A:h
+flag	378	H	121	Mt. Kazai	2	0	8	me121a:loop me121a:h29		me019a me099i me121a		ME355A:h
+flag	379	H	099	Delphinus	1	0	645	me034a:h30		me002c me002d me004a me008a me008b me010a me010b me013b +34		ME355A:h
+flag	380	H	019	Yafutoma	1	0	5	me019d:h31		me019b me019c me019d		
+flag	381	H	122	Sargasso	1	0	0	me122b:h32				
+flag	400	I	shared	Cutscene stage 250	2	0	11	me250a:q26 me250a:i01		me013e me017e me099i me235a me250a		ME355A:i
+flag	401	I	034	Crescent Isle (base)	1	0	214	me017c:i02		me017b me017c me017e me017f me034a me034b me034c me034d +23		ME355A:i
+flag	403	I	123	Glacia	1	0	3	me123b:i04		me123b me123c		ME355A:i
+flag	404	I	123	Glacia	1	0	1	me123c:i05		me123c		ME355A:i
+flag	405	I	123	Glacia	1	0	0	me123c:i06				ME355A:i
+flag	406	I	shared	Glacia	1	0	3	me123c:i07		me034b		ME355A:i
+flag	407	I	034	Delphinus	1	0	4	me034b:i08		me034b me123c		ME355A:i
+flag	408	I	034	Delphinus	1	0	195	me034b:i09		me017e me034a me034b me034c me034d me034e me034f me035g +20		ME355A:i
+flag	409	I	034	Crescent Isle (base)	1	0	213	me017c:i10		me005a me005b me017b me017c me017e me017f me034a me034b +24		ME355A:i
+flag	411	I	244	Cutscene stage 244	1	0	2	me244a:i12		me125b me244a		ME355A:i
+flag	412	I	034	Cutscene stage 246	1	0	150	me246a:i13		me004a me017b me017c me017e me017f me034a me034b me034c +9		ME355A:i
+flag	413	I	017	Crescent Isle (base)	1	0	19	me017e:i14		me017b me017c me017e me017f		ME355A:i
+flag	414	I	017	Crescent Isle (base)	1	0	34	me017e:i15		me017b me017c me017e me017f me099i		ME355A:i
+flag	450	J	017	Crescent Isle (base)	1	0	8	me017c:j01		me017b me017c me017e me017f me099k		ME355A:j
+flag	452	J	034	Crescent Isle (base)	1	0	131	me017e:j03		me017b me017e me017f me034a me034b me034c me034d me034e +21		ME355A:j
+flag	453	J	126	Dangral Island	1	0	5	me126d:j04		me126a me126d		ME355A:j
+flag	454	J	126	Dangral Island	1	0	3	me126c:j05		me126b me126c		ME355A:j
+flag	455	J	126	Dangral Island	1	0	9	me126b:j06		me126a me126b		ME355A:j
+flag	457	J	034	Dangral Island	1	0	196	me126d:j08		me004a me008b me013b me013e me017b me017e me017f me034a +25		ME355A:j
+flag	458	J	017	Cutscene stage 250	1	0	25	me250a:j09		me017b me017e me017f me250a		ME355A:j
+flag	459	J	034	Crescent Isle (base)	1	0	245	me017e:j10		me017b me017e me017f me034a me034b me034c me034d me034e +20		ME355A:j
+flag	460	J	shared	Cutscene stage 205	1	0	7	me205a:j11		me034a me099l me099p me099q me205a		ME355A:j
+flag	461	J	shared	Sailors' Island	1	0	86	me004a:j12		me004a me017b me017f me034a me034b me034c me034d me034e +8		ME355A:j
+flag	462	J	127	Deep Sky dungeon	1	0	2	me127a:j13		me127a		ME355A:j
+flag	463	J	127	Deep Sky dungeon	1	0	5	me127b:j14		me017b me017f me127b		ME355A:j
+flag	467	J	127	Deep Sky dungeon	1	0	3	me127b:j18		me127b		ME355A:j
+flag	468	J	034	Deep Sky dungeon	1	0	85	me127b:j19		me034a me034b me034c me034d me034e me034f me035d me035g +4		ME355A:j
+flag	469	J	shared	Delphinus	1	0	9	me034a:j21		me004a me034a me099l me099o me099p me099q		ME355A:j
+flag	470	J	shared	Cutscene stage 243	1	0	5	me243a:j20		me017e me243a		ME355A:j
+flag	471	J	017	Crescent Isle (base)	2	0	7	me017b:j22 me017f:j22		me017b me017d me017e me017f		ME355A:j
+flag	472	J	017	Crescent Isle (base)	2	0	6	me017b:j23 me017f:j23		me017b me017c me017f		ME355A:j
+flag	473	J	017	Crescent Isle (base)	1	0	2	me017c:j24		me017c		ME355A:j
+flag	474	J	099	world map (sky)	4	0	21	me099l:j25 me099o:j25 me099p:j25 me099q:j25		me017e me034b me034c me034e me034f me035i me099l me099o +2		ME355A:j
+flag	500	K	017	Crescent Isle (base)	1	0	8	me017e:k01		me017b me017e me017f		ME355A:k
+flag	501	K	017	Crescent Isle (base)	2	0	4	me017b:k02 me017f:k02		me017b me017f		ME355A:k
+flag	502	K	017	Crescent Isle (base)	2	0	8	me017h:k03 me017i:k03		me017h me017i		ME355A:k
+flag	503	K	017	Crescent Isle (base)	2	0	25	me017h:k04 me017i:k04		me017d me017e me017h me017i		ME355A:k
+flag	504	K	017	Crescent Isle (base)	1	0	6	me017c:k05		me017c me017h me017i		ME355A:k
+flag	505	K	shared	Dangral Island	1	0	5	me126f:k06		me017h me017i me126f		ME355A:k
+flag	506	K	017	Crescent Isle (base)	2	0	4	me017h:k07 me017i:k07		me017h me017i		ME355A:k
+flag	507	K	017	Cutscene stage 230	1	0	35	me230a:k08		me017b me017d me017e me017f me017h me017i me099l me230a		ME355A:k
+flag	509	K	099	world map (sky)	2	0	3	me099a:k10 me099l:k10		me099l		ME355A:k
+flag	510	K	028	Great Silver Shrine	1	0	3	me028c:k11		me028b me028c		ME355A:k
+flag	511	K	250	Cutscene stage 250	1	0	3	me250a:k12		me028c me250a		ME355A:k
+flag	512	K	shared	Great Silver Shrine	1	0	121	me028c:k13		me010b me017b me017c me017d me017e me017f me028a me028c +16		ME355A:k
+flag	515	K	126	Dangral Island	1	0	4	me126d:k16		me126d		ME355A:k
+flag	516	K	126	Dangral Island	1	0	3	me126d:k17		me126d		ME355A:k
+flag	517	K	131	Soltis (final dungeon)	1	0	5	me131g:k18		me131f me131g		ME355A:k
+flag	518	K	131	Soltis (final dungeon)	1	0	12	me131g:k19		me126c me126d me126e me131f me131g		ME355A:k
+flag	519	K	126	Dangral Island	1	0	4	me126d:k20		me126d		ME355A:k
+flag	520	K	126	Dangral Island	1	0	5	me126d:k21		me126c me126d		ME355A:k
+flag	521	K	099	Cutscene stage 250	1	0	765	me250a:k22		me002c me002d me004a me010a me017e me028a me034a me034b +28		ME355A:k
+flag	522	K	017	Crescent Isle (base)	2	0	13	me017h:k23 me017i:k23		me017c me017d me017e me017h me017i me028a		ME355A:k
+flag	523	K	017	Crescent Isle (base)	2	0	11	me017h:k24 me017i:k24		me017b me017c me017d me017e me017f me017h me017i		ME355A:k
+flag	524	K	shared	Cutscene stage 250	1	0	9	me250a:k25		me017b me017f me017h me017i me028c me250a		ME355A:k
+flag	525	K	shared	Cutscene stage 251	1	0	5	me251a:k26		me017h me017i me251a		ME355A:k
+flag	550	L	099	Cutscene stage 249	1	0	14	me249a:l01		me002c me099l me099o me099p me099q me249a		
+flag	551	L	shared	Cutscene stage 250	1	0	134	me250a:l02		me008a me008b me013e me017b me017c me017f me034a me034b +25		
+flag	552	L	017	Crescent Isle (base)	1	0	36	me017c:l03		me010a me017b me017c me017f me034a me034d me035g me099l +3		
+flag	553	L	017	Crescent Isle (base)	2	0	60	me017b:l04 me017f:l04		me017b me017e me017f me017h me017i		
+flag	554	L	017	Crescent Isle (base)	2	2	15	me017b:l05 me017f:l05	me017b:L05________ me017f:L05________	me017b me017f		
+flag	555	L	017	Crescent Isle (base)	2	2	17	me017b:l06 me017f:l06	me017b:L06________ me017f:L06________	me017b me017f		
+flag	556	L	250	Cutscene stage 250	1	0	2	me250a:l07		me017e me250a		
+flag	557	L	249	Cutscene stage 249	1	0	3	me249a:l08		me034a me249a		
+flag	558	L	034	Delphinus	1	0	4	me034a:l09		me034a		
+flag	559	L	249	Cutscene stage 249	1	0	4	me249a:l10		me034a me249a me250a		
+flag	561	L	250	Cutscene stage 250	1	0	1	me250a:l12		me250a		
+flag	562	L	130	Galcian's flagship	1	0	0	me130d:l13				
+flag	563	L	130	Galcian's flagship	1	0	2	me130d:l14		me122a		
+flag	564	L	131	Soltis (final dungeon)	1	0	1	me131i:l15		me131i		
+flag	565	L	shared	Cutscene stage 249	1	0	5	me249a:l16		me017b me017f me034a me249a		
+flag	566	L	shared	Delphinus	1	0	582	me034a:l17		me002c me002d me017b me017e me017f me019b me019c me019d +30		
+flag	567	L	131	Soltis (final dungeon)	1	0	5	me131i:l18		me099q me131e me131i me249a		
+flag	568	L	250	Cutscene stage 250	1	0	2	me250a:l19		me131i me250a		
+flag	569	L	250	Cutscene stage 250	1	0	1	me250a:l20		me250a		
+flag	570	L	shared	Cutscene stage 250 Cutscene stage 298	2	0	0	me250a:l21 me298a:l21				
+flag	571	L	250	Cutscene stage 250	1	0	1	me250a:l22		me250a		
+flag	580	L	099	Cutscene stage 260	2	0	17	me260a:debug0 me260a:q01		me099a me099b me099c me099d me099e me099f me099g me099h +9		
+flag	581	L	260	Cutscene stage 260	2	0	1	me260a:debug0 me260a:q02		me260a		
+flag	582	L	260	Cutscene stage 260	2	0	37	me260a:debug0 me260a:q03		me099a me099b me099c me099d me099e me099f me099g me099h +9		
+flag	583	L	260	Cutscene stage 260	2	0	2	me260a:debug0 me260a:q04		me260a		
+flag	584	L	099	Cutscene stage 260	2	0	23	me260a:debug0 me260a:q05		me004a me008b me013b me013e me099a me099b me099c me099d +13		
+flag	585	L	099	Cutscene stage 260	1	0	34	me260a:q06		me099a me099b me099c me099d me099e me099f me099g me099h +9		
+flag	586	L	shared	Cutscene stage 260	1	0	33	me260a:q07		me002d me002e me004a me008a me008b me013e me099a me099b +14		
+flag	587	L	shared	Little Jack Cutscene stage 250	2	0	10	me033a:q08 me250a:q08		me004a me008b me013b me013e me033a me250a		
+flag	588	L	shared	Little Jack Cutscene stage 250	2	0	10	me033a:q09 me250a:q09		me004a me008b me013b me013e me033a me250a		
+flag	589	L	shared	Cutscene stage 250	1	0	8	me250a:q10		me004a me008b me013b me013e me033a me250a		
+flag	590	L	shared	Cutscene stage 250	1	0	7	me250a:q11		me004a me008b me013b me013e me250a		
+flag	591	L	shared	Cutscene stage 250	1	0	7	me250a:q12		me004a me008b me013b me013e me250a		
+flag	592	L	099	Cutscene stage 250	1	0	25	me250a:q13		me004a me008b me013b me013e me099a me099b me099c me099d +14		
+flag	593	L	shared	Cutscene stage 250	1	0	7	me250a:q14		me004a me008b me013b me013e me250a		
+flag	594	L	099	Cutscene stage 250	1	0	19	me250a:q15		me099a me099b me099c me099d me099e me099f me099g me099h +10		
+flag	595	L	shared	Little Jack Cutscene stage 250	2	0	10	me033a:q16 me250a:q16		me008b me033a me250a		
+flag	596	L	008	Maramba	1	0	10	me008b:q17		me008b me033a me250a		
+flag	597	L	099	Cutscene stage 250	1	0	26	me250a:q18		me099a me099b me099c me099d me099e me099f me099g me099h +9		
+flag	598	L	099	Cutscene stage 250	1	0	25	me250a:q19		me099a me099b me099c me099d me099e me099f me099g me099h +9		
+flag	599	L	250	Cutscene stage 250	1	0	5	me250a:q20		me004a me250a		
+flag	600		004	Sailors' Island	1	0	5	me004a:q21		me004a me250a		
+flag	601		099	Cutscene stage 250	1	0	23	me250a:q22		me099a me099b me099c me099d me099e me099f me099g me099h +9		
+flag	602		099	Cutscene stage 250	1	0	22	me250a:q23		me099a me099b me099c me099d me099e me099f me099g me099h +9		
+flag	603		013	Nasr (Nasrad)	1	0	4	me013e:q24		me013e		
+flag	604		013	Nasr (Nasrad)	1	0	4	me013e:q25		me013e		
+flag	605		250	Cutscene stage 250	1	0	4	me250a:q26		me099q me250a		
+flag	606		250	Cutscene stage 250	1	0	3	me250a:q27		me099q me250a		
+flag	1010		101	Valuan Battleship	0	1	0		me101c:MesWait_a05c05			
+flag	1024		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +4	148	131	579	me002a:M04000 me002a:M04001 me002a:M04010 me002a:M04020 me002a:M04030 me002a:M04040 me002a:M04050 me002a:M04051 +125	me002a:M06000 me002a:M06001 me002a:M06010 me002a:M06020 me002a:M06030 me002a:M06040 me002a:M06050 me002a:M06051 +119	me002a me002b me002c me002d me002e me004a me005a me005b +15		
+flag	1025		115	Crescent Isle (base) Valuan Battleship Moonstone Mine Rixis Daccat's Island +1	8	24	3	me017a:sento_yokusi me101b:AAAAAAAAAA me111d:loop me112b:M06305 me115b:V_A_PCchg_start me115b:A_V_PCchg_start me116d:M04001	me017a:sento_yokusi me101b:M04105 me101b:BBBBBBBBBB me111d:M03000 me112b:M06306 me115b:M04010 me115b:M04012 me115b:M04016 +16	me111d		
+flag	1026		shared	Daccat's Island Cutscene stage 201	2	0	0	me115a:warp_takarajima me201a:a00				ME355A:bc ME355A:de ME355A:fg ME355A:hi ME355A:jk ME355A:l
+flag	1027		shared	Nasr (Nasrad) Daccat's Island Grand Fortress Cutscene stage 201 Cutscene stage 219 +1	11	0	0	me013d:f30 me013d:f31 me115a:warp_takarajima me115b:loop me116a:g04 me201a:a00 me219a:f14 me240a:f10				ME355A:bc ME355A:de ME355A:fg ME355A:hi ME355A:jk ME355A:l
+flag	1028		shared	Pirate Isle Nasr (Nasrad) Daccat's Island Grand Fortress Cutscene stage 219 +1	11	0	0	me002c:c19 me013d:f30 me013d:f31 me115a:warp_takarajima me115b:loop me116d:g09 me219a:f14 me240a:f10				ME355A:bc ME355A:de ME355A:fg ME355A:hi ME355A:jk ME355A:l
+flag	1029		shared	Sailors' Island Maramba Little Jack Delphinus Catacombs / execution grounds +3	24	0	0	me004a:b05 me004a:b12 me008b:d02 me033a:M04001 me033a:d10 me034b:dorasen me034b:girusen me034b:enrisen +16				ME355A:bc ME355A:de ME355A:fg ME355A:hi ME355A:jk ME355A:l
+flag	1030		034	Sailors' Island Delphinus Daccat's Island	18	0	0	me004a:j12 me034b:dorasen me034b:girusen me034b:enrisen me034c:enrisen me034e:dorasen me034e:girusen me034e:enrisen +10				ME355A:bc ME355A:de ME355A:fg ME355A:hi ME355A:jk ME355A:l
+flag	1031		034	Crescent Isle (base) Delphinus Daccat's Island Cutscene stage 222	21	0	0	me017h:k07 me017i:k07 me034b:dorasen me034b:girusen me034b:enrisen me034c:enrisen me034e:dorasen me034e:girusen +13				ME355A:bc ME355A:de ME355A:fg ME355A:hi ME355A:jk ME355A:l
+flag	1032		013	Cutscene stage 201	1	1	170	me201a:a00	me115a:warp_takarajima	me013a me013b me013c me013e me017a me115a me115b		ME355A:bc ME355A:de ME355A:fg ME355A:hi ME355A:jk ME355A:l
+flag	1033		shared	Daccat's Island Grand Fortress Cutscene stage 201 Cutscene stage 219	5	6	7	me115a:warp_takarajima me115b:loop me116a:g04 me201a:a00 me219a:f14	me013d:f30 me013d:f31 me115a:warp_takarajima me115b:loop me240a:f10	me034a me034d me034g me035d me035g me035i		ME355A:bc ME355A:de ME355A:fg ME355A:hi ME355A:jk ME355A:l
+flag	1034		shared	Pirate Isle Daccat's Island Grand Fortress Cutscene stage 219	5	6	5	me002c:c19 me115a:warp_takarajima me115b:loop me116d:g09 me219a:f14	me013d:f30 me013d:f31 me115a:warp_takarajima me115b:loop me240a:f10	me034a me034d me034g me035d me035h		ME355A:de ME355A:fg ME355A:hi ME355A:jk ME355A:l
+flag	1035		shared	Sailors' Island Little Jack Delphinus Cutscene stage 243 Cutscene stage 250	9	16	300	me004a:b05 me033a:M04001 me033a:d10 me034b:dorasen me034e:dorasen me034h:dorasen me035f:dorasen2 me243a:c16 +1	me004a:b12 me008b:d02 me034b:girusen me034b:enrisen me034c:enrisen me034e:girusen me034e:enrisen me034f:enrisen +8	me004a me013e me033a me034b me034e me034h me035f me122a +3		ME355A:bc ME355A:de ME355A:fg
+flag	1036		shared	Delphinus Cutscene stage 250	9	10	307	me034b:enrisen me034c:enrisen me034e:enrisen me034f:enrisen me034h:enrisen me035d:enrisen me035g:g17 me035i:enrisen +1	me004a:j12 me034b:dorasen me034b:girusen me034e:dorasen me034e:girusen me034h:dorasen me034h:girusen me035f:dorasen2 +2	me004a me013e me033a me034b me034c me034e me034f me034h +7		ME355A:hi ME355A:jk
+flag	1037		shared	Crescent Isle (base) Delphinus Daccat's Island Cutscene stage 222 Cutscene stage 250	9	13	301	me017h:k07 me017i:k07 me034b:girusen me034e:girusen me034h:girusen me035f:girusen2 me115b:loop me222a:f20 +1	me034b:dorasen me034b:enrisen me034c:enrisen me034e:dorasen me034e:enrisen me034f:enrisen me034h:dorasen me034h:enrisen +5	me004a me013e me033a me034b me034e me034h me035f me035g +4		ME355A:fg ME355A:l
+flag	1038		201	Cutscene stage 201	1	0	1	me201a:a00		me201a		
+flag	1039		shared	Sailors' Island Crescent Isle (base)	2	0	20	me004a:sentakusi2 me017c:k05bo_flagon		me002d me002e me004a me008a me008b me013e me017c me017e		
+flag	1040		shared	Esperanza	1	0	20	me018a:M03006		me002d me002e me004a me008a me008b me013e me017b me017f +1		
+flag	1041		shared	Crescent Isle (base)	2	0	18	me017e:M03002 me017e:i14		me002d me002e me004a me008a me008b me013e me017e		
+flag	1042		099	Horteka world map (sky)	34	0	43	me010b:hannsu6 me010b:hannsu7 me099a:sentakusi me099b:sentakusi me099c:sentakusi me099d:sentakusi me099e:sentakusi me099f:sentakusi +10		me002d me002e me004a me008a me008b me010b me013e me017b +17		
+flag	1043		shared	Crescent Isle (base)	2	0	27	me017c:k05bo_flagon me017e:M03003		me002d me002e me004a me008a me008b me013e me017c me017e		
+flag	1044		shared	Nasr (Nasrad)	1	0	22	me013d:M03002		me002d me002e me004a me008a me008b me013d me013e me017e		
+flag	1045		shared	Horteka	1	0	39	me010a:thikathika4		me002d me002e me004a me008a me008b me010a me013e me017b +18		
+flag	1046		shared	Cutscene stage 236	1	0	21	me236a:COM_1		me002d me002e me004a me008a me008b me013e me017c me236a		
+flag	1047		017	Nasr (Nasrad)	1	0	50	me013e:M03031		me002d me002e me004a me008a me008b me013e me017d		
+flag	1048		shared	Maramba	1	0	32	me008a:M03007		me002d me002e me004a me008a me008b me013e me017b me017f +2		
+flag	1049		shared	Crescent Isle (base)	3	0	25	me017b:izre me017e:i14 me017f:izre		me002d me002e me004a me008a me008b me013e me017b me017f +2		
+flag	1050		shared	Yafutoma	2	0	36	me019c:M03015		me002d me002e me004a me008a me008b me013e me017b me017f +4		
+flag	1051		shared	Sailors' Island	1	0	28	me004a:crewin		me002d me002e me004a me008a me008b me013e me017b me017f +1		
+flag	1052		shared	Crescent Isle (base) Yafutoma	3	0	25	me017c:k05bo_flagon me019b:M03003		me002d me002e me004a me008a me008b me013e me017b me017c +2		
+flag	1053		017	Cutscene stage 238	1	0	51	me238a:M03000		me002d me002e me004a me008a me008b me013e me017d me238a		
+flag	1054		017	Cutscene stage 237	1	0	56	me237a:COM_2_sel		me002d me002e me004a me008a me008b me013e me017d me237a		
+flag	1055		shared	Delphinus	1	0	30	me035g:M04002		me002d me002e me004a me008a me008b me013e me017b me017f +3		
+flag	1056		shared	Sargasso	2	0	34	me122b:M03000		me002d me002e me004a me008a me008b me013e me017b me017f +6		
+flag	1057		shared	Pirate Isle	2	0	20	me002c:pauget1 me002c:pauget2		me002c me002d me002e me004a me008a me008b me013e me017e		
+flag	1058		shared	Horteka	1	0	22	me010a:tegamikuru		me002d me002e me004a me008a me008b me010a me013e me017b +1		
+flag	1059		shared	Cutscene stage 232	1	0	17	me232a:h28		me002d me002e me004a me008a me008b me013e		
+flag	1060		shared	Sailors' Island	2	0	22	me004a:M03114		me002d me002e me004a me008a me008b me013e me017b me017f		
+flag	1061		034	Delphinus	0	0	9			me034a me034d me034g me035d me035g		
+flag	1062		034	Delphinus	0	0	7			me034a me034d me034g me035d		
+flag	1063		034	Delphinus	0	0	4			me034a me034d me034g me035d		
+flag	1064		034	Delphinus	0	0	4			me034a me034d me034g me035d		
+flag	1065		034	Delphinus	0	0	5			me034b me034f me034h me035f		
+flag	1066		034	Delphinus	0	0	7			me034b me034f me034h me035f me035h		
+flag	1067		034	Delphinus	0	0	5			me034b me034e me034h me035d me035h		
+flag	1068		034	Delphinus	0	0	5			me034b me034e me034h me035d me035h		
+flag	1069		034	Delphinus	0	0	5			me034c me034f me034i me035f me035i		
+flag	1070		034	Delphinus	0	0	4			me034c me034f me034i me035f		
+flag	1071		034	Delphinus	0	0	4			me034c me034e me034h me035f		
+flag	1072		034	Delphinus	0	0	4			me034c me034e me034h me035f		
+flag	1073		034	Delphinus	0	0	14			me034c me034f me034i me035f me035i		
+flag	1074		034	Delphinus	0	0	13			me034c me034f me034i me035f		
+flag	1075		034	Delphinus	0	0	8			me034b me034e me034i me035f		
+flag	1076		034	Delphinus	0	0	8			me034b me034e me034i me035f		
+flag	1077		035	Delphinus	0	0	7			me034b me034e me034h me035d me035g me035h		
+flag	1078		034	Delphinus	0	0	4			me034b me034f me034i me035f		
+flag	1079		034	Delphinus	0	0	5			me034a me034f me034h me035d me035g		
+flag	1080		034	Delphinus	0	0	5			me034c me034f me034h me035f me035i		
+flag	1081		034	Delphinus	0	0	4			me034a me034f me034g me035d		
+flag	1082		034	Delphinus	0	0	5			me034a me034d me034g me035d me035g		
+flag	1084		028	Great Silver Shrine	7	9	0	me028a:init me028a:fyna me028a:ramyres me028a:sonota1 me028a:sonota2 me028a:sonota3 me028a:sonota4	me028a:M04000 me028a:M04001 me028a:M04002 me028a:M04003 me028a:M04004 me028a:M04005 me028a:M04006 me028a:M04007			
+flag	1087		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +133	6741	6322	1	me002a:init me002a:M04000 me002a:M06000 me002a:M04001 me002a:M06001 me002a:M04010 me002a:M06010 me002a:M04020 +3908	me002a:loop me002a:M04000 me002a:M06000 me002a:M04001 me002a:M06001 me002a:M04010 me002a:M06010 me002a:M04020 +3386	me099f		ME199F:init ME355A:init
+flag	1088		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +10	0	0	77			me002a me002c me002d me002e me004a me005b me008a me010a +14		
+flag	1089		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +21	3470	3935	0	me002a:M03000 me002a:M03001 me002a:M03002 me002a:M03003 me002a:M03004 me002a:M03005 me002a:M03006 me002a:M03007 +1224	me002a:M03000 me002a:M03001 me002a:M03002 me002a:M03003 me002a:M03004 me002a:M03005 me002a:M03006 me002a:M03007 +1270			
+flag	1090		099	world map (sky)	20	8	0	me099a:init me099b:init me099c:init me099d:init me099e:init me099f:init me099g:init me099h:init +9	me099i:init me099i:loop			
+flag	1092		297	Cutscene stage 201 Cutscene stage 297	2	2	1	me201a:me201aopt me297a:loop	me201a:me201aopt me297a:loop	me297a		
+flag	1093		201	Cutscene stage 201	1	0	0	me201a:a00				
+flag	1094		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +25	633	710	0	me002a:M04040 me002a:M06040 me002a:M04444 me002a:M04457 me002a:M03000 me002a:M03001 me002a:M03002 me002a:M03003 +501	me002a:init me002a:M04040 me002a:M06040 me002a:M04444 me002a:M04457 me002a:M03000 me002a:M03001 me002a:M03002 +564			
+flag	1096		shared	Sailors' Island Maramba Nasr (Nasrad)	0	0	4			me004a me008b me013b me013e		
+flag	1097		099	Cutscene stage 201	1	0	5	me201a:a00		me099k me099l me099o me099p me099q		
+flag	1098		099	Cutscene stage 201	1	0	32	me201a:a00		me099a me099b me099c me099d me099e me099f me099g me099h +8		
+flag	1099		099	Ship battle: Black Pirates 1 Ship battle: Valuan fleet 2 Ship battle: Roc Ship battle: Giant squid Ship battle: Yafutoman pirates 1 +33	47	40	40	me503a:ES me504a:loop me504a:ES me513a:ES me523a:ES me525a:ES me527a:ES me532a:ES +39	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2	me099f me099g me099h me099i me099j me099k me099l me099o +2		
+flag	1100		250	Nasr (Nasrad) Cutscene stage 250	0	0	3			me013d me250a		
+flag	1101		116	Grand Fortress	5	2	0	me116e:loop me116e:M04001	me116e:loop me116e:M04001			
+flag	1103		099	world map (sky)	1745	1730	0	me099a:loop me099a:kujira me099a:k10 me099a:M03005 me099a:M03007 me099a:M03006 me099a:M03008 me099a:M03000 +666	me099a:init me099a:loop me099a:kujira me099a:k10 me099a:M03005 me099a:M03007 me099a:M03006 me099a:M03008 +650			
+flag	1104		shared	Sargasso Yellow Moon Temple Deep Sky dungeon	7	0	17	me122a:init me125a:init me125b:init me125d:init me127a:init me127b:init me127b:loop		me099a me099b me099c me099d me099e me099f me099g me099h +8		
+flag	1105		099	Little Jack world map (sky) Sargasso Yellow Moon Temple Deep Sky dungeon +2	1805	1755	0	me033a:hak_1st me099a:loop me099a:kujira me099a:hak_1st me099a:M03005 me099a:M03007 me099a:M03006 me099a:M03008 +692	me033a:hak_end me099a:loop me099a:kujira me099a:hak_end me099a:M03005 me099a:M03007 me099a:M03006 me099a:M03008 +654			
+flag	1106		099	world map (sky)	1	1	0	me099i:loop	me099i:loop			
+flag	1121		017	Crescent Isle (base)	2	2	0	me017e:M06103	me017e:M06103			
+flag	1122		017	Crescent Isle (base)	2	4	0	me017e:M06103	me017e:M06103			
+flag	1123		017	Crescent Isle (base)	2	2	0	me017e:M06103	me017e:M06103			
+flag	1124		017	Crescent Isle (base)	2	3	0	me017e:M06103	me017e:M06103			
+flag	1125		017	Crescent Isle (base)	1	2	0	me017e:M06103	me017e:M06103			
+flag	1126		017	Crescent Isle (base)	2	3	0	me017e:M06103	me017e:M06103			
+flag	1127		017	Crescent Isle (base)	1	2	0	me017e:M06103	me017e:M06103			
+flag	1128		017	Crescent Isle (base)	1	3	0	me017e:M06103	me017e:M06103			
+flag	1129		017	Crescent Isle (base)	1	2	0	me017e:M06103	me017e:M06103			
+flag	1130		017	Crescent Isle (base)	2	3	0	me017e:M06103	me017e:M06103			
+flag	1131		017	Crescent Isle (base)	1	2	0	me017e:M06103	me017e:M06103			
+flag	1132		017	Crescent Isle (base)	1	3	0	me017e:M06103	me017e:M06103			
+flag	1133		017	Crescent Isle (base)	1	3	0	me017e:M06103	me017e:M06103			
+flag	1134		099	world map (sky)	1	0	1	me099i:loop		me099i		
+flag	1135		099	world map (sky)	2	0	2	me099i:loop me099j:loop		me099i me099j		
+flag	1136		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	7	me033a:M04521 me099a:M04521 me099b:M04521 me099c:M04521 me099d:M04521 me099e:M04521 me099f:M04521 me099g:M04521 +12		me099i me099j me099k me099l me099o me099p me099q		
+flag	1137		099	world map (sky)	1	0	0	me099k:init				
+flag	1138		099	world map (sky)	16	0	16	me099a:M03018 me099b:M03018 me099c:M03018 me099d:M03018 me099e:M03018 me099f:M03018 me099g:M03018 me099h:M03018 +8		me099a me099b me099c me099d me099e me099f me099g me099h +8		
+flag	1139		116	Grand Fortress	1	0	1	me116e:loop		me116e		
+flag	1140		121	Mt. Kazai	1	0	1	me121b:loop		me121b		
+flag	1141		123	Glacia	1	0	1	me123b:loop		me123b		
+flag	1142		131	Soltis (final dungeon)	1	0	1	me131e:loop		me131e		
+flag	1143		004	Sailors' Island	2	0	2	me004a:M03118 me004a:M04015		me004a		
+flag	1144		112	Rixis	1	0	1	me112b:loop		me112b		
+flag	1145		099	world map (sky)	2	0	2	me099b:M04004 me099h:M04004		me099b me099h		
+flag	1146		130	Galcian's flagship	1	0	1	me130b:M06200		me130b		
+flag	1147		099	world map (sky)	1	0	1	me099p:loop		me099p		
+flag	1149		239	Cutscene stage 239	1	0	1	me239a:M03066		me239a		
+flag	1150		106	Catacombs / execution grounds	1	0	1	me106a:M03000		me106a		
+flag	1280		002	Pirate Isle	1	0	1	me002a:init		me002a		ME355A:a
+flag	1281		103	Shrine Island	1	0	0	me103a:init				ME355A:a
+flag	1282		004	Sailors' Island	1	0	1	me004a:init		me004a		ME355A:a
+flag	1283		116	Grand Fortress	1	0	0	me116a:init				ME355A:a
+flag	1284		005	Valua Lower City	1	0	0	me005a:init				ME355A:a
+flag	1285		125	Yellow Moon Temple	1	0	0	me125c:loop				ME355A:a
+flag	1286		125	Yellow Moon Temple	1	0	0	me125a:loop				ME355A:a
+flag	1287		008	Maramba	1	0	0	me008b:loop				ME355A:a
+flag	1288		099	world map (sky) Temple of Pyrynn	3	0	0	me099b:M04004 me099h:M04004 me109a:init				ME355A:a
+flag	1289		013	Nasr (Nasrad)	1	0	1	me013a:init		me013a		ME355A:a
+flag	1290		018	Esperanza	1	0	0	me018b:loop				ME355A:a
+flag	1291		010	Horteka	1	0	0	me010a:loop				ME355A:a
+flag	1292		112	Rixis	1	0	0	me112a:init				ME355A:a
+flag	1293		111	Moonstone Mine	1	0	0	me111a:init				ME355A:a
+flag	1294		235	Cutscene stage 235	1	0	0	me235a:init				ME355A:a
+flag	1295		019	Yafutoma	1	0	0	me019a:loop				ME355A:a
+flag	1296		121	Mt. Kazai	1	0	0	me121a:loop				ME355A:a
+flag	1297		238	Cutscene stage 238	1	0	0	me238a:init				ME355A:a
+flag	1298		020	Tenkou Island	1	0	0	me020a:init				ME355A:a
+flag	1299		115	Daccat's Island	1	0	0	me115a:init				ME355A:a
+flag	1300		017	Crescent Isle (base)	1	0	0	me017a:loop				ME355A:a
+flag	1301		123	Glacia	1	0	0	me123a:init				ME355A:a
+flag	1302		236	Cutscene stage 236	1	0	0	me236a:init				ME355A:a
+flag	1303		122	Sargasso	1	0	0	me122a:init				ME355A:a
+flag	1304		126	Dangral Island	1	0	0	me126a:loop				ME355A:a
+flag	1305		237	Cutscene stage 237	1	0	0	me237a:init				ME355A:a
+flag	1306		250	Cutscene stage 250	1	0	0	me250a:l02				ME355A:a
+flag	1307		127	Deep Sky dungeon	1	0	0	me127a:init				ME355A:a
+flag	1308		239	Cutscene stage 239	1	0	0	me239a:init				
+flag	1309		123	Glacia	3	0	2	me123d:M04100		me123d		
+flag	1310		123	Glacia	3	0	2	me123d:M04100		me123d		
+flag	1311		123	Glacia	3	0	2	me123d:M04100		me123d		
+flag	1480		099	world map (sky)	96	96	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1481		099	world map (sky)	96	96	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1482		099	world map (sky)	96	96	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1483		099	world map (sky)	96	96	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1484		099	world map (sky)	48	144	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1485		099	world map (sky)	48	144	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1486		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1487		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1488		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1489		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1490		099	world map (sky)	48	144	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1491		099	world map (sky)	32	176	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1492		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1493		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1494		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1495		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1496		099	world map (sky)	48	144	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1497		099	world map (sky)	48	144	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1498		099	world map (sky)	64	128	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1499		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1500		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1501		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1502		099	world map (sky)	0	192	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1503		099	world map (sky)	160	32	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1504		099	world map (sky)	16	176	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1505		099	world map (sky)	16	176	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1506		099	world map (sky)	16	176	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1507		099	world map (sky)	16	176	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1508		099	world map (sky)	16	176	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1509		099	world map (sky)	16	176	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1510		099	world map (sky)	16	176	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1511		099	world map (sky)	1	0	2	me099d:M04013		me099d		
+flag	1512		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	5	me033a:M04543 me099a:M04543 me099b:M04543 me099c:M04543 me099d:M04543 me099e:M04543 me099f:M04543 me099g:M04543 +12		me099k me099l me099o me099p me099q		
+flag	1513		099	world map (sky)	1	0	2	me099i:loop		me099i me122a		
+flag	1514		099	world map (sky)	1	0	1	me099i:M04022		me099i		
+flag	1515		122	Sargasso	1	1	1	me122a:M06600	me122a:M06002	me122a		
+flag	1516		111	Moonstone Mine	1	0	0	me111d:M04112				
+flag	1517		017	Crescent Isle (base)	1	0	1	me017a:loop		me017a		
+flag	1518		004	Sailors' Island	1	0	1	me004a:loop		me004a		
+flag	1519		010	Horteka	1	0	2	me010b:hannsu5		me010b		
+flag	1520		111	Moonstone Mine	1	1	2	me111d:loop	me111d:M04112	me111d		
+flag	1521		013	Nasr (Nasrad)	2	0	2	me013b:M06111 me013b:M06112		me013b		
+flag	1522		109	Temple of Pyrynn	3	2	4	me109c:loop me109c:M04902 me109c:M06600	me109c:loop me109c:M04903	me109c		
+flag	1523		126	Dangral Island	1	0	3	me126b:M04007		me126b		
+flag	1524		126	Dangral Island	1	0	3	me126b:M04004		me126b		
+flag	1525		017	Crescent Isle (base)	1	1	2	me017d:sentakusi5	me017d:ryuukan	me017d		
+flag	1527		010	Horteka	1	0	1	me010a:ozisann1		me010a		
+flag	1528		010	Horteka	1	0	1	me010b:suntimu1		me010b		
+flag	1529		018	Esperanza	1	0	1	me018a:sisikaba3		me018a		
+flag	1530		122	Sargasso	1	3	2	me122a:M03000	me122a:M04000 me122a:M06602 me122a:M06001	me122a		
+flag	1531		013	Nasr (Nasrad)	1	0	1	me013e:dougu		me013e		
+flag	1532		099	world map (sky)	160	32	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1533		099	world map (sky)	144	48	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1534		017	Crescent Isle (base)	2	0	2	me017b:bj22eve me017f:bj22eve		me017b me017f		
+flag	1535		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	20	me033a:M04537 me099a:M04537 me099b:M04537 me099c:M04537 me099d:M04537 me099e:M04537 me099f:M04537 me099g:M04537 +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		
+flag	1536		109	Temple of Pyrynn	1	0	5	me109b:M06430		me109b		
+flag	1537		109	Temple of Pyrynn	1	0	5	me109c:M06430		me109c		
+flag	1539		109	Temple of Pyrynn	1	0	8	me109b:loop		me109b		
+flag	1540		109	Temple of Pyrynn	2	0	7	me109c:loop me109c:effecttest2		me109c		
+flag	1541		109	Temple of Pyrynn	1	0	10	me109d:loop		me109d		
+flag	1542		033	Little Jack	1	0	5	me033a:M04001		me033a		ME355A:c
+flag	1543		109	Temple of Pyrynn	1	0	7	me109d:M04000		me109d		
+flag	1544		109	Temple of Pyrynn	2	0	1	me109g:loop me109g:109eshortcut		me109g		
+flag	1545		109	Temple of Pyrynn	1	0	4	me109e:rathboss		me109e		
+flag	1546		099	Albatross Little Jack Delphinus	14	17	16	me032a:loop me033a:loop me033a:b04 me033a:b08 me033a:d01 me034a:loop me034b:loop me035g:girmaru	me099e:loop me099f:init me099f:loop me099g:loop me099h:init me099i:init me099i:loop me099l:init +3	me099e me099f me099g me099h me099i me099l me099o me099p +1		
+flag	1550		004	Sailors' Island	1	0	4	me004a:M04020		me004a me010a		
+flag	1551		109	Temple of Pyrynn	1	0	0	me109e:M06100				
+flag	1552		101	Valuan Battleship	1	0	2	me101b:loop		me101b		
+flag	1553		101	Valuan Battleship	1	0	3	me101b:M06501		me101b		
+flag	1554		101	Valuan Battleship	2	2	2	me101b:M04100 me101b:M04011	me101b:M04011 me101b:a04add	me101b		
+flag	1555		101	Valuan Battleship	1	0	2	me101b:M04101		me101b		
+flag	1556		101	Valuan Battleship	1	1	2	me101b:M04102	me101b:a04add	me101b		
+flag	1557		101	Valuan Battleship	1	0	1	me101b:loop		me101b		
+flag	1558		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	41	0	0	me033a:M04506 me033a:M04516 me099a:M04506 me099a:M04516 me099b:M04506 me099b:M04516 me099c:M04506 me099c:M04516 +33				
+flag	1560		002	Pirate Isle	1	0	13	me002a:M04444		me002a		
+flag	1561		112	Rixis	2	0	18	me112a:akahame2 me112a:akanikoukan		me112a		
+flag	1562		112	Rixis	2	0	18	me112a:aohame1 me112a:aonikoukan		me112a		
+flag	1563		112	Rixis	1	0	1	me112b:M06010		me112b		
+flag	1564		112	Rixis	2	1	11	me112c:M06001	me112c:loop	me112b me112c		
+flag	1565		115	Daccat's Island	1	0	1	me115a:M04001		me115a		
+flag	1566		115	Daccat's Island	2	0	36	me115b:M06005 me115b:effecttest2		me115a me115b		
+flag	1567		115	Daccat's Island	1	0	3	me115b:M04030		me115b		
+flag	1568		115	Daccat's Island	1	0	3	me115b:M04031		me115b		
+flag	1569		115	Daccat's Island	1	0	21	me115b:M06000		me115b		
+flag	1570		115	Daccat's Island	2	0	23	me115b:M06001 me115b:tobiratest2		me115b		
+flag	1571		115	Daccat's Island	4	0	24	me115b:M06002 me115b:M06003 me115b:aika3 me115b:vaice3		me115b		
+flag	1573		115	Daccat's Island	4	0	20	me115b:M06006 me115b:M06007 me115b:saigoaika me115b:saigovaice		me115b		
+flag	1574		112	Rixis	1	6	4	me112b:M06210	me112a:M06001 me112b:M06212 me112c:M06000 me112c:M06001	me112a me112b me112c		
+flag	1575		112	Rixis	1	6	4	me112b:M06204	me112a:M06001 me112b:M06206 me112c:M06000 me112c:M06001	me112a me112b me112c		
+flag	1576		112	Rixis	1	3	1	me112b:M06200	me112b:M06203 me112c:M06000 me112c:M06001	me112b		
+flag	1577		112	Rixis	1	0	4	me112b:M06304		me112b		
+flag	1578		106	Catacombs / execution grounds	1	0	2	me106a:M06004		me106a		
+flag	1579		106	Catacombs / execution grounds	1	0	2	me106c:M06050		me106c		
+flag	1580		112	Rixis	1	0	4	me112b:M06316		me112b		
+flag	1581		112	Rixis	1	2	10	me112a:aohame2	me112a:aohazusi me112a:akanikoukan	me112a		
+flag	1582		112	Rixis	1	2	10	me112a:akahame1	me112a:akahazusi me112a:aonikoukan	me112a		
+flag	1589		033	world map (sky)	1	0	6	me099h:loop		me033a		ME355A:e
+flag	1590		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	64	me033a:M04506 me099a:M04506 me099b:M04506 me099c:M04506 me099d:M04506 me099e:M04506 me099f:M04506 me099g:M04506 +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		ME355A:e
+flag	1591		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	64	me033a:M04516 me099a:M04516 me099b:M04516 me099c:M04516 me099d:M04516 me099e:M04516 me099f:M04516 me099g:M04516 +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		ME355A:e
+flag	1601		237	Cutscene stage 237	1	0	1	me237a:M04000		me237a		
+flag	1602		236	Cutscene stage 236	1	0	1	me236a:M04001		me236a		
+flag	1603		099	world map (sky)	0	0	1			me099o		
+flag	1604		008	Maramba	1	0	1	me008a:M03007		me008a		
+flag	1606		122	Sargasso	1	0	2	me122a:M06003		me122a		
+flag	1610		099	Daccat's Island	1	0	26	me115a:M04000		me013a me013b me013c me099a me099b me099c me099d me099e +12		ME355A:f
+flag	1613		002	Pirate Isle	1	0	3	me002a:mituketa		me002a		
+flag	1614		002	Pirate Isle	1	0	1	me002a:M03007		me002a		
+flag	1615		002	Pirate Isle	1	0	1	me002b:M03003		me002b		
+flag	1616		017	Crescent Isle (base)	1	0	7	me017e:M06103		me017f		
+flag	1617		017	Crescent Isle (base)	1	1	1	me017f:koi	me017e:M06103	me017e		
+flag	1618		017	Crescent Isle (base)	1	0	7	me017e:M06103		me017f		
+flag	1619		017	Crescent Isle (base)	1	1	0	me017f:koi	me017e:M06103			
+flag	1620		017	Crescent Isle (base)	1	0	7	me017e:M06103		me017f		
+flag	1621		017	Crescent Isle (base)	1	1	0	me017f:koi	me017e:M06103			
+flag	1622		017	Crescent Isle (base)	1	0	7	me017e:M06103		me017f		
+flag	1623		017	Crescent Isle (base)	1	1	0	me017f:koi	me017e:M06103			
+flag	1624		017	Crescent Isle (base)	2	0	10	me017d:kaisouw me017e:kaisouw		me017d		
+flag	1625		017	Crescent Isle (base)	1	0	3	me017d:sentakusi2		me017d me017e		
+flag	1626		017	Crescent Isle (base)	2	0	19	me017d:kaisouw me017e:kaisouw		me017d		
+flag	1627		017	Crescent Isle (base)	1	1	4	me017d:sentakusi4	me017d:arukyu	me017d me017e		
+flag	1628		017	Crescent Isle (base)	2	0	10	me017d:kaisouw me017e:kaisouw		me017d		
+flag	1629		017	Crescent Isle (base)	1	0	3	me017d:sentakusi6		me017d me017e		
+flag	1630		017	Crescent Isle (base)	4	1	4	me017d:sentakusi2 me017d:sentakusi4 me017d:sentakusi5 me017d:sentakusi6	me017e:kaisouw	me017d me017e		
+flag	1631		017	Crescent Isle (base)	1	0	3	me017a:M04100		me017a		
+flag	1632		017	Crescent Isle (base)	1	0	3	me017a:M04101		me017a		
+flag	1633		017	Crescent Isle (base)	1	0	3	me017a:M04102		me017a		
+flag	1634		017	Crescent Isle (base)	1	0	3	me017a:M04103		me017a		
+flag	1635		017	Crescent Isle (base)	1	0	3	me017a:M04104		me017a		
+flag	1636		017	Crescent Isle (base)	1	0	3	me017a:M04200		me017a		
+flag	1637		017	Crescent Isle (base)	1	0	3	me017a:M04201		me017a		
+flag	1638		017	Crescent Isle (base)	1	0	3	me017a:M04202		me017a		
+flag	1639		017	Crescent Isle (base)	1	0	3	me017a:M04203		me017a		
+flag	1640		017	Crescent Isle (base)	1	0	3	me017a:M04204		me017a		
+flag	1641		005	Valua Lower City	1	0	2	me005a:M06005		me005a		
+flag	1642		017	Crescent Isle (base)	4	0	23	me017c:k05i_flag_on me017c:k05bo_flagon me017e:M06103 me017i:init		me017c me017d me017e me028a me126f me230a me243a me250a +1		
+flag	1643		103	Shrine Island Soltis (final dungeon)	2	0	31	me103a:M04000 me131a:M04003		me103a me103b		ME355A:a
+flag	1644		103	Shrine Island Soltis (final dungeon)	2	0	5	me103c:1st_ex_water me131a:M04003		me103b me103c		ME355A:a
+flag	1645		103	Shrine Island Soltis (final dungeon)	2	0	12	me103c:last_ex_water me131a:M04003		me103b me103c		ME355A:a
+flag	1646		103	Shrine Island	1	0	2	me103b:M06010		me103b		ME355A:a
+flag	1647		103	Shrine Island	1	0	2	me103b:M06011		me103b		ME355A:a
+flag	1648		103	Shrine Island	1	0	2	me103b:M06012		me103b		ME355A:a
+flag	1649		103	Shrine Island	1	0	2	me103b:M06013		me103b		ME355A:a
+flag	1650		103	Shrine Island	1	0	3	me103b:M06014		me103b		
+flag	1651		103	Shrine Island	1	0	3	me103b:M06015		me103b		
+flag	1652		103	Shrine Island	1	0	3	me103b:M06016		me103b		
+flag	1653		103	Shrine Island	1	0	2	me103b:M06017		me103b		ME355A:a
+flag	1654		103	Shrine Island	1	0	3	me103b:M06018		me103b		
+flag	1655		103	Shrine Island	1	0	2	me103b:M06019		me103b		ME355A:a
+flag	1656		103	Shrine Island	1	0	3	me103b:M06020		me103b		
+flag	1657				0	0	0					ME355A:j
+flag	1658				0	0	0					ME355A:j
+flag	1659				0	0	0					ME355A:j
+flag	1660		shared	Cutscene stage 205 Cutscene stage 241 Cutscene stage 247 Cutscene stage 249	4	9	4	me205a:loop me241a:loop me247a:loop me249a:loop	me205a:loop me241a:loop me247a:loop me249a:loop	me205a me241a me247a me249a		
+flag	1661		123	Glacia	1	0	1	me123b:penpen		me123b		
+flag	1663		127	Deep Sky dungeon	13	10	0	me127b:loop me127b:M06007 me127b:Effect me127b:Crane me127b:Hazure me127b:Item1 me127b:Item2 me127b:Fship +2	me127b:loop me127b:M06007 me127b:Effect me127b:Crane me127b:Item1 me127b:Item2 me127b:Fship me127b:Delocco +1			
+flag	1664		013	Nasr (Nasrad)	1	0	3	me013b:M03026		me013b me013e		
+flag	1665		013	Nasr (Nasrad)	3	0	2	me013b:M03026		me013e		
+flag	1666		013	Nasr (Nasrad)	1	0	2	me013b:M04531		me013b me013e		
+flag	1667		013	Nasr (Nasrad)	2	0	3	me013e:M03026		me013e		
+flag	1668		017	Crescent Isle (base)	7	0	60	me017b:M04010 me017b:M03100 me017b:M03200 me017f:M04010 me017f:M03100 me017f:M03200		me017b me017e me017f me017h me017i		
+flag	1669		004	Sailors' Island	2	0	2	me004a:M03114		me004a		
+flag	1724		017	Crescent Isle (base)	1	0	2	me017a:M03000		me017a		
+flag	1725		017	Crescent Isle (base)	1	0	2	me017a:M03001		me017a		
+flag	1726		017	Crescent Isle (base)	1	2	3	me017c:loop	me017b:test171 me017f:loop	me017b me017f		
+flag	1727		017	Crescent Isle (base)	1	2	3	me017c:loop	me017b:test171 me017f:loop	me017b me017f		
+flag	1728		106	Catacombs / execution grounds	1	0	2	me106c:M06004		me106a		
+flag	1729		034	Sargasso	1	0	65	me122a:M06602		me034a me034b me034c me034d me034e me034f me035d me035g +2		
+flag	1730		121	Mt. Kazai	1	2	5	me121b:M06502	me121b:loop me121b:M06500	me121b		
+flag	1731		121	Mt. Kazai	1	2	6	me121c:M06502	me121c:M06500 me121d:M04000	me121c		
+flag	1732		121	Mt. Kazai	1	2	4	me121d:M06013	me121d:M04000 me121d:M06010	me121d		
+flag	1733		121	Mt. Kazai	1	0	3	me121b:M04000		me121b		
+flag	1734		121	Mt. Kazai	1	0	3	me121b:M04001		me121b		
+flag	1735		121	Mt. Kazai	1	0	3	me121b:M04002		me121b		
+flag	1736		121	Mt. Kazai	1	0	3	me121b:M04003		me121b		
+flag	1737		121	Mt. Kazai	1	0	9	me121b:M04004		me121b		
+flag	1738		121	Mt. Kazai	1	2	3	me121c:M04201	me121c:M04200 me121d:M04000	me121c		
+flag	1739		121	Mt. Kazai	1	2	5	me121c:M04202	me121c:M04200 me121d:M04000	me121c		
+flag	1740		121	Mt. Kazai	0	1	0		me121d:M04000			
+flag	1741		121	Mt. Kazai	1	2	7	me121c:M04203	me121c:M04203 me121d:M04000	me121c		
+flag	1742		121	Mt. Kazai	1	0	2	me121c:M06001		me121c		
+flag	1743		121	Mt. Kazai	1	0	2	me121c:M06002		me121c		
+flag	1744		121	Mt. Kazai	1	0	2	me121c:M06003		me121c		
+flag	1745		121	Mt. Kazai	1	0	2	me121c:M06004		me121c		
+flag	1746		121	Mt. Kazai	1	0	2	me121c:M06005		me121c		
+flag	1747		121	Mt. Kazai	1	0	2	me121d:loop		me121d		
+flag	1748		126	Dangral Island	1	0	2	me126b:denryoku		me126b		
+flag	1749		126	Dangral Island	1	0	4	me126b:M04211		me126b		
+flag	1750		126	Dangral Island	3	0	4	me126b:M04008 me126c:M04001 me126c:from_b		me126b me126c		
+flag	1751		116	Grand Fortress	3	0	5	me116h:loop me116h:M04000 me116h:M04001		me116h		
+flag	1752		116	Grand Fortress	4	0	4	me116h:loop me116h:M04000 me116h:M04001		me116h		
+flag	1753		035	Sargasso	1	2	37	me122a:init	me122a:M06602 me122a:M06001	me035d me035f		
+flag	1754		035	Yellow Moon Temple	3	7	35	me125a:init me125b:init me125d:init	me125a:M06000 me125a:M06001 me125b:M06000 me125b:M06001 me125d:M06000 me125d:M06001	me035d me035f		
+flag	1755		035	Deep Sky dungeon	2	1	36	me127a:init me127b:init	me127a:M06000	me035d me035f		
+flag	1756		235	Cutscene stage 235	1	0	1	me235a:M03029		me235a		
+flag	1757		002	Pirate Isle	2	0	3	me002a:M06040 me002a:M03023		me002a		
+flag	1758		002	Pirate Isle	1	0	1	me002e:M06101		me002e		
+flag	1759		126	Dangral Island	1	0	1	me126e:shitahe		me126e		
+flag	1760		126	Dangral Island	0	1	0		me126d:sippai			
+flag	1761		099	world map (sky)	1	1	0	me099h:init	me099h:init			
+flag	1762		099	world map (sky)	0	1	1		me099a:loop	me099a		
+flag	1763		099	world map (sky)	0	1	1		me099a:loop	me099a		
+flag	1764		099	world map (sky)	0	2	1		me099a:loop	me099a		
+flag	1765		099	world map (sky)	0	2	2		me099a:loop me099e:loop	me099a me099e		
+flag	1766		099	world map (sky)	0	2	1		me099f:loop	me099f		
+flag	1767		099	world map (sky)	0	1	1		me099f:loop	me099f		
+flag	1768		099	world map (sky)	0	1	1		me099h:loop	me099h		
+flag	1769		099	world map (sky)	0	4	2		me099b:loop me099h:loop	me099b me099h		
+flag	1770		099	world map (sky)	0	1	1		me099h:loop	me099h		
+flag	1771		099	world map (sky)	0	2	1		me099h:loop	me099h		
+flag	1773		099	world map (sky)	0	1	1		me099h:loop	me099h		
+flag	1774		099	world map (sky)	0	1	1		me099h:loop	me099h		
+flag	1775		099	world map (sky)	0	1	1		me099h:loop	me099h		
+flag	1776		099	world map (sky)	0	3	3		me099c:loop me099d:loop me099m:loop	me099c me099d me099m		
+flag	1777		099	world map (sky)	0	2	1		me099h:loop	me099h		
+flag	1778		099	world map (sky)	0	1	1		me099h:loop	me099h		
+flag	1779		099	world map (sky)	0	1	1		me099h:loop	me099h		
+flag	1780		099	world map (sky)	0	1	1		me099m:loop	me099m		
+flag	1781		099	world map (sky)	0	0	2			me099i		
+flag	1782		099	world map (sky)	0	2	1		me099l:loop	me099l		
+flag	1783		099	world map (sky)	0	1	0		me099q:M06499			
+flag	1784		099	world map (sky)	0	3	3		me099c:loop me099d:loop me099m:loop	me099c me099d me099m		
+flag	1785		099	world map (sky)	0	5	1		me099i:loop	me099i		
+flag	1786		099	world map (sky)	0	4	2		me099i:loop me099j:loop	me099i me099j		
+flag	1787		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	0	27	7		me033a:M04521 me099a:M04521 me099b:M04521 me099c:M04521 me099d:M04521 me099e:M04521 me099f:M04521 me099g:M04521 +19	me099i me099j me099k me099l me099o me099p me099q		
+flag	1788		123	Glacia	1	2	2	me123b:M06002	me123b:M06003 me123b:M04000	me123b		
+flag	1789		123	Glacia	1	2	2	me123b:M06006	me123b:M06007 me123b:M04000	me123b		
+flag	1790		123	Glacia	1	2	2	me123b:M06010	me123b:M06011 me123b:M04000	me123b		
+flag	1791		123	Glacia	1	4	2	me123b:M06014	me123b:loop me123b:M06015 me123b:M04000	me123b		
+flag	1792		122	Sargasso	1	5	1	me122a:M06101	me122a:M06100 me122a:M06202 me122a:M06203 me122a:M06205 me122a:M06204	me122a		
+flag	1793		122	Grand Fortress Sargasso	2	5	5	me116d:M06000 me122a:M06100	me122a:M06101 me122a:M06202 me122a:M06203 me122a:M06205 me122a:M06204	me116d me122a		
+flag	1794		122	Grand Fortress Sargasso	2	5	4	me116a:M04004 me122a:M06202	me122a:M06101 me122a:M06100 me122a:M06203 me122a:M06205 me122a:M06204	me116a me122a		
+flag	1795		099	world map (sky) Sargasso Ship battle: Black Pirates 1 Ship battle 550 Ship battle 551 +1	37	197	1	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +13	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +13	me122a		
+flag	1796		099	world map (sky) Sargasso	129	69	1	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +9	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +13	me122a		
+flag	1797		099	world map (sky) Sargasso Ship battle 553 Ship battle 555 Ship battle 560 +2	54	165	1	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +14	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +13	me122a		
+flag	1798		099	world map (sky) Ship battle 556	161	32	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +9	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1799		099	world map (sky) Ship battle: Valuan fleet 8 Ship battle 562	146	48	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +10	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1800		099	world map (sky) Ship battle 559 Ship battle 565 Ship battle 568 Ship battle 572	36	178	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +12	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +10			
+flag	1801		099	world map (sky) Sargasso Ship battle: Valuan fleet 14 Ship battle 563 Ship battle 569	148	64	1	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +12	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me122a		
+flag	1802		099	world map (sky) Ship battle 566 Ship battle 575	114	96	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +10	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	1803		099	Ship battle: Roc Ship battle 576	2	20	10	me513a:init me576a:init	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2	me099f me099g me099h me099i me099j me099k me099l me099o +2		
+flag	1804		099	Ship battle: Giant squid Ship battle 577	2	20	10	me523a:init me577a:init	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2	me099f me099g me099h me099i me099j me099k me099l me099o +2		
+flag	1805		099	Ship battle: Giant looper Ship battle 578	2	20	10	me527a:init me578a:init	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2	me099f me099g me099h me099i me099j me099k me099l me099o +2		
+flag	1806		099	Ship battle: Horned creature Ship battle 579	2	20	10	me532a:init me579a:init	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2	me099f me099g me099h me099i me099j me099k me099l me099o +2		
+flag	1807		008	Maramba	1	0	2	me008a:M03015		me008a		
+flag	1810		008	Maramba	1	0	4	me008a:M03015		me008a me018a		
+flag	1811		008	Maramba	1	0	2	me008a:M03015		me008a		
+flag	1812		018	Esperanza	1	0	1	me018a:syokuzai4		me018a		
+flag	1813		018	Esperanza	1	0	2	me018a:hahaikari1		me018a		
+flag	1814		125	Sargasso Yellow Moon Temple	4	1	0	me122a:init me125a:init me125b:init me125d:init	me122a:init			
+flag	1815		109	Temple of Pyrynn	2	2	4	me109b:M06301 me109b:M06303	me109b:M06300 me109b:M06302	me109b		
+flag	1816		116	Grand Fortress	1	0	1	me116h:M04000		me116h		
+flag	1817		106	Catacombs / execution grounds	1	2	3	me106a:M06100	me106a:loop me106a:M06101	me106a		
+flag	1818		111	Moonstone Mine	1	1	2	me111a:M06150	me111a:M06110	me111a		
+flag	1819		112	Rixis	4	4	3	me112b:loop me112b:M06212 me112b:M06304	me112b:M06211 me112b:M06050 me112c:M06000 me112c:M06001	me112b		
+flag	1820		109	Temple of Pyrynn	2	2	8	me109b:loop me109b:M06200	me109b:loop me109b:M06201	me109b		
+flag	1821		109	Temple of Pyrynn	2	3	9	me109b:loop me109b:M06202	me109b:loop me109b:M06203 me109b:M06204	me109b		
+flag	1825		103	Shrine Island	1	0	1	me103c:M06033		me103c		
+flag	1826		122	Sargasso	1	0	2	me122b:M03000		me122b		
+flag	1827		127	Deep Sky dungeon	1	0	1	me127b:ERIA_IN		me127b		
+flag	1828		020	Tenkou Island	1	0	1	me020a:M06000		me020a		
+flag	1829		020	Tenkou Island	1	0	1	me020a:M06001		me020a		
+flag	1830		020	Tenkou Island	1	0	1	me020a:M06002		me020a		
+flag	1831		099	world map (sky)	10	0	33	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2		me002d me002e me004a me008a me008b me013e me099a me099b +14		
+flag	1832		099	world map (sky)	10	0	33	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2		me002d me002e me004a me008a me008b me013e me099a me099b +14		
+flag	1833		099	world map (sky)	10	0	33	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2		me002d me002e me004a me008a me008b me013e me099a me099b +14		
+flag	1834		099	world map (sky)	10	0	33	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2		me002d me002e me004a me008a me008b me013e me099a me099b +14		
+flag	1835		109	Temple of Pyrynn	1	0	1	me109b:loop		me109b		
+flag	1836		109	Temple of Pyrynn	1	0	1	me109b:loop		me109b		
+flag	1837		109	Temple of Pyrynn	1	0	1	me109c:loop		me109c		
+flag	1838		109	Temple of Pyrynn	1	0	1	me109c:loop		me109c		
+flag	1839		109	Temple of Pyrynn	1	0	1	me109c:loop		me109c		
+flag	1840		109	Temple of Pyrynn	1	0	1	me109c:loop		me109c		
+flag	1841		109	Temple of Pyrynn	1	0	1	me109d:loop		me109d		
+flag	1842		109	Temple of Pyrynn	1	0	1	me109d:loop		me109d		
+flag	1843		121	Mt. Kazai	1	1	2	me121b:loop	me121b:loop	me121b		
+flag	1844		002	Pirate Isle	1	0	1	me002a:M03001		me002a		
+flag	1845		002	Pirate Isle	1	0	1	me002a:M03001		me002a		
+flag	1846		017	Crescent Isle (base)	13	3	2	me017b:yaka_kk me017b:saka_kk me017b:ura_kk me017b:sudeiz me017f:sudeni me017f:saka_kk me017f:ura_kk me017f:koi +2	me017b:sudekira me017e:M06103 me017f:sudekira	me017b me017f		
+flag	1847		017	Crescent Isle (base)	12	3	2	me017b:yaka_ki me017b:saka_ki me017b:ura_ki me017b:sudekira me017f:sudeni2 me017f:saka_ki me017f:ura_ki me017f:hunsui2 +2	me017b:sudeiz me017e:M06103 me017f:sudeiz	me017b me017f		
+flag	1848		099	world map (sky)	1	0	1	me099q:M06499		me099q		
+flag	1849		127	Deep Sky dungeon	2	1	3	me127a:eiraB me127a:M06005	me127a:M06006	me127a		
+flag	1851		099	world map (sky)	1	0	1	me099h:M04036		me099h		
+flag	1853		099	world map (sky)	1	0	1	me099h:loop		me099h		
+flag	1854		236	Cutscene stage 236	1	0	1	me236a:M04001		me236a		
+flag	1855		236	Cutscene stage 236	1	0	1	me236a:M03005		me236a		
+flag	1856		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +98	322	158	209	me002a:M06003 me002b:M06003 me002c:M06003 me002d:loop me002e:loop me004a:loop me004a:hellodomingo me005a:loop +285	me002a:M07001 me002b:M07001 me002c:M07001 me004a:loop me005a:M06101 me005b:M07004 me005b:M07005 me005b:M07000 +126	me002a me002b me002c me002d me002e me004a me005a me005b +99		ME355A:loop
+flag	1857		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +30	122	143	149	me002a:M07001 me002b:M07001 me002c:M07001 me002d:M07000 me002d:M07001 me002e:M07000 me002e:M07001 me004a:M07000 +106	me002a:M06003 me002b:M06003 me002c:M06003 me002d:M07000 me002d:M07001 me002e:M07000 me002e:M07001 me004a:M07000 +107	me002a me002b me002c me002d me002e me004a me005a me005b +67		
+flag	1858		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +24	84	61	104	me002a:M06041 me002b:M06041 me002c:M06041 me002d:M06020 me002d:M06022 me002e:M06020 me002e:M06022 me004a:M06007 +67	me002a:M07041 me002b:M07041 me002c:M07041 me002d:M07004 me002d:M07005 me002e:M07004 me002e:M07005 me004a:M06007 +48	me002a me002b me002c me002d me002e me004a me005a me005b +39		
+flag	1859		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +12	47	36	55	me002a:M07041 me002b:M07041 me002c:M07041 me002d:M06021 me002d:M06023 me002e:M06021 me002e:M06023 me004a:loop +37	me002a:M06041 me002b:M06041 me002c:M06041 me002d:M07004 me002d:M06020 me002d:M07005 me002e:M07004 me002e:M06020 +28	me002a me002b me002c me002d me002e me004a me005a me005b +24		
+flag	1860		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +18	101	61	90	me002a:M07100 me002a:M06450 me002b:loop me002c:M07100 me002c:M06450 me002d:M06023 me002e:M06023 me004a:M06100 +67	me002a:M07100 me002a:M07101 me002c:M07100 me002c:M07101 me002d:M07004 me002d:M07005 me002e:M07004 me002e:M07005 +48	me002a me002b me002c me002d me002e me004a me005b me008a +47		ME355A:maeoki
+flag	1861		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +19	82	41	82	me002a:M06452 me002a:M07101 me002b:loop me002c:loop me002c:M06452 me002c:M07101 me002d:loop me002e:loop +60	me002a:M07100 me002a:M07101 me002c:M07100 me002c:M07101 me010a:M07012 me010a:M07013 me013a:M07000 me013a:M07001 +32	me002a me002b me002c me002d me002e me004a me005b me008a +36		ME355A:sentaku
+flag	1862		shared	Pirate Isle Sailors' Island Maramba Horteka Nasr (Nasrad) +32	67	30	67	me002a:M06451 me002b:loop me002c:M06451 me002d:loop me002e:loop me004a:M03118 me004a:M04015 me008a:M04444 +56	me002a:M07100 me002a:M07101 me002b:loop me002c:M07100 me002c:M07101 me013a:M07001 me013a:M06002 me013d:M07001 +20	me002a me002b me002c me002d me002e me004a me008a me010a +39		ME355A:sentaku
+flag	1863		shared	Pirate Isle Valua Lower City Horteka Nasr (Nasrad) Esperanza +6	20	16	29	me002a:M06452 me002c:M06053 me005b:loop me010a:M06513 me010a:M06514 me010b:onnanoko2 me013b:M04528 me013c:M03007 +12	me002a:M06451 me002c:M07051 me010a:M07008 me010a:M07009 me013d:M07001 me018a:M06015 me019b:M04007 me106a:M06007 +7	me002a me002c me005b me010a me010b me013b me013c me013d +8		
+flag	1864		shared	Pirate Isle Valua Lower City Maramba Horteka Nasr (Nasrad) +5	22	12	19	me002a:loop me002a:kisyougo me002b:loop me002c:loop me002c:M07051 me005b:loop me008a:M04110 me010a:M07014 +9	me002c:M06053 me008a:M04110 me010a:M07014 me010a:M07015 me018a:M06016 me109d:M06020 me111c:M06310 me111c:M07000 +3	me002a me002c me005b me008a me010a me010b me013b me018a +4		
+flag	1865		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +4	21	11	22	me002a:M06053 me002c:loop me002d:loop me002e:loop me004a:M03100 me004a:M04015 me005b:M06201 me005b:M06204 +10	me002a:M07051 me002d:loop me002e:loop me005b:M06202 me005b:M06205 me008a:M04100 me010a:M06013 me018a:M07121 +3	me002a me002c me002d me002e me004a me005b me008a me010a +5		
+flag	1866		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +4	15	7	14	me002a:M07051 me002c:loop me004a:M03101 me005b:M04003 me008a:M04101 me010a:tyourouon2 me013b:M03032 me013c:M04105 +5	me002a:M06053 me005b:M06005 me005b:sentakusi5 me008a:M04101 me112b:loop me126b:M07000	me002a me002c me004a me005b me008a me010a me013b me013c +3		
+flag	1867		shared	Sailors' Island Maramba Horteka Nasr (Nasrad) Esperanza +2	10	3	11	me004a:M03104 me008a:M04102 me010a:kyozinsen3 me013b:M03026 me018a:M03003 me109d:loop me126b:M06001	me008a:M04102 me109d:init me126b:M07000	me004a me008a me010a me013b me018a me109d me126b		
+flag	1868		008	Maramba Horteka Nasr (Nasrad) Esperanza	9	0	10	me008a:M03011 me010a:tyourouon3 me013b:M03030 me018a:M03010		me008a me010a me013b me018a		
+flag	1869		shared	Pirate Isle Maramba Horteka Nasr (Nasrad) Esperanza	6	2	8	me002a:M03002 me008a:M06393 me008a:M07000 me010a:hanasikake me013b:M04523 me018a:M04013	me008a:M07001 me008a:M07000	me002a me008a me010a me013b me018a		
+flag	1870		shared	Maramba Horteka Nasr (Nasrad) Crescent Isle (base) Great Silver Shrine +40	77	51	104	me008a:M07001 me010a:M04050 me013a:M03002 me013b:M06200 me013b:M06202 me013e:M03046 me017b:loop me017h:loop +67	me008a:M06393 me010a:M04051 me013b:M06201 me013b:M06203 me028a:M06010 me028a:M06011 me028a:M06012 me028a:M06013 +42	me008a me010a me013a me013b me013e me017b me017h me017i +59		
+flag	1871		shared	Pirate Isle Maramba Horteka Nasr (Nasrad) Moonstone Mine +7	21	15	23	me002c:M03001 me008a:buki me010a:M04052 me013a:M03002 me013b:M06051 me013b:M06061 me013b:M06203 me013e:M03006 +11	me010a:M04053 me013b:M04051 me013b:M04061 me013b:M06202 me109d:M06020 me111b:loop me111c:M07000 me111d:loop +7	me002c me008a me010a me013a me013b me013e me109d me111b +6		
+flag	1872		shared	Pirate Isle Maramba Horteka Nasr (Nasrad) Moonstone Mine +4	15	6	15	me002c:M03002 me008a:M03012 me010a:sinnkann me013b:M03039 me111d:loop me115b:loop me115b:M06023 me115b:M06024 +5	me109d:M06020 me111d:M04110 me115b:M04074 me116e:M06005 me523a:_TURN_CHK me577a:_TURN_CHK	me002c me008a me010a me013b me111d me115b me523a me577a		
+flag	1873		shared	Sailors' Island Horteka Esperanza Daccat's Island Ship battle: Giant squid +2	21	2	18	me004a:M03111 me010a:obahann me018a:syokuzai2 me115b:loop me523a:_TURN_CHK me547a:_EV_TURN3 me547a:_HP_CHK me577a:_TURN_CHK	me109d:M06020 me115b:init	me004a me010a me018a me109d me115b me523a me547a me577a		
+flag	1874		shared	Pirate Isle Horteka Daccat's Island Ship battle: Zelos	8	2	13	me002a:M03003 me002c:M03004 me002d:M03004 me002e:M03004 me010a:ozisann2 me115b:loop me115b:M06025 me547a:_EV_TURN4	me109d:M06020 me115b:M04071	me002a me002c me002d me002e me010a me109d me115b me547a		
+flag	1875		shared	Pirate Isle Maramba Valuan Battleship Daccat's Island Ship battle: Zelos	14	9	23	me002a:M03004 me002d:M03005 me002e:M03005 me008a:ridecamel me008a:M04701 me008a:M04702 me008a:M04703 me008a:M04704 +6	me008a:M04400 me008a:M04701 me008a:M04702 me008a:M04703 me008a:M04704 me008a:M04705 me101b:M07001 me109d:M06020 +1	me002a me002d me002e me008a me101b me109d me115b me547a		
+flag	1876		115	Pirate Isle Horteka Daccat's Island	5	2	6	me002a:M03005 me010a:yarimoti4 me115b:loop me115b:M06028 me115b:M06029	me109d:M06020 me115b:M04075	me002a me010a me109d me115b		
+flag	1877		shared	Pirate Isle Maramba Horteka Esperanza Daccat's Island +2	9	4	15	me002a:M03009 me002c:M03007 me008a:M04704 me008a:M06499 me010a:yarimoti3 me018a:sisikaba6 me115b:loop me126d:aaa +1	me008a:M04704 me008a:M06498 me109d:M06020 me115b:init	me002a me002c me008a me010a me018a me109d me115b me126d +1		
+flag	1878		shared	Pirate Isle Sailors' Island Horteka Esperanza Daccat's Island	5	1	5	me002a:M03006 me004a:M03102 me010a:yarimoti2 me018a:sisikaba10 me115b:loop	me115b:init	me002a me004a me010a me018a me115b		
+flag	1879		shared	Pirate Isle Horteka Daccat's Island	3	1	3	me002a:M03024 me010a:yarimoti1 me115b:loop	me115b:init	me002a me010a me115b		
+flag	1880		shared	Pirate Isle Sailors' Island Maramba Horteka Nasr (Nasrad) +12	40	39	47	me002a:loop me002b:M03010 me004a:M04800 me004a:M04801 me008a:M03015 me010a:M04054 me013b:M06001 me013e:M06200 +26	me004a:M06050 me004a:M06051 me010a:M04055 me013b:M06001 me013e:M06201 me013e:M06203 me017e:M07001 me017e:M07000 +25	me002a me002b me004a me008a me010a me013b me013e me017e +17		
+flag	1881		shared	Pirate Isle Maramba Horteka Nasr (Nasrad) Tenkou Island +4	32	28	32	me002a:loop me002a:M06051 me002a:M06503 me002b:M03020 me002c:loop me002c:M06051 me002c:M06503 me008a:M03015 +16	me002a:M06050 me002a:M06502 me002c:M06050 me002c:M06502 me013b:M06002 me013b:M06003 me013e:M04061 me013e:M06202 +15	me002a me002b me002c me008a me010a me013b me013e me020a +7		
+flag	1882		shared	Pirate Isle Horteka Nasr (Nasrad) Rixis Grand Fortress +1	14	25	15	me002b:loop me002b:M06503 me010a:tyourou5 me013b:M06032 me013b:M04031 me013e:M06205 me112b:M06305 me116a:2kaiue +6	me002b:M06502 me013b:M06032 me013b:M04030 me013b:M06031 me013e:M06204 me109c:M06011 me109d:M06020 me112b:M06306 +13	me002b me010a me013b me013e me109c me112b me116a me126b +2		
+flag	1883		shared	Pirate Isle Horteka Nasr (Nasrad) Temple of Pyrynn Rixis +2	12	14	8	me002d:M03013 me010a:tyourou6 me013b:M06062 me013b:M04061 me109d:loop me112b:M06305 me116a:loop me116a:3kaiue2 +4	me013b:M06062 me013b:M04060 me109c:M06011 me109d:M06020 me112b:M06306 me112b:SEMESWAIT me116a:2kaiue me116a:1kaisita +6	me002d me010a me013b me109c me109d me112b me116a me126d		
+flag	1884		shared	Pirate Isle Horteka Nasr (Nasrad) Temple of Pyrynn Rixis +2	9	8	11	me002d:M03014 me002e:M03014 me010a:thikathika1 me013b:M06063 me109d:loop me112b:SEMESWAIT me112b:M06312 me115b:loop +1	me013b:M06063 me109b:M06202 me109d:M06020 me112b:M06306 me112b:M06308 me112b:M06309 me112b:M06315 me115b:init	me002d me002e me010a me013b me109b me109d me112b me115b +1		
+flag	1885		shared	Pirate Isle Maramba Horteka Nasr (Nasrad) Crescent Isle (base) +4	12	10	17	me002d:M03015 me008a:M04110 me010a:thikathika2 me013b:M06064 me013e:M06064 me017d:loop me032a:loop me109d:loop +3	me008a:M04110 me013b:M06065 me013e:M06065 me032a:loop me109b:M06202 me109d:M06020 me112b:M06306 me112b:M06310 +2	me002d me008a me010a me013b me013e me017d me032a me109b +3		
+flag	1886		shared	Pirate Isle Maramba Horteka Crescent Isle (base) Temple of Pyrynn +2	8	7	12	me002d:M03016 me008a:M04111 me010a:M06021 me010a:M06023 me017d:loop me109d:loop me112b:M06309 me126d:hasioti7	me008a:M04111 me010a:M06020 me010a:M06022 me109b:M06202 me109d:M06020 me112b:M06306 me112b:M06316	me002d me008a me010a me017d me109b me109d me112b me126d		
+flag	1887		112	Horteka Temple of Pyrynn Rixis	5	4	5	me010a:onnanoko2 me109d:loop me112b:M06310 me112b:M06311 me112b:M06315	me109d:M06020 me112b:M06306 me112b:M06312 me112b:M06314	me010a me109b me109d me112b		
+flag	1888		099	Pirate Isle Crescent Isle (base) world map (sky) Rixis	20	4	38	me002d:M03018 me017d:loop me017d:ryuukan me099a:M03026 me099b:M03026 me099c:M03026 me099d:M03026 me099e:M03026 +12	me112b:M06306 me112b:M06308 me112b:M06309 me112b:M06315	me002d me017d me099a me099b me099c me099d me099e me099f +12		
+flag	1889		002	Pirate Isle	2	0	2	me002d:M03019 me002e:M03019		me002d me002e		
+flag	1890		shared	Pirate Isle Maramba Nasr (Nasrad) Crescent Isle (base) Albatross +7	51	18	36	me002a:loop me002c:loop me008a:loop me008b:M04500 me013a:loop me013b:loop me013c:loop me013d:loop +33	me008a:loop me008b:M06000 me013d:init me017e:M07001 me017e:M07000 me032a:M07000 me032a:M06020 me032a:M07001 +8	me002a me002c me008a me008b me013a me013b me013c me013d +19		
+flag	1891		shared	Pirate Isle Maramba Nasr (Nasrad) world map (sky) Daccat's Island +2	16	15	15	me002a:loop me002d:M03021 me002e:M03021 me008a:loop me008a:M04410 me008b:M04501 me013a:loop me013e:loop +4	me008a:M06000 me008a:M06010 me008a:M06020 me008a:M06030 me008a:M06040 me008a:M06050 me008a:M06060 me008a:M06070 +7	me002a me002d me002e me008a me008b me013a me013e me099h +3		
+flag	1892		shared	Pirate Isle Maramba Nasr (Nasrad) Daccat's Island Grand Fortress	13	20	15	me002a:loop me008a:M04420 me008a:M04430 me013a:loop me115b:VAYSE_bunki me116h:loop	me008a:M06000 me008a:M06010 me008a:M06020 me008a:M06030 me008a:M06040 me008a:M06050 me008a:M06060 me008a:M06070 +12	me002a me008a me013a me115b me116h		
+flag	1893		shared	Pirate Isle Nasr (Nasrad) Daccat's Island Dangral Island Galcian's flagship	22	21	22	me002e:M03023 me013a:loop me013b:loop me013c:loop me013d:loop me013e:loop me115b:AIKA_bunki me126a:loop +8	me013a:loop me013b:loop me013c:loop me013d:loop me013e:loop me115b:M04010 me115b:M04012 me115b:M04016 +13	me002e me013a me013b me013c me013d me013e me115b me126a +8		
+flag	1894		shared	Pirate Isle Nasr (Nasrad) Dangral Island	4	1	3	me002e:M03024 me013a:loop me126b:M04004	me126b:loop	me002e me013a me126b		
+flag	1895		shared	Pirate Isle Nasr (Nasrad) Dangral Island	5	5	6	me002a:M04401 me002c:loop me013e:M03002 me013e:M04527 me126b:M04007	me002c:loop me013e:M06020 me013e:M06030 me013e:M06031 me126b:loop	me002a me002c me013e me126b		
+flag	1896		013	Pirate Isle	1	2	2	me002c:M04201	me013e:M06030 me013e:M06031	me002c me013e		
+flag	1899		013	Nasr (Nasrad)	1	0	1	me013d:loop		me013d		
+flag	1900		shared	Sailors' Island Nasr (Nasrad) Crescent Isle (base) Esperanza Yafutoma +33	180	65	119	me004a:M03100 me013b:M04502 me013b:M04527 me017b:bj22eve me017c:loop me017d:loop me017f:poly me017f:sentakusi1 +139	me013b:M06020 me013b:M06030 me013b:M06031 me017b:loop me017c:loop me017d:loop me018a:M06200 me033a:init +46	me004a me013b me017b me017c me017d me017f me018a me019a +83		
+flag	1901		shared	Pirate Isle Sailors' Island Valua Lower City Horteka Nasr (Nasrad) +23	83	61	74	me002a:loop me002a:kisyougo me004a:M04010 me004a:M04014 me004a:M04011 me004a:M04013 me004a:M04012 me005a:loop +66	me002a:loop me004a:M06000 me004a:M06001 me004a:M04002 me004a:M06003 me004a:M06004 me005a:loop me005b:loop +52	me002a me004a me005a me005b me010a me010c me013b me017b +51		
+flag	1902		shared	Crescent Isle (base) Yafutoma Great Silver Shrine Albatross Delphinus +7	28	6	31	me017b:karifa me017f:maruko me019b:M03003 me019d:M03011 me028a:M04003 me032a:M03023 me034a:haitikesu me034b:haitikesu +20	me101b:M06603 me116e:loop me121b:loop me123b:loop me131e:loop me237a:COM_2_sel	me017b me017f me019d me032a me034a me034b me034c me034d +18		
+flag	1903		shared	Crescent Isle (base) Yafutoma Albatross Delphinus Temple of Pyrynn +3	34	4	29	me017b:maruko me017f:syoki me019b:M03005 me032a:M03100 me034a:kurudasu me034b:kurudasu me034c:kurudasu me034d:kurudasu +21	me109c:M06013 me109c:M06015 me116g:M04003 me116h:M04003	me017b me017f me019b me032a me034a me034b me034c me034d +16		
+flag	1904		shared	Crescent Isle (base) Yafutoma Great Silver Shrine Albatross Delphinus +1	13	0	11	me017f:syoki me019b:M03018 me028a:M04005 me032a:M03017 me034a:loop me034d:loop me034g:loop me035d:loop +1		me017f me019b me032a me034a me034d me034g me035d me035e +1		
+flag	1905		017	Crescent Isle (base) Yafutoma Grand Fortress	8	1	5	me017b:aika me017f:syoki me019b:M04005 me116a:M06000	me019b:M06103	me017b me017f me019b me116a		
+flag	1906		017	Crescent Isle (base) Yafutoma	5	1	5	me017f:urara me019b:M03001	me019b:M06001	me017f me019b		
+flag	1907		019	Yafutoma	0	1	0		me019b:M06002			
+flag	1908		017	Crescent Isle (base)	3	0	1	me017f:aika		me017f		
+flag	1909		017	Crescent Isle (base)	5	0	6	me017b:fina me017e:M03003 me017f:fina		me017b me017e me017f		
+flag	1910		shared	Pirate Isle Sailors' Island Crescent Isle (base) Esperanza Yafutoma +7	45	230	31	me002a:mituketa me004a:loop me004a:hellodomingo me017d:M06100 me017e:test2 me017e:M06103 me018a:init me019b:M03000 +12	me002a:M04040 me004a:wanted_check me004a:ship_battle_giga me004a:ship_battle_arum me004a:ship_battle1 me004a:ship_battle2 me004a:ship_battle3n me004a:ship_battle4n +30	me002a me004a me017d me017e me018a me019b me034b me109a +10		
+flag	1911		shared	Pirate Isle Esperanza Delphinus Temple of Pyrynn Glacia +2	11	1	13	me002a:M04339 me018a:init me034b:init me109a:loop me123d:mondai me522a:_MG_QUI me535a:_TXT_BOLDO	me522a:tokkou_hazure	me002a me018a me034b me109a me123d me535a		
+flag	1912		shared	Pirate Isle Esperanza Glacia Ship battle: Yeligar	5	1	7	me002a:M03101 me018a:init me123d:mondai me535a:_EV_TURN5	me535a:_TURN_CHK	me002a me018a me123d me535a		
+flag	1913		123	Pirate Isle Glacia	4	2	5	me002a:M03102 me123d:M04100	me123d:M04201 me123d:M06003	me002a me123d		
+flag	1914		002	Pirate Isle	1	0	4	me002a:M03103		me002a		
+flag	1915		002	Pirate Isle	1	1	2	me002a:M03000	me002a:M04040	me002a		
+flag	1919		109	Temple of Pyrynn	2	1	1	me109b:loop me109c:M06010	me109c:M06011	me109c		
+flag	1920		shared	Pirate Isle Glacia Cutscene stage 297 Ship battle: Gregorio's flagship Ship battle: Bluheim +1	8	4	14	me002c:loop me123d:M04100 me297a:loop me522a:_TXT_TURN6 me531a:_TURN_CHK me535a:_TXT_TURN3	me123d:M06000 me123d:M06001 me123d:M06002 me297a:loop	me002c me123d me297a me522a me531a me535a		
+flag	1921		123	Pirate Isle Glacia Ship battle: Gregorio's flagship	8	3	5	me002c:loop me123d:M04100 me522a:_TXT_TURN7	me123d:M06000 me123d:M06001 me123d:M06002	me002c me123d me522a		
+flag	1922		123	Glacia Ship battle: Gregorio's flagship	2	1	2	me123d:hidariake me522a:_EV_TURN6_2	me123d:tobira	me123d me522a		
+flag	1923		123	Glacia	1	1	1	me123d:nakaake	me123d:tobira	me123d		
+flag	1924		123	Glacia	1	1	1	me123d:migiake	me123d:tobira	me123d		
+flag	1925		013	Nasr (Nasrad) Glacia	3	2	2	me013e:init me123d:M06003	me013e:init me123d:warp	me013e me123d		
+flag	1930		shared	Pirate Isle Glacia Cutscene stage 200 Cutscene stage 201 Cutscene stage 202 +26	93	33	32	me002a:M04339 me123d:M04200 me200a:loop me201a:loop me202a:loop me203a:loop me204a:loop me205a:loop +23	me002a:M04040 me123d:M04201 me200a:init me201a:init me202a:init me203a:init me204a:init me205a:init +25	me002a me123d me200a me201a me202a me203a me204a me205a +23		
+flag	1931		shared	Pirate Isle Glacia Cutscene stage 216 Ship battle: Bluheim	4	3	4	me002a:M03101 me123d:M04201 me216a:loop me531a:_TXT_TURN6	me002a:M04040 me123d:M04201 me216a:init	me002a me123d me216a me531a		
+flag	1932		shared	Pirate Isle Glacia Ship battle: Bluheim	3	2	4	me002a:M03102 me123d:M04202 me531a:_TXT_TURN3	me002a:M04040 me123d:M06003	me002a me123d me531a		
+flag	1933		002	Pirate Isle Ship battle: Bluheim	2	1	1	me002a:M03103 me531a:_TXT_TURN3	me002a:M04040	me002a		
+flag	1935		shared	Pirate Isle Sailors' Island Valua Lower City Maramba Horteka +22	136	141	141	me002a:soundsakadume me002c:soundsakadume me002d:soundsakadume me004a:soundsakadume me005a:soundsakadume me008a:soundsakadume me008b:soundsakadume me010a:soundsakadume +48	me002a:soundsakadume me002c:soundsakadume me002d:soundsakadume me002e:soundsakadume me004a:soundsakadume me005a:soundsakadume me005b:soundsakadume me008a:soundsakadume +132	me002a me002c me002d me002e me004a me005a me005b me008a +132		
+flag	1936		shared	Pirate Isle Maramba Delphinus Temple of Pyrynn	6	3	6	me002c:M06451 me002c:M07101 me008a:soundsakadume me035b:M04000 me109e:init me109e:M04001	me002c:M06452 me035b:M04001 me109e:M04002	me002c me008a me035b me109e		
+flag	1940		shared	Cutscene stage 250 Ship battle: Gregorio's flagship	2	2	2	me250a:i01 me522a:_SP_ATTACK	me250a:i01 me522a:_SP_ATTACK	me250a me522a		
+flag	1945		033	Little Jack	1	1	1	me033a:b04	me033a:b04	me033a		
+flag	1950		099	world map (sky) Temple of Pyrynn Daccat's Island Sargasso	52	20	52	me099a:loop me099a:M03005 me099b:loop me099b:M03005 me099c:loop me099c:M03005 me099d:loop me099d:M03005 +28	me099a:init me099b:init me099c:init me099d:init me099e:init me099f:init me099g:init me099h:init +12	me099a me099b me099c me099d me099e me099f me099g me099h +12		
+flag	1951		099	world map (sky) Temple of Pyrynn	34	2	34	me099a:M03006 me099b:M03006 me099c:M03006 me099d:M03006 me099e:M03006 me099f:M03006 me099g:M03006 me099h:M03006 +10	me109c:loop me109d:loop	me099a me099b me099c me099d me099e me099f me099g me099h +10		
+flag	1952		099	world map (sky) Temple of Pyrynn	17	1	17	me099a:M03034 me099b:M03034 me099c:M03034 me099d:M03034 me099e:M03034 me099f:M03034 me099g:M03034 me099h:M03034 +9	me109c:loop	me099a me099b me099c me099d me099e me099f me099g me099h +9		
+flag	1953		099	world map (sky) Temple of Pyrynn	17	1	17	me099a:M03004 me099b:M03004 me099c:M03004 me099d:M03004 me099e:M03004 me099f:M03004 me099g:M03004 me099h:M03004 +9	me109c:loop	me099a me099b me099c me099d me099e me099f me099g me099h +9		
+flag	1954		099	world map (sky)	16	0	16	me099a:M03014 me099b:M03014 me099c:M03014 me099d:M03014 me099e:M03014 me099f:M03014 me099g:M03014 me099h:M03014 +8		me099a me099b me099c me099d me099e me099f me099g me099h +8		
+flag	1955		099	world map (sky)	16	0	16	me099a:M03021 me099b:M03021 me099c:M03021 me099d:M03021 me099e:M03021 me099f:M03021 me099g:M03021 me099h:M03021 +8		me099a me099b me099c me099d me099e me099f me099g me099h +8		
+flag	1960		028	Pirate Isle Great Silver Shrine	13	13	16	me002c:c19 me002c:MC0190042LOOP me002c:MC0190043LOOP me028c:k11 me028c:k11_mloop1 me028c:k13 me028c:MK0130013LOOP me028c:MK0130052LOOP	me002c:MC0190042LOOP me002c:MC0190043LOOP me002c:MC0190044LOOP me028c:k11_mloop1 me028c:k11_mloop2 me028c:MK0130003LOOP me028c:MK0130009LOOP me028c:MK0130014LOOP +5	me002c me028c		
+flag	1961		shared	Great Silver Shrine Little Jack Delphinus world map (sky)	6	6	6	me028c:MK0130019LOOP me028c:MK0130020LOOP me028c:MK0130021LOOP me033a:m_loop me034a:h30m_loop3 me099i:h19m_loop	me028c:MK0130020LOOP me028c:MK0130021LOOP me028c:MK0130022LOOP me033a:d01 me034a:MH0300022LOOP me099i:h19	me028c me033a me034a me099i		
+flag	1975		109	Temple of Pyrynn	2	1	1	me109b:M06301 me109b:M06303	me109b:M06202	me109b		
+flag	1976		109	Temple of Pyrynn	2	3	4	me109b:loop me109c:yukaoti	me109b:init me109c:init me109c:M06600	me109b me109c		
+flag	1990		099	world map (sky)	1	0	1	me099i:M04022		me099i		
+flag	1998		099	world map (sky)	1	0	1	me099h:M04004		me099h		
+flag	2047		shared	Ship battle: Baltor Ship battle: Valuan fleet 1 Ship battle: Recumen Ship battle: Belleza Ship battle: De Loco A +24	29	0	0	me500a:init me501a:init me506a:init me507a:init me509a:init me514a:init me515a:init me518a:init +21				
+flag	2048		002	Pirate Isle	6	0	3	me002a:M04900 me002b:M04900 me002c:M04900		me002a me002b me002c		
+flag	2049		002	Pirate Isle	6	0	3	me002a:M04901 me002b:M04901 me002c:M04901		me002a me002b me002c		
+flag	2050		002	Pirate Isle	6	0	3	me002a:M04902 me002b:M04902 me002c:M04902		me002a me002b me002c		
+flag	2051		002	Pirate Isle	4	0	2	me002d:M04100 me002e:M04100		me002d me002e		
+flag	2052		002	Pirate Isle	4	0	2	me002d:M04101 me002e:M04101		me002d me002e		
+flag	2053		004	Sailors' Island	2	0	1	me004a:M04600		me004a		
+flag	2054		004	Sailors' Island	2	0	1	me004a:M04610		me004a		
+flag	2055		005	Valua Lower City	2	0	1	me005a:M04200		me005a		
+flag	2056		005	Valua Lower City	2	0	1	me005b:M04200		me005b		
+flag	2057		008	Maramba	2	0	1	me008a:M04600		me008a		
+flag	2058		008	Maramba	2	0	1	me008a:M04601		me008a		
+flag	2059		008	Maramba	2	0	1	me008a:M04602		me008a		
+flag	2060		008	Maramba	2	0	1	me008a:M04603		me008a		
+flag	2061		008	Maramba	2	0	1	me008a:M04606		me008a		
+flag	2062		008	Maramba	2	0	1	me008a:M04604		me008a		
+flag	2063		008	Maramba	2	0	1	me008a:M04605		me008a		
+flag	2064		010	Horteka	2	0	1	me010a:M04019		me010a		
+flag	2065		010	Horteka	2	0	1	me010a:M04020		me010a		
+flag	2066		010	Horteka	2	0	1	me010a:M04021		me010a		
+flag	2067		010	Horteka	2	0	1	me010b:M04002		me010b		
+flag	2068		013	Nasr (Nasrad)	2	0	1	me013c:M04900		me013c		
+flag	2069		013	Nasr (Nasrad)	2	0	1	me013e:M04900		me013e		
+flag	2070		017	Crescent Isle (base)	2	0	1	me017a:M04950		me017a		
+flag	2071		017	Crescent Isle (base)	2	0	1	me017a:M04951		me017a		
+flag	2072		018	Esperanza	2	0	1	me018a:M04402		me018a		
+flag	2073		018	Esperanza	2	0	1	me018a:M04401		me018a		
+flag	2074		018	Esperanza	2	0	1	me018b:M04400		me018b		
+flag	2075		019	Yafutoma	2	0	1	me019b:M04400		me019b		
+flag	2076		019	Yafutoma	2	0	1	me019b:M04401		me019b		
+flag	2077		028	Great Silver Shrine	2	0	2	me028b:M04300		me028b		
+flag	2078		028	Great Silver Shrine	2	0	2	me028b:M04301		me028b		
+flag	2079		028	Great Silver Shrine	2	0	2	me028b:M04302		me028b		
+flag	2080		028	Great Silver Shrine	2	0	2	me028b:M04303		me028b		
+flag	2081		034	Delphinus	10	0	5	me034a:M04006 me034d:M04006 me034g:M04007 me035d:M04006 me035g:M04004		me034a me034d me034g me035d me035g		
+flag	2082		101	Valuan Battleship	2	0	1	me101b:M04113		me101b		
+flag	2083		101	Valuan Battleship	2	0	1	me101b:M04112		me101b		
+flag	2084		101	Valuan Battleship	2	0	1	me101b:M04110		me101b		
+flag	2085		101	Valuan Battleship	2	0	1	me101b:M04111		me101b		
+flag	2086		103	Shrine Island Soltis (final dungeon)	6	0	3	me103a:M04900 me103a:M04901 me131a:M04901		me103a me131a		
+flag	2087		103	Shrine Island	2	0	1	me103c:M04900		me103c		
+flag	2088		103	Shrine Island	2	0	1	me103b:M04900		me103b		
+flag	2089		106	Catacombs / execution grounds	2	0	1	me106a:M04000		me106a		
+flag	2090		106	Catacombs / execution grounds	2	0	1	me106a:M04001		me106a		
+flag	2091		106	Catacombs / execution grounds	2	0	1	me106a:M04002		me106a		
+flag	2092		106	Catacombs / execution grounds	2	0	1	me106a:M04003		me106a		
+flag	2093		109	Temple of Pyrynn	4	0	1	me109b:loop me109b:M04600		me109b		
+flag	2094		109	Temple of Pyrynn	4	0	1	me109b:loop me109b:M04610		me109b		
+flag	2095		109	Temple of Pyrynn	4	0	1	me109c:loop me109c:M04630		me109c		
+flag	2096		109	Temple of Pyrynn	4	0	1	me109c:loop me109c:M04600		me109c		
+flag	2097		109	Temple of Pyrynn	4	0	1	me109c:loop me109c:M04610		me109c		
+flag	2098		109	Temple of Pyrynn	4	0	1	me109c:loop me109c:M04620		me109c		
+flag	2099		109	Temple of Pyrynn	4	0	1	me109d:loop me109d:M04021		me109d		
+flag	2100		109	Temple of Pyrynn	4	0	1	me109d:loop me109d:M04020		me109d		
+flag	2101		111	Moonstone Mine	2	0	1	me111c:M04900		me111c		
+flag	2102		111	Moonstone Mine	2	0	1	me111c:M04901		me111c		
+flag	2103		111	Moonstone Mine	2	0	1	me111c:M04902		me111c		
+flag	2104		111	Moonstone Mine	2	0	1	me111c:M04903		me111c		
+flag	2105		111	Moonstone Mine	2	0	1	me111c:M04904		me111c		
+flag	2106		111	Moonstone Mine	2	0	1	me111c:M04905		me111c		
+flag	2107		111	Moonstone Mine	2	0	1	me111c:M04906		me111c		
+flag	2108		111	Moonstone Mine	2	0	1	me111d:M04900		me111d		
+flag	2109		111	Moonstone Mine	2	0	1	me111d:M04901		me111d		
+flag	2110		111	Moonstone Mine	2	0	1	me111d:M04902		me111d		
+flag	2111		112	Rixis	2	0	1	me112b:M04000		me112b		
+flag	2112		112	Rixis	4	0	1	me112b:loop me112b:M04001		me112b		
+flag	2113		112	Rixis	2	0	1	me112b:M04002		me112b		
+flag	2114		112	Rixis	2	0	1	me112b:M04003		me112b		
+flag	2115		112	Rixis	2	0	1	me112b:M04004		me112b		
+flag	2116		112	Rixis	2	0	1	me112b:M04005		me112b		
+flag	2117		112	Rixis	2	0	1	me112b:M04006		me112b		
+flag	2118		112	Rixis	2	0	1	me112b:M04007		me112b		
+flag	2119		112	Rixis	2	0	1	me112b:M04008		me112b		
+flag	2120		115	Daccat's Island	2	0	1	me115b:M04500		me115b		
+flag	2121		115	Daccat's Island	2	0	1	me115b:M04501		me115b		
+flag	2122		115	Daccat's Island	2	0	1	me115b:M04502		me115b		
+flag	2123		115	Daccat's Island	4	0	1	me115b:loop me115b:M04503		me115b		
+flag	2124		115	Daccat's Island	2	0	1	me115b:M04504		me115b		
+flag	2125		115	Daccat's Island	2	0	1	me115b:M04505		me115b		
+flag	2126		115	Daccat's Island	2	0	1	me115b:M04506		me115b		
+flag	2127		115	Daccat's Island	2	0	1	me115b:M04507		me115b		
+flag	2128		115	Daccat's Island	2	0	1	me115b:M04508		me115b		
+flag	2129		115	Daccat's Island	2	0	1	me115b:M04509		me115b		
+flag	2130		115	Daccat's Island	2	0	1	me115b:M04510		me115b		
+flag	2131		115	Daccat's Island	2	0	1	me115b:M04511		me115b		
+flag	2132		115	Daccat's Island	2	0	1	me115b:M04512		me115b		
+flag	2133		116	Grand Fortress	4	0	1	me116e:loop me116e:M04900		me116e		
+flag	2134		116	Grand Fortress	2	0	1	me116e:M04901		me116e		
+flag	2135		121	Mt. Kazai	4	0	1	me121b:loop me121b:M04100		me121b		
+flag	2136		121	Mt. Kazai	2	0	1	me121c:M04000		me121c		
+flag	2137		122	Sargasso	2	0	1	me122a:M04600		me122a		
+flag	2138		122	Sargasso	2	0	1	me122a:M04601		me122a		
+flag	2139		122	Sargasso	2	0	1	me122a:M04602		me122a		
+flag	2140		122	Sargasso	2	0	1	me122a:M04603		me122a		
+flag	2141		122	Sargasso	4	0	1	me122a:loop me122a:M04604		me122a		
+flag	2142		122	Sargasso	2	0	1	me122a:M04605		me122a		
+flag	2143		122	Sargasso	2	0	1	me122a:M04606		me122a		
+flag	2144		122	Sargasso	2	0	1	me122b:M04001		me122b		
+flag	2145		123	Glacia	2	0	1	me123b:M04150		me123b		
+flag	2146		123	Glacia	4	0	1	me123b:loop me123b:M04151		me123b		
+flag	2147		123	Glacia	2	0	1	me123b:M04152		me123b		
+flag	2148		123	Glacia	2	0	1	me123b:M04153		me123b		
+flag	2149		123	Glacia	2	0	1	me123b:M04154		me123b		
+flag	2150		130	Galcian's flagship	2	0	1	me130b:M04902		me130b		
+flag	2151		126	Dangral Island	2	0	1	me126b:M04101		me126b		
+flag	2152		126	Dangral Island	2	0	1	me126b:M04102		me126b		
+flag	2153		126	Dangral Island	2	0	1	me126b:M04103		me126b		
+flag	2154		130	Galcian's flagship	2	0	1	me130b:M04903		me130b		
+flag	2155		126	Dangral Island	2	0	1	me126b:M04105		me126b		
+flag	2156		130	Galcian's flagship	2	0	1	me130b:M04900		me130b		
+flag	2157		130	Galcian's flagship	2	0	1	me130b:M04901		me130b		
+flag	2158		131	Soltis (final dungeon)	4	0	1	me131e:loop me131e:M04033		me131e		
+flag	2159		131	Soltis (final dungeon)	2	0	1	me131e:M04030		me131e		
+flag	2160		131	Soltis (final dungeon)	2	0	1	me131e:M04031		me131e		
+flag	2161		125	Yellow Moon Temple	2	0	1	me125a:M04000		me125a		
+flag	2162		125	Yellow Moon Temple	2	0	1	me125a:M04001		me125a		
+flag	2163		106	Catacombs / execution grounds	2	0	1	me106c:M04000		me106c		
+flag	2164		106	Catacombs / execution grounds	2	0	1	me106c:M04001		me106c		
+flag	2165		019	Yafutoma	2	0	1	me019d:M04400		me019d		
+flag	2166		122	Sargasso	2	0	1	me122a:M04607		me122a		
+flag	2180		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2181		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2182		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2183		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2184		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2185		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2186		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2187		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2188		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2189		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2190		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2191		099	world map (sky)	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:loop +9				
+flag	2192		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2193		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2194		099	world map (sky) Valuan Battleship	17	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +9				
+flag	2195		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2197		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2198		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2199		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2200		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2202		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2203		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2205		099	world map (sky)	16	0	0	me099a:nafuda me099b:nafuda me099c:nafuda me099d:nafuda me099e:nafuda me099f:nafuda me099g:nafuda me099h:nafuda +8				
+flag	2206		239	Cutscene stage 239	1	0	0	me239a:init				
+flag	2207		099	world map (sky)	1	0	0	me099k:init				
+flag	2525		123	Glacia	1	2	3	me123b:M06014	me123b:M06015 me123b:M04001	me123b		
+flag	2526		008	Maramba	1	0	4	me008a:init		me008a me018a		
+flag	2527		002	Pirate Isle	1	0	1	me002a:M03003		me002a		
+flag	2528		099	world map (sky)	148	80	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:init me099f:murahune me099g:init +18	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	2529		099	world map (sky)	148	80	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:init me099f:murahune me099g:init +18	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	2530		099	world map (sky)	52	16	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:init me099f:murahune me099g:init +18	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	2531		099	world map (sky)	148	80	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:init me099f:murahune me099g:init +18	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	2532		018	Esperanza	1	0	1	me018a:sisikaba2		me018b		
+flag	2533		018	Esperanza	1	0	3	me018a:init		me018a		
+flag	2534		123	Glacia	1	0	1	me123d:M04100		me123d		
+flag	2535		010	Horteka	1	0	1	me010b:M06020		me010b		
+flag	2536		010	Horteka	1	0	3	me010b:hannsu6		me010b		
+flag	2537		099	world map (sky)	2	2	0	me099o:loop me099p:loop	me099o:loop me099p:loop			
+flag	2538		017	Crescent Isle (base)	2	0	1	me017e:M03003		me017e		
+flag	2539		116	Grand Fortress	1	0	1	me116h:loop		me116h		
+flag	2540		017	Crescent Isle (base)	2	0	2	me017h:maruko me017i:maruko		me017h me017i		
+flag	2541		017	Crescent Isle (base)	2	0	2	me017h:moegi me017i:moegi		me017h me017i		
+flag	2542		017	Crescent Isle (base)	2	0	2	me017h:kirara me017i:kirara		me017h me017i		
+flag	2543		017	Crescent Isle (base)	2	0	2	me017h:izu me017i:izu		me017h me017i		
+flag	2544		028	Great Silver Shrine	1	0	1	me028b:gaiheki		me028b		
+flag	2545		017	Crescent Isle (base)	1	0	1	me017d:sentakusi7		me017d		
+flag	2546		099	world map (sky)	1	0	1	me099h:loop		me099h		
+flag	2548		002	Pirate Isle	1	0	2	me002e:M03024		me002e		
+flag	2549		103	Shrine Island	1	0	2	me103b:M04000		me103b		
+flag	2550		103	Shrine Island	1	0	2	me103b:M04002		me103b		
+flag	2551		103	Shrine Island	1	0	2	me103b:M04003		me103b		
+flag	2552		103	Shrine Island	1	0	2	me103b:M04004		me103b		
+flag	2553		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	20	me033a:M04517 me099a:M04517 me099b:M04517 me099c:M04517 me099d:M04517 me099e:M04517 me099f:M04517 me099g:M04517 +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		
+flag	2554		019	Yafutoma	1	0	1	me019b:M03003		me019b		
+flag	2556		101	Valuan Battleship	1	1	8	me101b:BBBBBBBBBB	me101b:AAAAAAAAAA	me101b		
+flag	2558		122	Sargasso	1	0	1	me122a:loop		me122a		
+flag	2559		115	Daccat's Island	1	0	1	me115b:loop		me115b		
+flag	2561		002	Pirate Isle Shrine Island	2	1	1	me002d:loop me103b:M04999	me002c:loop	me103b		
+flag	2562		112	Rixis	1	0	1	me112a:M04999		me112a		
+flag	2564		109	Temple of Pyrynn	1	0	1	me109c:M04999		me109c		
+flag	2565		111	Moonstone Mine	1	0	1	me111c:M04999		me111c		
+flag	2566		112	Rixis	1	0	1	me112b:M04999		me112b		
+flag	2567		115	Daccat's Island	1	0	1	me115a:M04999		me115a		
+flag	2568		121	Mt. Kazai	1	0	1	me121c:M04999		me121c		
+flag	2569		123	Glacia	2	0	2	me123a:M04999 me123d:M04999		me123a me123d		
+flag	2570		123	Glacia	1	0	1	me123b:M04999		me123b		
+flag	2571		111	Moonstone Mine	1	0	1	me111b:M04999		me111b		
+flag	2572		235	Cutscene stage 235	1	0	1	me235a:M04999		me235a		
+flag	2573		131	Soltis (final dungeon)	1	0	1	me131c:M04999		me131c		
+flag	2574		115	Daccat's Island	1	0	1	me115b:M04999		me115b		
+flag	2575		239	Cutscene stage 239	1	0	1	me239a:M04999		me239a		
+flag	2576		002	Pirate Isle	3	1	2	me002d:loop me002d:M04999 me002e:M04999	me002c:loop	me002d me002e		
+flag	2577		002	Pirate Isle Sailors' Island	2	1	1	me002d:loop me004a:M04999	me002c:loop	me004a		
+flag	2578		131	Soltis (final dungeon)	1	0	1	me131e:M04999		me131e		
+flag	2579		008	Maramba	1	0	1	me008a:M04999		me008a		
+flag	2580		010	Horteka	1	0	1	me010a:M04999		me010a		
+flag	2581		013	Nasr (Nasrad)	1	0	1	me013e:M04901		me013e		
+flag	2582		017	Crescent Isle (base)	4	0	4	me017b:M04999 me017f:M04999 me017h:M04999 me017i:M04999		me017b me017f me017h me017i		
+flag	2583		018	Esperanza	1	0	1	me018a:M04999		me018a		
+flag	2584		019	Yafutoma	1	0	1	me019b:M04999		me019b		
+flag	2585		020	Tenkou Island	1	0	1	me020a:M04999		me020a		
+flag	2586		236	Cutscene stage 236	1	0	3	me236a:M04999		me236a		
+flag	2587		034	Delphinus	4	0	4	me034b:M04999 me034e:M04999 me034h:M04999 me035h:M04999		me034b me034e me034h me035h		
+flag	2588		237	Cutscene stage 237	1	0	1	me237a:M04999		me237a		
+flag	2590		017	Crescent Isle (base)	1	0	1	me017e:M04999		me017e		
+flag	2594		125	Yellow Moon Temple	1	0	1	me125c:M04100		me125c		
+flag	2595		125	Yellow Moon Temple	1	0	1	me125c:M04101		me125c		
+flag	2596		125	Yellow Moon Temple	1	0	1	me125c:M04102		me125c		
+flag	2761		008	Maramba	0	0	1			me008b		
+flag	2763		004	Sailors' Island	0	0	1			me004a		
+flag	2764		099	world map (sky)	0	0	16			me099a me099b me099c me099d me099e me099f me099g me099h +8		
+flag	2765		013	Nasr (Nasrad)	0	0	1			me013e		
+flag	2766		099	world map (sky)	0	0	16			me099a me099b me099c me099d me099e me099f me099g me099h +8		
+flag	2770		099	world map (sky)	0	16	0		me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	2771		shared	Little Jack world map (sky) Cutscene stage 250	21	20	0	me033a:q09_end me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune +13	me004a:sentakusi me008b:girudo me013b:girudo me013e:girudo me013e:girudo2			
+flag	2772		099	world map (sky)	32	16	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	2773		099	world map (sky)	32	16	0	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8	me099a:murahune me099b:murahune me099c:murahune me099d:murahune me099e:murahune me099f:murahune me099g:murahune me099h:murahune +8			
+flag	2774		099	world map (sky)	1	0	1	me099f:loop		me099f		
+flag	2775		099	world map (sky)	16	10	13	me099a:M03601 me099b:M03601 me099c:M03601 me099d:M03601 me099e:M03601 me099f:M03601 me099g:M03601 me099h:M03601 +8	me099f:init me099g:init me099h:init me099i:init me099j:init me099k:init me099l:init me099o:init +2	me033a me099f me099g me099h me099i me099j me099k me099l +4		
+flag	2776		099	world map (sky)	16	8	9	me099a:M03602 me099b:M03602 me099c:M03602 me099d:M03602 me099e:M03602 me099f:M03602 me099g:M03602 me099h:M03602 +8	me099g:init me099i:init me099j:init me099k:init me099l:init me099o:init me099p:init me099q:init	me099g me099i me099j me099k me099l me099o me099p me099q +1		
+flag	2777		099	world map (sky)	16	5	6	me099a:M03603 me099b:M03603 me099c:M03603 me099d:M03603 me099e:M03603 me099f:M03603 me099g:M03603 me099h:M03603 +8	me099k:init me099l:init me099o:init me099p:init me099q:init	me099k me099l me099o me099p me099q me250a		
+flag	2778		099	world map (sky)	1	1	2	me099q:M04014	me099q:init	me099q me250a		
+flag	2780		004	Sailors' Island	1	0	1	me004a:M04723		me004a		
+flag	2824		shared	Sailors' Island Delphinus	0	0	10			me004a me034a me034d me035g		
+flag	2830		shared	Pirate Isle Sailors' Island Maramba Nasr (Nasrad)	119	17	17	me002d:M04111 me002d:M04112 me002e:M04111 me002e:M04112 me004a:M04010 me004a:M04014 me004a:M04011 me004a:M04013 +9	me002d:M04111 me002d:M04112 me002e:M04111 me002e:M04112 me004a:M04010 me004a:M04014 me004a:M04011 me004a:M04013 +9	me002d me002e me004a me008a me008b me013e		
+flag	2831		033	Little Jack	1	1	0	me033a:q16	me033a:q16			
+flag	2847		017	Sailors' Island Crescent Isle (base)	15	13	0	me004a:init me004a:q20 me004a:q21 me017a:f32 me017b:l05 me017e:init me017e:i14 me017e:i15 +3	me004a:loop me004a:Q20_end me004a:Q21_end me017a:f32 me017b:j23 me017b:l05 me017e:test2 me017e:i14 +4			
+flag	2850		099	world map (sky)	0	0	1			me099q		
+flag	2852		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	0	0	36			me033a me099a me099b me099c me099d me099e me099f me099g +12		
+flag	2855		116	Grand Fortress	1	0	1	me116a:M04052		me116a		
+flag	2856		099	Cutscene stage 250	1	1	1	me250a:l02	me099p:soundsakadume	me099p		
+flag	2857		116	Grand Fortress	3	3	0	me116c:g07	me116c:g07			
+flag	2860		201	Cutscene stage 201	0	0	1			me201a		
+flag	2900		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04500 me099a:M04500 me099b:M04500 me099c:M04500 me099d:M04500 me099e:M04500 me099f:M04500 me099g:M04500 +12				
+flag	2901		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04501 me099a:M04501 me099b:M04501 me099c:M04501 me099d:M04501 me099e:M04501 me099f:M04501 me099g:M04501 +12				
+flag	2906		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04506 me099a:M04506 me099b:M04506 me099c:M04506 me099d:M04506 me099e:M04506 me099f:M04506 me099g:M04506 +12				
+flag	2910		010	Horteka	0	0	2			me010a		
+flag	2911		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	20	me033a:monhakken me099a:monhakken me099b:monhakken me099c:monhakken me099d:monhakken me099e:monhakken me099f:monhakken me099g:monhakken +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		
+flag	2912		099	world map (sky)	0	0	16			me099a me099b me099c me099d me099e me099f me099g me099h +8		
+flag	2913		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04513 me099a:M04513 me099b:M04513 me099c:M04513 me099d:M04513 me099e:M04513 me099f:M04513 me099g:M04513 +12				
+flag	2918		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04518 me099a:M04518 me099b:M04518 me099c:M04518 me099d:M04518 me099e:M04518 me099f:M04518 me099g:M04518 +12				
+flag	2921		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	20	me033a:M04521 me099a:M04521 me099b:M04521 me099c:M04521 me099d:M04521 me099e:M04521 me099f:M04521 me099g:M04521 +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		
+flag	2934		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04534 me099a:M04534 me099b:M04534 me099c:M04534 me099d:M04534 me099e:M04534 me099f:M04534 me099g:M04534 +12				
+flag	2941		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04541 me099a:M04541 me099b:M04541 me099c:M04541 me099d:M04541 me099e:M04541 me099f:M04541 me099g:M04541 +12				
+flag	2943		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	20	me033a:M04543 me099a:M04543 me099b:M04543 me099c:M04543 me099d:M04543 me099e:M04543 me099f:M04543 me099g:M04543 +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		
+flag	2944		122	Sargasso	0	0	1			me122a		
+flag	2949		004	Sailors' Island	0	0	1			me004a		
+flag	2951		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04551 me099a:M04551 me099b:M04551 me099c:M04551 me099d:M04551 me099e:M04551 me099f:M04551 me099g:M04551 +12				
+flag	2952		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	60	0	0	me033a:M04552 me099a:M04552 me099b:M04552 me099c:M04552 me099d:M04552 me099e:M04552 me099f:M04552 me099g:M04552 +12				
+flag	2953		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	20	me033a:M04553 me099a:M04553 me099b:M04553 me099c:M04553 me099d:M04553 me099e:M04553 me099f:M04553 me099g:M04553 +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		
+flag	2955		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04555 me099a:M04555 me099b:M04555 me099c:M04555 me099d:M04555 me099e:M04555 me099f:M04555 me099g:M04555 +12				
+flag	2956		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04556 me099a:M04556 me099b:M04556 me099c:M04556 me099d:M04556 me099e:M04556 me099f:M04556 me099g:M04556 +12				
+flag	2958		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	40	me033a:M04558 me099a:M04558 me099b:M04558 me099c:M04558 me099d:M04558 me099e:M04558 me099f:M04558 me099g:M04558 +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		
+flag	2961		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	20	me033a:M04561 me099a:M04561 me099b:M04561 me099c:M04561 me099d:M04561 me099e:M04561 me099f:M04561 me099g:M04561 +12		me033a me099a me099b me099c me099d me099e me099f me099g +12		
+flag	2962		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04562 me099a:M04562 me099b:M04562 me099c:M04562 me099d:M04562 me099e:M04562 me099f:M04562 me099g:M04562 +12				
+flag	2963		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04563 me099a:M04563 me099b:M04563 me099c:M04563 me099d:M04563 me099e:M04563 me099f:M04563 me099g:M04563 +12				
+flag	2966		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04566 me099a:M04566 me099b:M04566 me099c:M04566 me099d:M04566 me099e:M04566 me099f:M04566 me099g:M04566 +12				
+flag	2968		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04568 me099a:M04568 me099b:M04568 me099c:M04568 me099d:M04568 me099e:M04568 me099f:M04568 me099g:M04568 +12				
+flag	2970		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04570 me099a:M04570 me099b:M04570 me099c:M04570 me099d:M04570 me099e:M04570 me099f:M04570 me099g:M04570 +12				
+flag	2971		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04571 me099a:M04571 me099b:M04571 me099c:M04571 me099d:M04571 me099e:M04571 me099f:M04571 me099g:M04571 +12				
+flag	2972		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04572 me099a:M04572 me099b:M04572 me099c:M04572 me099d:M04572 me099e:M04572 me099f:M04572 me099g:M04572 +12				
+flag	2974		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04574 me099a:M04574 me099b:M04574 me099c:M04574 me099d:M04574 me099e:M04574 me099f:M04574 me099g:M04574 +12				
+flag	2975		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04575 me099a:M04575 me099b:M04575 me099c:M04575 me099d:M04575 me099e:M04575 me099f:M04575 me099g:M04575 +12				
+flag	2976		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04576 me099a:M04576 me099b:M04576 me099c:M04576 me099d:M04576 me099e:M04576 me099f:M04576 me099g:M04576 +12				
+flag	2981		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04581 me099a:M04581 me099b:M04581 me099c:M04581 me099d:M04581 me099e:M04581 me099f:M04581 me099g:M04581 +12				
+flag	2982		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04582 me099a:M04582 me099b:M04582 me099c:M04582 me099d:M04582 me099e:M04582 me099f:M04582 me099g:M04582 +12				
+flag	2983		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04583 me099a:M04583 me099b:M04583 me099c:M04583 me099d:M04583 me099e:M04583 me099f:M04583 me099g:M04583 +12				
+flag	2984		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04584 me099a:M04584 me099b:M04584 me099c:M04584 me099d:M04584 me099e:M04584 me099f:M04584 me099g:M04584 +12				
+flag	2985		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04585 me099a:M04585 me099b:M04585 me099c:M04585 me099d:M04585 me099e:M04585 me099f:M04585 me099g:M04585 +12				
+flag	2986		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04586 me099a:M04586 me099b:M04586 me099c:M04586 me099d:M04586 me099e:M04586 me099f:M04586 me099g:M04586 +12				
+flag	2987		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04587 me099a:M04587 me099b:M04587 me099c:M04587 me099d:M04587 me099e:M04587 me099f:M04587 me099g:M04587 +12				
+flag	2990		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04500 me099a:M04500 me099b:M04500 me099c:M04500 me099d:M04500 me099e:M04500 me099f:M04500 me099g:M04500 +12				
+flag	2991		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04501 me099a:M04501 me099b:M04501 me099c:M04501 me099d:M04501 me099e:M04501 me099f:M04501 me099g:M04501 +12				
+flag	2996		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04506 me099a:M04506 me099b:M04506 me099c:M04506 me099d:M04506 me099e:M04506 me099f:M04506 me099g:M04506 +12				
+flag	3001		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:monhakken me099a:monhakken me099b:monhakken me099c:monhakken me099d:monhakken me099e:monhakken me099f:monhakken me099g:monhakken +12				
+flag	3003		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04513 me099a:M04513 me099b:M04513 me099c:M04513 me099d:M04513 me099e:M04513 me099f:M04513 me099g:M04513 +12				
+flag	3008		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04518 me099a:M04518 me099b:M04518 me099c:M04518 me099d:M04518 me099e:M04518 me099f:M04518 me099g:M04518 +12				
+flag	3011		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04521 me099a:M04521 me099b:M04521 me099c:M04521 me099d:M04521 me099e:M04521 me099f:M04521 me099g:M04521 +12				
+flag	3024		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04534 me099a:M04534 me099b:M04534 me099c:M04534 me099d:M04534 me099e:M04534 me099f:M04534 me099g:M04534 +12				
+flag	3031		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04541 me099a:M04541 me099b:M04541 me099c:M04541 me099d:M04541 me099e:M04541 me099f:M04541 me099g:M04541 +12				
+flag	3033		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04543 me099a:M04543 me099b:M04543 me099c:M04543 me099d:M04543 me099e:M04543 me099f:M04543 me099g:M04543 +12				
+flag	3041		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04551 me099a:M04551 me099b:M04551 me099c:M04551 me099d:M04551 me099e:M04551 me099f:M04551 me099g:M04551 +12				
+flag	3042		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	60	0	0	me033a:M04552 me099a:M04552 me099b:M04552 me099c:M04552 me099d:M04552 me099e:M04552 me099f:M04552 me099g:M04552 +12				
+flag	3043		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04553 me099a:M04553 me099b:M04553 me099c:M04553 me099d:M04553 me099e:M04553 me099f:M04553 me099g:M04553 +12				
+flag	3045		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04555 me099a:M04555 me099b:M04555 me099c:M04555 me099d:M04555 me099e:M04555 me099f:M04555 me099g:M04555 +12				
+flag	3046		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04556 me099a:M04556 me099b:M04556 me099c:M04556 me099d:M04556 me099e:M04556 me099f:M04556 me099g:M04556 +12				
+flag	3048		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04558 me099a:M04558 me099b:M04558 me099c:M04558 me099d:M04558 me099e:M04558 me099f:M04558 me099g:M04558 +12				
+flag	3051		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04561 me099a:M04561 me099b:M04561 me099c:M04561 me099d:M04561 me099e:M04561 me099f:M04561 me099g:M04561 +12				
+flag	3052		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04562 me099a:M04562 me099b:M04562 me099c:M04562 me099d:M04562 me099e:M04562 me099f:M04562 me099g:M04562 +12				
+flag	3053		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04563 me099a:M04563 me099b:M04563 me099c:M04563 me099d:M04563 me099e:M04563 me099f:M04563 me099g:M04563 +12				
+flag	3056		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04566 me099a:M04566 me099b:M04566 me099c:M04566 me099d:M04566 me099e:M04566 me099f:M04566 me099g:M04566 +12				
+flag	3058		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04568 me099a:M04568 me099b:M04568 me099c:M04568 me099d:M04568 me099e:M04568 me099f:M04568 me099g:M04568 +12				
+flag	3060		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04570 me099a:M04570 me099b:M04570 me099c:M04570 me099d:M04570 me099e:M04570 me099f:M04570 me099g:M04570 +12				
+flag	3061		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04571 me099a:M04571 me099b:M04571 me099c:M04571 me099d:M04571 me099e:M04571 me099f:M04571 me099g:M04571 +12				
+flag	3062		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04572 me099a:M04572 me099b:M04572 me099c:M04572 me099d:M04572 me099e:M04572 me099f:M04572 me099g:M04572 +12				
+flag	3064		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04574 me099a:M04574 me099b:M04574 me099c:M04574 me099d:M04574 me099e:M04574 me099f:M04574 me099g:M04574 +12				
+flag	3065		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04575 me099a:M04575 me099b:M04575 me099c:M04575 me099d:M04575 me099e:M04575 me099f:M04575 me099g:M04575 +12				
+flag	3066		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04576 me099a:M04576 me099b:M04576 me099c:M04576 me099d:M04576 me099e:M04576 me099f:M04576 me099g:M04576 +12				
+flag	3071		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04581 me099a:M04581 me099b:M04581 me099c:M04581 me099d:M04581 me099e:M04581 me099f:M04581 me099g:M04581 +12				
+flag	3072		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04582 me099a:M04582 me099b:M04582 me099c:M04582 me099d:M04582 me099e:M04582 me099f:M04582 me099g:M04582 +12				
+flag	3073		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04583 me099a:M04583 me099b:M04583 me099c:M04583 me099d:M04583 me099e:M04583 me099f:M04583 me099g:M04583 +12				
+flag	3074		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04584 me099a:M04584 me099b:M04584 me099c:M04584 me099d:M04584 me099e:M04584 me099f:M04584 me099g:M04584 +12				
+flag	3075		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04585 me099a:M04585 me099b:M04585 me099c:M04585 me099d:M04585 me099e:M04585 me099f:M04585 me099g:M04585 +12				
+flag	3076		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04586 me099a:M04586 me099b:M04586 me099c:M04586 me099d:M04586 me099e:M04586 me099f:M04586 me099g:M04586 +12				
+flag	3077		099	Little Jack world map (sky) Sargasso Cutscene stage 250 Cutscene stage 260	20	0	0	me033a:M04587 me099a:M04587 me099b:M04587 me099c:M04587 me099d:M04587 me099e:M04587 me099f:M04587 me099g:M04587 +12				
+flag	3636		121	Mt. Kazai	1	0	0	me121b:M06100				
+flag	3652		121	Mt. Kazai	1	0	0	me121b:M06100				
+flag	3732		121	Mt. Kazai	1	0	0	me121b:M06102				
+flag	4504		121	Mt. Kazai	1	0	0	me121b:M06320				
+flag	4505		121	Mt. Kazai	1	0	0	me121b:M06320				

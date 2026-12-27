@@ -1,0 +1,189 @@
+/* The map viewer.  Tokens are in style.css. */
+/* ---- level mode (level.js): a field area as a 3-D scene of placed objects ----- */
+.lvbar { margin: 8px 0 6px; display: grid; gap: 4px; }
+.lvrow { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.lvlab { color: var(--dim); font-size: 12px; width: 66px; }
+.lvchip, .lvopt { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; cursor: pointer;
+                  padding: 1px 7px 1px 5px; border: 1px solid var(--line); border-radius: 5px; color: var(--dim);
+                  user-select: none; }
+.lvopt { border: none; padding: 1px 4px; }
+.lvchip.on { color: var(--fg); border-color: var(--dim); }
+.lvchip input { display: none; }
+.lvchip .n { color: var(--dim); }
+.lvsw { display: inline-block; width: 9px; height: 9px; border-radius: 5px; vertical-align: -1px; margin-right: 2px; }
+.lvhelp { color: var(--dim); font-size: 12px; }
+.lvbtn { background: var(--bg); border: 1px solid var(--line); color: var(--fg); font: inherit; font-size: 12px;
+         padding: 1px 8px; border-radius: 5px; cursor: pointer; }
+.lvbtn:hover { color: var(--accent); border-color: var(--accent); }
+.lvhost { background: var(--stage); position: relative; height: min(58vh, 640px); min-height: 280px; border: 1px solid var(--line);
+          border-radius: 5px; overflow: hidden; margin: 6px 0; }
+.lvcanvas { width: 100%; height: 100%; display: block; }
+.lvtipbox { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line);
+            padding: 1px 6px; font-size: 12px; border-radius: 5px; white-space: nowrap; }
+.lvunplaced { margin: 4px 0; font-size: 12px; color: var(--dim); }
+.lvunplaced summary { cursor: pointer; }
+.lvtools input[type=search] { background: var(--bg); border: 1px solid var(--line); color: var(--fg); font: inherit;
+                              padding: 2px 6px; border-radius: 5px; width: 360px; }
+.lvtable { max-height: 42vh; overflow: auto; border: 1px solid var(--line); border-radius: 5px; margin: 6px 0 14px; }
+.lvtab { border-collapse: collapse; font-size: 12px; }
+.lvtab th { position: sticky; top: 0; background: var(--panel); text-align: left; color: var(--dim); font-weight: 400;
+            padding: 3px 8px; border-bottom: 1px solid var(--line); }
+.lvtab td { padding: 1px 8px; white-space: nowrap; text-align: left; }
+.lvtab tbody tr { cursor: pointer; }
+.lvtab tbody tr:hover, .lvtab tbody tr.on { background: var(--hi); }
+.lvtab tbody tr.on { box-shadow: inset 2px 0 var(--accent); color: var(--accent); }
+.lvtab th.lvsort { cursor: pointer; user-select: none; }
+.lvtab th.lvsort:hover { color: var(--accent); }
+.lvtab td.lvfl { max-width: 22ch; overflow: hidden; text-overflow: ellipsis; }
+.lvtab td.lvfl a { color: var(--accent); }
+.lvtab tr.on td.lvfl a { color: inherit; text-decoration: underline; }
+.lvtab a.lvev { color: var(--accent); font-style: italic; }
+.lvmore { color: var(--dim); }
+.lvbtn.on { color: var(--accent); border-color: var(--accent); }
+.lvhit { color: var(--accent); }
+.lvdim { color: var(--dim); }
+.lvflags { list-style: none; margin: 0; padding: 0; font-size: 12px; }
+.lvfn { color: var(--dim); }
+.lvline { margin: 2px 0; font-size: 12px; }
+
+/* ---- level mode: tabs, column chooser, the yield tab ----- */
+.lvtabs { display: flex; gap: 2px; margin: 8px 0 0; border-bottom: 1px solid var(--line); }
+.lvtabbtn { background: none; border: 1px solid transparent; border-bottom: none; color: var(--dim); font: inherit; font-size: 12px;
+            padding: 3px 14px; cursor: pointer; border-radius: 5px 4px 0 0; }
+.lvtabbtn:hover { color: var(--fg); }
+.lvtabbtn.on { color: var(--accent); border-color: var(--line); background: var(--panel); margin-bottom: -1px; }
+.lvgroupli { cursor: pointer; }
+.lvgroupli:hover { color: var(--accent); }
+.lvcolwrap { position: relative; display: inline-block; }
+.lvcolpop { position: absolute; z-index: 20; top: 100%; left: 0; margin-top: 2px; background: var(--panel); border: 1px solid var(--line);
+            border-radius: 5px; padding: 4px 8px; display: grid; gap: 1px; min-width: 110px; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+.lvcolpop[hidden] { display: none; }
+.lvcolpop .lvbtn { margin-top: 4px; }
+.lvypane { padding: 6px 0 14px; }
+.lvypane[hidden] { display: none; }
+.lvysec { margin: 8px 0; }
+.lvysec > summary { cursor: pointer; font-size: 13px; }
+.lvysec h4 { margin: 10px 0 4px; font-size: 12px; color: var(--dim); font-weight: 400; }
+.lvytab { border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; width: auto; }
+.lvytab td, .lvytab th { text-align: left; }
+.lvytab td { white-space: normal; }
+.lvytab td:nth-child(-n+2) { white-space: nowrap; }
+.lvytab th { text-align: left; color: var(--dim); font-weight: 400; padding: 2px 10px 2px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.lvytab td { padding: 2px 10px 2px 0; vertical-align: top; }
+.lvytab td:last-child { max-width: 60ch; overflow-wrap: anywhere; }
+.lvytab tr.lvclick { cursor: pointer; }
+.lvytab tr.lvclick:hover { background: var(--hi); }
+.lvcond { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+.lvzone { margin-top: 6px; font-size: 12px; }
+.lvzt { margin-left: 12px; }
+.lvarea { color: var(--accent); font-size: 12px; margin-top: 6px; display: block; }
+.lvbitrow { margin: 3px 0; line-height: 1.55; }
+.lvbitcat { display: inline-block; width: 64px; color: var(--dim); font-size: 12px; vertical-align: top; }
+.lvbitrow .lvbit { display: inline-block; padding: 0 5px; margin: 0 2px 2px 0; border: 1px solid var(--line); border-radius: 5px; font-size: 12px; color: var(--accent); }
+.lvbitrow .lvbit.lvev { color: var(--accent); font-style: italic; }
+.lvbitrow .lvbit.lvdim { color: var(--dim); }
+.lvnw { white-space: nowrap; }
+
+/* ---- level mode: bit / label / step cards in the right column, back / forward trail ----- */
+.lvnav { display: flex; gap: 6px; align-items: center; margin-bottom: 4px; }
+.lvbtn:disabled { opacity: .35; cursor: default; }
+.lvbtn:disabled:hover { color: var(--fg); border-color: var(--line); }
+.lvtrail { font-size: 12px; color: var(--dim); margin-bottom: 8px; overflow-wrap: anywhere; }
+.lvtrail b { color: var(--fg); font-weight: 600; }
+.lvcardkind { color: var(--dim); font-size: 12px; font-weight: 400; }
+.lvhdr { font-size: 12px; margin: 0 0 6px; }
+.lvout { font-size: 12px; color: var(--dim); }
+.lvname { margin: 6px 0 8px; font-size: 12px; overflow-wrap: anywhere; }
+.lvnote { margin: 2px 0 6px; font-size: 12px; color: var(--dim); overflow-wrap: anywhere; }
+.lvdl { font-size: 12px; }
+.lvsite { margin: 0 0 7px; padding: 0 0 5px 7px; border-left: 2px solid var(--line); font-size: 12px; overflow-wrap: anywhere; }
+.lvw { margin: 1px 0 4px; font-size: 12px; overflow-wrap: anywhere; }
+.lvact { color: var(--accent); font-size: 12px; margin-right: 3px; }
+.lvscope { font-size: 12px; padding: 0 5px; border-radius: 5px; border: 1px solid var(--line); color: var(--dim); }
+.lvscope.s0 { color: var(--accent); border-color: var(--accent); }
+.lvscope.s1 { color: var(--accent); border-color: var(--accent); }
+.lvrec { font-size: 12px; color: var(--accent); }
+.lvcl2 { font-family: var(--mono); font-size: 12px; color: var(--dim); overflow-wrap: anywhere; }
+.lvcl { color: var(--accent); }
+.lvev, a.lvev { color: var(--accent); }
+.lvsay { font-size: 12px; color: var(--dim); font-style: italic; white-space: pre-wrap; margin: 1px 0; }
+.lvtrig { font-size: 12px; }
+.lvfar { margin: 6px 0; font-size: 12px; }
+.lvfar summary { cursor: pointer; color: var(--dim); }
+.lvlab2 { font-weight: 600; }
+.lvypane .lvytab a.lvcl, .lvytab .lvcond a { color: var(--accent); }
+.lvytab a { color: var(--accent); }
+.lvytab .lvcond a, .lvytab a.lvcl { color: var(--accent); }
+.lvytab a.lvev { color: var(--accent); }
+
+/* level view: the area list in three orderings (RAW / Zones / Playthrough) */
+#nav li.lvmodes { position: sticky; top: 0; z-index: 2; background: var(--panel); display: flex; gap: 4px; padding: 6px 14px; cursor: default; }
+#nav li.lvmodes:hover { background: var(--panel); }
+#nav li.lvmodes .lvbtn { flex: 1; padding: 2px 4px; font-size: 12px; }
+#nav li.lvzone .twist, #nav li.lvplay .lvno { color: var(--dim); }
+#nav li.lvzone { align-items: baseline; }
+#nav li.lvzone .twist { cursor: pointer; width: 12px; }
+#nav li.lvzone.cur > span:nth-child(2), #nav li.lvplay.cur > span:nth-child(2) { color: var(--accent); }
+#nav li.lvplay { flex-wrap: wrap; row-gap: 0; align-items: baseline; }
+#nav li.lvplay .lvno { min-width: 20px; text-align: right; }
+#nav li.lvplay .lvpart { border: 1px solid var(--line); border-radius: 5px; padding: 0 4px; margin-left: auto; }
+#nav li.lvplay.lvlow > span:nth-child(2) { font-style: italic; opacity: .8; }
+#nav .lvtag { font-size: 12px; border-radius: 5px; padding: 0 4px; border: 1px solid var(--line); color: var(--dim);  }
+#nav .lvtag.hand { color: var(--bad); border-color: var(--bad); }
+#nav .lvtag.low { color: var(--change); border-color: var(--change); }
+#nav .lvtag.win { color: var(--accent); border-color: var(--accent); }
+#nav li.lvgateli { padding: 0 14px 2px 38px; cursor: default; flex-wrap: wrap; }
+#nav li.lvgateli:hover { background: none; }
+#nav .lvgate { display: inline-flex; flex-wrap: wrap; gap: 3px; }
+#nav a.lvgchip { font-size: 12px; border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; color: var(--accent); text-decoration: none; }
+#nav a.lvgchip:hover { background: var(--hi); }
+#nav a.lvgchip.dim { color: var(--dim); }
+#nav li { scroll-margin-top: 38px; }
+#nav li.lvzone, #nav li.lvplay {  font-size: 12px; color: var(--fg); }
+#nav li.lvplay > span:nth-child(2) { flex: 1 1 70px; min-width: 0; }
+#nav li.lvplay > .lvtag, #nav li.lvplay > .lvpart { flex: none; }
+#nav li.lvzone > span:nth-child(2) { flex: 1; min-width: 0; }
+
+/* ---- level mode: bit classes (tools/gamedata/bitclass.py).  story = deep blue, side = light blue (same hue), collectible = green,
+   nonperm = orange (erased at every map change), tempstory = amber + dashed (saved, cleared later by a script), system = grey.
+   Text contrast >= 4.5:1 against the tinted chip in both themes (checked on --bg / --panel / --hi). */
+.bc-story { --bc-bar: light-dark(#1d4fc0, #3d78f0); --bc-bg: light-dark(rgba(29,79,192,.10), rgba(61,120,240,.24)); --bc-fg: light-dark(#1d4fc0, #a9c3ff); }
+.bc-side { --bc-bar: light-dark(#5fb0ea, #8fcaf7); --bc-bg: light-dark(rgba(95,176,234,.14), rgba(143,202,247,.14)); --bc-fg: light-dark(#17608f, #c4e5fc); }
+.bc-collectible { --bc-bar: light-dark(#2c9150, #4fb36a); --bc-bg: light-dark(rgba(44,145,80,.12), rgba(79,179,106,.16)); --bc-fg: light-dark(#1a6535, #93e3a8); }
+.bc-nonperm { --bc-bar: light-dark(#e07a12, #f08a2a); --bc-bg: light-dark(rgba(224,122,18,.13), rgba(240,138,42,.18)); --bc-fg: light-dark(#9a4800, #ffbd7e); }
+.bc-tempstory { --bc-bar: light-dark(#b8920a, #e0c030); --bc-bg: light-dark(rgba(184,146,10,.13), rgba(224,192,48,.12)); --bc-fg: light-dark(#6f5600, #f3dc78); }
+.bc-system { --bc-bar: light-dark(#7b8391, #7c8494); --bc-bg: light-dark(rgba(123,131,145,.12), rgba(124,132,148,.14)); --bc-fg: light-dark(#5f6672, #9aa3b3); }
+/* the triple class beats the older per-view link colours (.lvtab td.lvfl a, .lvytab a, .lvbitrow .lvbit ...) */
+a.lvbc.lvbc.lvbc { color: var(--bc-fg); background: var(--bc-bg); border-left: 3px solid var(--bc-bar); border-radius: 5px;
+                   padding-left: 4px; padding-right: 3px; text-decoration: none; }
+a.lvbc.lvbc.lvbc:hover { text-decoration: underline; }
+a.lvbc.bc-tempstory { outline: 1px dashed var(--bc-bar); outline-offset: -1px; }
+.lvbitrow a.lvbc.lvbc.lvbc { margin-right: 2px; }
+.lvbitrow .lvbitcat.bc-story, .lvbitrow .lvbitcat.bc-side, .lvbitrow .lvbitcat.bc-collectible, .lvbitrow .lvbitcat.bc-nonperm,
+.lvbitrow .lvbitcat.bc-tempstory, .lvbitrow .lvbitcat.bc-system { width: 108px; color: var(--bc-fg); border-left: 3px solid var(--bc-bar); padding-left: 5px; }
+.lvbcchip { display: inline-block; padding: 0 6px; border-radius: 5px; color: var(--bc-fg); background: var(--bc-bg); border-left: 3px solid var(--bc-bar); font-size: 12px; }
+.lvbcchip.bc-tempstory { outline: 1px dashed var(--bc-bar); outline-offset: -1px; }
+/* the legend / class filter */
+.lvlegend { margin-top: 2px; }
+.lvlg { display: inline-flex; align-items: center; gap: 5px; font: inherit; font-size: 12px; color: var(--bc-fg); background: var(--bc-bg);
+        border: 1px solid transparent; border-left: 3px solid var(--bc-bar); border-radius: 5px; padding: 1px 7px 1px 5px; cursor: pointer; }
+.lvlg:hover { border-color: var(--bc-bar); }
+.lvlg.on { border-color: var(--bc-bar); box-shadow: 0 0 0 1px var(--bc-bar); font-weight: 600; }
+.lvlg.bc-tempstory { border-style: dashed; border-left-style: solid; }
+.lvlg .lvlgsw { width: 8px; height: 8px; border-radius: 50%; background: var(--bc-bar); display: inline-block; }
+.lvlg .n { opacity: .8; }
+.lvall[hidden] { display: none; }
+/* class filter on: the other classes' chips fade (every chip carries .lvbc and its .bc-<class>) */
+body[data-lvbc] a.lvbc { opacity: .16; }
+body[data-lvbc~="story"] a.lvbc.bc-story, body[data-lvbc~="side"] a.lvbc.bc-side, body[data-lvbc~="collectible"] a.lvbc.bc-collectible,
+body[data-lvbc~="nonperm"] a.lvbc.bc-nonperm, body[data-lvbc~="tempstory"] a.lvbc.bc-tempstory, body[data-lvbc~="system"] a.lvbc.bc-system { opacity: 1; }
+
+.lvbtn.on, .lvbtn.on:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+#nav li.lvzone, #nav li.lvplay { margin: 0; padding: 4px 10px; font-size: 14px; font-weight: 400; }
+#nav li.lvzone.cur, #nav li.lvplay.cur { font-weight: 600; }
+#nav li.lvmodes { margin: -8px -8px 4px; padding: 8px; background: var(--bg); }
+#nav li.lvmodes:hover { background: var(--bg); }
+#nav li.lvmodes .lvbtn { white-space: nowrap; padding: 3px 4px; }
+.lvhost { height: min(62vh, 700px); border: 0; border-radius: 6px; }
+#head details.more { margin: 8px 0; }
+#head details.more > summary { cursor: pointer; color: var(--dim); }

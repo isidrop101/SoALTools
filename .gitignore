@@ -1,0 +1,19 @@
+# Never commit game data
+*.dol
+*.iso
+*.rvz
+*.gcm
+*.gci
+*.glb
+*.gltf
+*.wav
+/viewer/web/data/
+/.cache/
+/build/
+
+__pycache__/
+/.venv/
+.idea/
+.vscode/
+.~lock.*#
+*.part

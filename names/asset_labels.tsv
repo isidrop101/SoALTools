@@ -1,0 +1,243 @@
+# What each disc asset is, written by hand.
+#
+# NOT generated: this is the human side of the asset map, the counterpart to
+# names/data_fields.tsv for the DOL tables. Edit it in the browser (the label box
+# in viewer/'s detail pane writes here) or by hand -- it is a plain TSV, sorted by
+# path.
+#
+# A label may name a model, an arena, an enemy, a prop, or say what a container is
+# for. Keep it short; put reasoning elsewhere.
+#
+# path	label
+battle/s001.sml    	night_ship
+battle/s002.sml    	valuan_battleship
+battle/s003.sml    	Valuan_battleship boss
+battle/s004.sml    	shrine_island
+battle/s005.sml    	shrine_island
+battle/s007.sml    	shrine_island_outside
+battle/s008.sml    	grass?
+battle/s009.sml    	catacombs
+battle/s010.sml    	catacombs boss
+battle/s011.sml    	catacombs boss
+battle/s013.sml    	train_rail
+battle/s014.sml    	train_rail
+battle/s015.sml    	pyrynn
+battle/s016.sml    	pyrynn
+battle/s017.sml    	pyrynn
+battle/s018.sml    	pyrynn
+battle/s019.sml    	pyrynn
+battle/s020.sml    	moon_stone
+battle/s021.sml    	moon_stone
+battle/s022.sml    	moon_stone
+battle/s023.sml    	moon_stone
+battle/s024.sml    	rixis_sky?
+battle/s025.sml    	rixis
+battle/s026.sml    	rixis
+battle/s028.sml    	rixis
+battle/s029.sml    	rixis
+battle/s030.sml    	grendel_fight_?
+battle/s031.sml    	daccat_island
+battle/s032.sml    	daccat_island
+battle/s033.sml    	grand_fortress
+battle/s034.sml    	grand_fortress
+battle/s035.sml    	grand_fortress
+battle/s036.sml    	grand_fortress
+battle/s037.sml    	grand_fortress
+battle/s038.sml    	crescent_isle
+battle/s039.sml    	mount_kazai
+battle/s040.sml    	mount_kazai boss
+battle/s041.sml    	delphinus
+battle/s042.sml    	delphinus
+battle/s043.sml    	ruins_of_ice
+battle/s044.sml    	crescent_isle
+battle/s045.sml    	maw_of_artas
+battle/s046.sml    	delphinus
+battle/s047.sml    	delphinus
+battle/s048.sml    	delphinus
+battle/s050.sml    	dangral
+battle/s051.sml    	dangral
+battle/s052.sml    	dangral
+battle/s053.sml    	soltis
+battle/s054.sml    	hydra
+battle/s055.sml    	hydra
+battle/s056.sml    	hydra
+battle/s057.sml    	hydra
+battle/s058.sml    	shrine_island boss
+battle/s059.sml    	soltis
+battle/s060.sml    	soltis
+battle/s061.sml    	soltis
+battle/s062.sml    	soltis
+battle/s063.sml    	soltis
+battle/s065.sml    	little_jack
+battle/s066.sml    	delphinus
+battle/s067.sml    	delphinus
+battle/s068.sml    	delphinus
+battle/s069.sml    	delphinus
+battle/s070.sml    	small_pirate_boat
+battle/s071.sml    	small_maramba_ship
+battle/s074.sml    	delphinus
+battle/s076.sml    	exile_island
+battle/s079.sml    	shrine_island
+battle/s080.sml    	mount_kazai
+battle/s082.sml    	mount_kazai
+battle/s083.sml    	ruins_of_ice
+battle/s084.sml    	ruins_of_ice
+battle/s087.sml    	daccat_island
+battle/s089.sml    	hydra
+battle/s090.sml    	hydra
+bchara/e9900000.mld	Cutlass
+bchara/e9900001.mld	off-hand
+bchara/e9900010.mld	Pirate Cutlass
+bchara/e9900020.mld	Sky Cutlass
+bchara/e9900030.mld	Admiral Cutlass
+bchara/e9900040.mld	Assassin Blade
+bchara/e9900050.mld	Thunder Cutlass
+bchara/e9900060.mld	Iron-Cutter
+bchara/e9900070.mld	Nasr Cutlass
+bchara/e9900080.mld	Sword of Daccat
+bchara/e9900090.mld	Hunter’s Sword
+bchara/e9900100.mld	Stonecutter
+bchara/e9900110.mld	Dream Cutlass
+bchara/e9900120.mld	Windslicer
+bchara/e9900130.mld	Vorlik Blade
+bchara/e9900140.mld	Suiran Blade
+bchara/e9900150.mld	Soul Sword
+bchara/e9900160.mld	Tuna Cutlass
+bchara/e9900170.mld	Sky Fang
+bchara/e9900171.mld	Sky Fang off-hand
+bchara/e9901000.mld	Boomerang
+bchara/e9901010.mld	Skywing
+bchara/e9901020.mld	Scout Wing
+bchara/e9901030.mld	Ice Splitter
+bchara/e9901040.mld	Leather Crescent
+bchara/e9901050.mld	Throwing Blade
+bchara/e9901060.mld	Hunting Arc
+bchara/e9901070.mld	Valuarang
+bchara/e9901080.mld	Yin Wing
+bchara/e9901090.mld	Dancing Arc
+bchara/e9901100.mld	Wing of hope
+bchara/e9901110.mld	Storm wing
+bchara/e9901120.mld	Moon Wing
+bchara/e9901130.mld	Hydra Wing
+bchara/e9901140.mld	Grendel Wing
+bchara/e9901150.mld	Flutter Blade
+bchara/e9901160.mld	Swirlmerang
+bchara/e9901161.mld	Swirlmerang accessory
+bchara/e9903000.mld	Artificial Arm
+bchara/e9903010.mld	Hook Hand
+bchara/e9903020.mld	Mace Hand
+bchara/e9903030.mld	Mining Arm
+bchara/e9903040.mld	Dragon Arm
+bchara/e9903050.mld	Beak hand
+bchara/e9903060.mld	De Loco Drill
+bchara/e9903070.mld	Excavation Arm
+bchara/e9903080.mld	Ruin Arm
+bchara/e9903090.mld	Silver Arm
+bchara/e9904000.mld	Rapier
+bchara/e9904010.mld	Stoneblade
+bchara/e9904020.mld	Imperial Blade
+bchara/e9904030.mld	Serpent Strike
+bchara/e9904040.mld	Frostblade
+bchara/e9904050.mld	Blade of Slumber
+bchara/e9905000.mld	Gilder's own
+bchara/e9905010.mld	Nasr Pistol
+bchara/e9905020.mld	Warrior's Pistol
+bchara/e9905030.mld	Valuan Pistol
+bchara/e9905040.mld	Marksman Gun
+bchara/e9905050.mld	Daccat Custom
+bchara/e9905060.mld	Gilder Special
+bchara/jouchu.mlk  	skull_shield_super_attack
+bchara/ma000.mld   	Vyse
+bchara/ma001.mld   	Aika
+bchara/ma002.mld   	Fina
+bchara/ma003.mld   	Drachma
+bchara/ma004.mld   	Enrique
+bchara/ma005.mld   	Gilder
+sound/m01          	Opening Theme
+sound/m02          	Main Theme
+sound/m0231        	Blue Sky Pirates' Ship
+sound/m0232        	Little Jack
+sound/m0233        	Delphinus
+sound/m0234        	Sky Pirate Island
+sound/m0236        	Sailor Town
+sound/m0237        	Valua City
+sound/m0238        	Kingdom of Nasrad
+sound/m0240        	Remote Town
+sound/m0241        	Kingdom of Ixa'taka
+sound/m0242        	Uninhabited Island
+sound/m0243        	Headquarters
+sound/m0244        	Yafutoma Dawn
+sound/m0245        	Eastern Sky Pirates' Theme
+sound/m0246        	Ice Town
+sound/m0247        	The Great Silver Shrine
+sound/m0248        	Sudden Storm
+sound/m0249        	Dungeon of Ancient Ruins
+sound/m0250        	Cave Dungeon
+sound/m0253        	Dungeon of Searing Heat
+sound/m0254        	Ice Dungeon
+sound/m0256        	Last Dungeon
+sound/m0257        	The Last Moment
+sound/m0282.0      	The Legendary Sinking Continent
+sound/m0282.1      	The Legendary Sinking Continent
+sound/m03          	Epilogue
+sound/m0305        	Blue Sky Pirates' Theme
+sound/m0308        	Vyse's Theme
+sound/m0309        	Fina's Theme
+sound/m0310        	Drachma's Theme
+sound/m0311        	Enrique's Theme
+sound/m0312        	Gilder's Theme
+sound/m0313        	Galcian's Theme
+sound/m0316        	Rejoice
+sound/m0317        	Deep Emotion
+sound/m0318        	Loneliness
+sound/m0319        	Tragedy
+sound/m0321        	Gag
+sound/m0322        	Hatred
+sound/m0323        	???
+sound/m0324        	???
+sound/m0327        	Reflection
+sound/m0328        	Legend
+sound/m0329        	Let's Go!
+sound/m0330        	Bombardment 1
+sound/m0367.0      	Defeat in Battle
+sound/m0367.1      	Defeat in Battle (long)
+sound/m0375        	???
+sound/m0381        	Gigas' Theme
+sound/m04          	Staff Roll
+sound/m0430        	Bombardment 1
+sound/m0458        	Battle 1
+sound/m0459        	Battle 2
+sound/m0460.0      	Boss Battle
+sound/m0460.1      	Boss Battle
+sound/m0460.10     	Boss Battle
+sound/m0460.11     	Boss Battle
+sound/m0460.12     	Boss Battle
+sound/m0460.13     	Boss Battle
+sound/m0460.2      	Boss Battle
+sound/m0460.3      	Boss Battle
+sound/m0460.4      	Boss Battle
+sound/m0460.5      	Boss Battle
+sound/m0460.6      	Boss Battle
+sound/m0460.7      	Boss Battle
+sound/m0460.8      	Boss Battle
+sound/m0460.9      	Boss Battle
+sound/m0460.cues   	Boss Battle
+sound/m0461        	Battle with the Armada
+sound/m0462.0      	Final Battle
+sound/m0462.1      	Final Battle
+sound/m0462.10     	Final Battle
+sound/m0462.11     	Final Battle
+sound/m0462.12     	Final Battle
+sound/m0462.13     	Final Battle
+sound/m0462.14     	Final Battle
+sound/m0462.2      	Final Battle
+sound/m0462.3      	Final Battle
+sound/m0462.4      	Final Battle
+sound/m0462.5      	Final Battle
+sound/m0462.6      	Final Battle
+sound/m0462.7      	Final Battle
+sound/m0462.8      	Final Battle
+sound/m0462.9      	Final Battle
+sound/m0462.cues   	Final Battle
+sound/m0463        	Zelos
+sound/m0465        	Bombardment 2

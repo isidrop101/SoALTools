@@ -1,0 +1,31 @@
+index	address   	name            	flags	effect_op	turns	break_pct	+0x15	price	sell_rate_pct	sort_key_b	sort_key_a	+0x1B	power	sb_element	sb_is_magical	+0x20	+0x21	success_pct
+0    	0x802D8A2C	Bomb            	1    	107      	-1   	100      	0    	100  	50           	0         	3         	0    	80   	6         	0            	0    	0    	0
+1    	0x802D8A50	Big Bomb        	1    	107      	-1   	100      	0    	150  	50           	1         	2         	0    	120  	6         	0            	0    	0    	0
+2    	0x802D8A74	Concussion Bomb 	1    	107      	-1   	100      	0    	200  	50           	2         	6         	0    	150  	6         	0            	0    	0    	0
+3    	0x802D8A98	Shredder Bomb   	1    	107      	-1   	100      	0    	480  	50           	3         	24        	0    	250  	6         	0            	0    	0    	0
+4    	0x802D8ABC	Pyro Bomb       	1    	107      	-1   	100      	0    	450  	50           	4         	21        	0    	240  	1         	1            	0    	0    	0
+5    	0x802D8AE0	Frost Bomb      	1    	107      	-1   	100      	0    	600  	50           	5         	10        	0    	240  	2         	1            	0    	0    	0
+6    	0x802D8B04	Silencer Bomb   	1    	116      	-1   	100      	0    	600  	50           	6         	25        	0    	0    	0         	0            	0    	165  	80
+7    	0x802D8B28	Thunder Bomb    	1    	107      	-1   	100      	0    	450  	50           	7         	28        	0    	240  	4         	1            	0    	0    	0
+8    	0x802D8B4C	Electro Bomb    	1    	106      	-1   	100      	0    	600  	50           	8         	9         	0    	0    	0         	0            	0    	1    	80
+9    	0x802D8B70	Wave Bomb       	1    	107      	-1   	100      	0    	600  	50           	9         	29        	0    	240  	3         	1            	0    	0    	0
+10   	0x802D8B94	Repair Kit      	5    	100      	-1   	100      	0    	30   	50           	10        	22        	0    	400  	0         	0            	0    	0    	0
+11   	0x802D8BB8	Deluxe Kit      	5    	100      	-1   	100      	0    	75   	50           	11        	8         	0    	800  	0         	0            	0    	0    	0
+12   	0x802D8BDC	Magic Kit       	5    	100      	-1   	100      	0    	0    	50           	12        	19        	0    	0    	0         	0            	0    	0    	0
+13   	0x802D8C00	Complete Kit    	5    	101      	-1   	100      	0    	300  	50           	13        	5         	0    	0    	0         	0            	0    	0    	0
+14   	0x802D8C24	Gear Grease     	1    	102      	-1   	100      	0    	500  	50           	14        	11        	0    	10   	0         	0            	0    	0    	0
+15   	0x802D8C48	Thermal Grease  	1    	103      	-1   	100      	0    	1000 	50           	15        	27        	0    	0    	0         	0            	0    	0    	0
+16   	0x802D8C6C	Captain's Stripe	4    	115      	-1   	100      	0    	0    	50           	16        	4         	0    	0    	0         	0            	0    	0    	0
+17   	0x802D8C90	Apa Wax         	1    	105      	2    	100      	0    	100  	50           	17        	0         	0    	0    	0         	0            	0    	0    	0
+18   	0x802D8CB4	Apo Wax         	1    	105      	4    	100      	0    	1000 	50           	18        	1         	0    	0    	0         	0            	0    	0    	0
+19   	0x802D8CD8	Speed Wax       	1    	104      	1    	100      	0    	150  	50           	19        	26        	0    	0    	0         	0            	0    	0    	0
+20   	0x802D8CFC	Hybrid Wax      	1    	108      	4    	100      	0    	1500 	50           	20        	15        	0    	0    	0         	0            	0    	0    	0
+21   	0x802D8D20	Heat Sensor     	1    	112      	0    	100      	0    	2000 	50           	21        	13        	0    	0    	0         	0            	0    	0    	0
+22   	0x802D8D44	Rudder Grease   	1    	113      	0    	100      	0    	2000 	50           	22        	23        	0    	0    	0         	0            	0    	0    	0
+23   	0x802D8D68	Machine Oil     	1    	114      	0    	100      	0    	2000 	50           	23        	17        	0    	0    	0         	0            	0    	0    	0
+24   	0x802D8D8C	Light Alloy     	1    	111      	0    	100      	0    	2000 	50           	24        	16        	0    	0    	0         	0            	0    	0    	0
+25   	0x802D8DB0	Hex Shell       	1    	109      	0    	100      	0    	5000 	50           	25        	14        	0    	0    	0         	0            	0    	0    	0
+26   	0x802D8DD4	Magic Shell     	1    	110      	0    	100      	0    	2500 	50           	26        	20        	0    	0    	0         	0            	0    	0    	0
+27   	0x802D8DF8	Gold Bullion    	0    	255      	-1   	-1       	0    	10000	100          	27        	12        	0    	0    	0         	0            	0    	0    	0
+28   	0x802D8E1C	Crystal Ball    	0    	255      	-1   	-1       	0    	1000 	100          	28        	7         	0    	0    	0         	0            	0    	0    	0
+29   	0x802D8E40	Magic Cannon    	0    	255      	-1   	-1       	0    	0    	0            	29        	18        	0    	0    	0         	0            	0    	0    	0

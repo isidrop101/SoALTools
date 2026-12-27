@@ -1,0 +1,45 @@
+# What a container is, by name.  Curated: the patterns come from the
+# file names and from playing the game.
+# Read by tools/gamedata/ninja.py (family_of) and shown as the sub-menus of the
+# models view.  First match wins, so order matters -- narrow patterns first.
+#
+# dir     glob              family          what
+bchara    ma00[0-5]*        party           the six playable characters, in party order: Vyse, Aika, Fina, Drachma, Enrique, Gilder
+bchara    ma0*              cupil           Fina's Cupil, one model per evolution stage (it changes as it is fed Chams)
+bchara    cr[0-9]*.mlk      crew effect     the weapon or attack effect of the matching crew member
+bchara    cren*.mlk         crew effect     shared crew attack effects
+bchara    cr[0-9]*.*        crew            crew battle models, summoned by the Blue Rogues attack -- 22 of them, and the DOL crew table has exactly 22 rows
+bchara    e990*.*           weapon          party weapons: Vyse's cutlasses, Aika's boomerangs, and the rest
+bchara    [mM][bB][0-9]*.*  enemy           common enemies, keyed by the same id as the ecinit stat records
+bchara    [mM][gG][0-9]*.*  boss            bosses, keyed by the ebinit stat records
+bchara    jouchu.*          resident        常駐 = "resident": the always-loaded battle set
+bchara    common.std        shared          shared battle action tables
+bchara    damage.std        shared          shared battle action tables
+bchara    [mM][aA]*         party           party-adjacent battle model
+battle    s[0-9]*.sml       stage           battle arenas
+battle    s[0-9]*.sst       stage data      the arena's companion archive
+battle    e[bc]init*.dat    enemy stats     not a model: the enemy stat records
+field     a[0-9]*           area            field areas, keyed a<NNN><x> like the rest of the game
+field     hakken*           discovery       発見 = discovery
+field     sekai*            world map art   世界 = world -- NOT the world map itself (that is fiel*, see above). [strong] the world-map SCREEN art per story state: ids 200-216 missing 213, against the 16 a099<x> letters a..q missing n -- same 17-state space, same gap
+field     sora*             sky             空 = sky
+field     wanted*           bounty          Wanted List scenes
+field     sbe3*             enemy ship      ship-battle enemy ships
+field     sbp_hrs*          player ship     the Delphinus in ship battles
+field     fiel*             field           the WORLD MAP terrain: a 6x7 grid of fiel<row><col><variant>.mld tiles on a torus, one field actor per cell, 3x3 resident.
+field     ts[0-9]*          texture set
+beff      f*                effect          battle effect: spells, weapon trails, hit flashes
+beff      d*                effect          battle effect
+beff      e*                effect          battle effect
+beff      pcp*              effect          battle effect
+beff      *                 effect          battle effect
+field     [bB][0-9]*        field object    numbered field object
+field     [km][0-9]*        field object
+field     sbek*             enemy ship
+title     *                 title           the title and menu screens
+ending    *                 ending          the ending sequence
+.         player.mld        party           the field model of the party leader
+.         *                 misc
+battle    *                 battle ui       cursors, windows, command icons
+field     *                 field ui        HUD, shop, save and status screens
+bchara    *                 misc

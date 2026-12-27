@@ -1,0 +1,1272 @@
+actor	label	class	pooled	copies	tris	bones	mesh_variants	parts	blank	skins	skin_variants	faces	face_variants	motions	keys	example
+tm000	Vyse	character		243	1659	86	5	8	9	13	44	73	82	292	tk000,tm000	bchara/ma000.mld
+tm001	Aika	character		234	1791	88	1	5	9	13	29	85	92	224	tk001,tm001	bchara/ma001.mld
+tm002	Fina	character		207	1414	92	2	0	3	10	40	56	66	163	tk002,tm002	battle/s014.sml
+tm004	Enrique	character		100	1694	70	2	4	0	12	34	36	42	151	tk004,tm004	bchara/ma004.mld
+tm003	Drachma	character		81	1575	108	3	2	0	13	17	15	17	103	tk003,tm003	bchara/ma003.mld
+tm005	Gilder	character		70	1763	114	0	4	0	13	25	46	47	163	tk005,tm005	bchara/ma005.mld
+hi000	Vyse (detailed rig)	character		53	1897	175	2	1	0	12	16	67	67	203	hi000,ht000	field/a002aa09.mld
+hi001	Aika (detailed rig)	character		53	1936	178	3	0	0	15	15	87	87	178	hi001,ht001	field/a002aa26.mld
+ob900.1		background		49	128	3	0	1	61	1	5	0	0	181	ob900	bchara/cr001.mlk
+hi002	Fina (detailed rig)	character		48	1979	152	3	0	10	19	20	73	73	159	hi002,ht002	field/a002aa09.mld
+ei001.5		background		45	2	1	0	0	0	21	64	0	0	0	ei001	field/a002aa15_efe.mld
+ob800.2#c92000		background	yes	41	4	2	0	0	0	1	3	0	0	0	ob800	field/a102a.mld
+ei000.5		background		39	2	1	0	0	0	1	4	0	0	2	ei000	field/a013bf29_efe.mld
+tf019		background		35	96	4	0	20	1	28	42	0	0	0	tf019	field/a249al01.mld
+ev210		character		34	4450	197	2	0	0	20	20	0	0	0	ev210	field/a017ej10.mld
+ei001.4		background		33	2	1	0	0	0	22	59	0	0	2	ei001	field/a002aa15_efe.mld
+tv730		prop		33	0	2	0	37	1	5	6	0	0	0	tv730	field/fiel01a.mld
+tf999		background		31	37	6	0	9	1	6	10	0	0	0	tf999	field/a099aa.mld
+tv828		background		30	40	16	0	1	0	1	1	0	0	2	tv828	field/fiel05a.mld
+ob024		background		29	196	10	0	2	0	3	3	0	0	0	ob024	field/a002a.mld
+tc911.6		background		29	2	1	0	0	1	1	2	1	1	5	tc911	field/a002a.mld
+ei016.8		background		28	2	1	0	0	0	18	251	0	0	0	ei016	field/a008a.mld
+ob800.2#2def29		character	yes	28	3141	141	0	0	0	1	1	0	0	5	ob800	field/a019ah13.mld
+tc900.0		character		28	1217	52	2	0	0	24	32	49	49	45	hi900,ht900,tc900	field/a002aa15_2.mld
+tc020.0	Domingo	background		26	600	47	0	2	3	14	15	0	0	48	tc020	bchara/cr008.mld
+tc080.7	Pinta	background		26	611	94	0	0	0	15	15	0	0	36	tc080	bchara/cr022.mld
+tf029#a09442		background	yes	26	98	3	0	0	0	22	22	0	0	0	tf029	field/a102c.mld
+tc900.6		character		25	1208	94	1	2	0	16	17	50	50	90	ht900,tc900	field/a002aa15_2.mld
+tf039#a09442		background	yes	25	96	3	0	0	0	24	26	0	0	0	tf039	field/a510a.mld
+tv826		background		25	41	24	0	1	0	1	3	0	0	2	tv826	field/fiel22a.mld
+tv905.0		background		25	500	51	0	1	1	5	10	0	0	2	tv905	field/a002aa15.mld
+tw010	Cupil, stage 1	background		23	214	6	1	1	0	7	7	0	0	34	tw010	bchara/ma010.mld
+tc002.3		background		21	596	46	1	0	0	14	19	0	0	23	tc002	field/a002a.mld
+tf039#5261c2		background	yes	20	210	7	0	0	0	9	19	0	0	0	tf039	field/a510a.mld
+tv821		background		20	20	13	0	0	0	1	1	0	0	2	tv821	field/fiel22a.mld
+ei002.8		background		19	56	1	0	0	0	8	18	0	0	0	ei002	field/a002aa15_efe.mld
+tf041.3		background		19	184	3	0	1	0	4	9	0	0	0	tf041	field/a500a.mld
+tw000.0		background		19	292	6	0	11	0	34	36	0	0	0	tw000	bchara/e9900000.mld
+ob800.2#a09442		background	yes	18	4	3	0	0	0	8	8	0	0	0	ob800	battle/s064.sml
+tc140.1	Belle	background		18	601	70	0	1	0	7	8	0	0	9	tc140	bchara/cr005.mld
+tv824		background		18	29	24	0	1	0	1	2	0	0	2	tv824	field/fiel05a.mld
+tv829		background		18	60	12	0	1	0	1	3	0	0	2	tv829	field/fiel31a.mld
+ei051.3		background		17	2	1	0	0	0	6	17	0	0	0	ei051	field/a033ab08.mld
+ei200.0		background		17	2	1	0	1	0	16	18	0	0	1	ei200	field/a250al20ef01.mld
+ob800.8		character		17	874	32	0	0	6	12	12	0	0	6	ob800	field/a002c.mld
+tc070.6	Kirala	background		17	598	84	1	0	0	10	15	0	0	23	tc070	bchara/cr012.mld
+tc900.4		character		17	1191	93	1	5	2	25	25	47	47	56	tc900	field/a017bl04.mld
+tf049#160179		background	yes	17	452	10	0	0	0	6	10	0	0	0	tf049	field/a500a.mld
+tf049#5893cc		background	yes	17	591	7	0	0	0	7	11	0	0	0	tf049	field/a500a.mld
+tv101.8		background		17	12	3	0	6	1	6	7	0	0	0	tv101	field/a299a17.mld
+tv700#1c752c		prop	yes	17	0	2	0	24	1	3	8	0	0	0	tv700	field/a203a.mld
+tv900.1		background		17	465	25	0	0	0	5	10	0	0	1	tv900	field/a243ac01.mld
+tz000		background		17	48	6	0	1	0	1	1	0	0	13	tz000	field/a099e.mld
+ob800.2#923944		character	yes	16	2275	97	0	0	0	1	2	0	0	6	ob800	field/a008bd02.mld
+tc900.1		character		16	1202	116	3	1	0	43	57	18	18	43	hi900,ht900,tc900	field/a101b.mld
+tf039#bdab88		background	yes	16	14	9	0	0	0	3	8	0	0	0	tf039	field/a510a.mld
+tv800.3		background		16	2	1	0	0	0	1	1	0	0	0	tv800	field/a099a.mld
+tv800.5		background		16	8	1	0	1	0	1	1	0	0	0	tv800	field/a099a.mld
+tv823		background		16	25	28	0	1	1	1	1	0	0	2	tv823	field/fiel01a.mld
+tv889		background		16	2	1	0	3	1	8	8	0	0	0	tv889	field/a099a.mld
+ei000.2		background		15	2	1	0	2	0	2	4	0	0	5	ei000	battle/s006.sml
+mi055		background		15	2	1	0	0	0	1	1	0	0	0	mi055	field/a017hk04ef28.mld
+tc010.0	Robinson	background		15	589	52	0	1	0	10	10	0	0	15	tc010	bchara/cr018.mld
+tc140.0	Polly	background		15	601	64	0	1	0	7	8	0	0	18	tc140	bchara/cr013.mld
+tf039#1c752c		background	yes	15	18	11	0	0	0	3	7	0	0	0	tf039	field/a510a.mld
+tf100		background		15	80	3	0	8	0	5	5	0	0	2	tf100	field/fiel03a.mld
+tv822		background		15	28	6	0	0	0	1	1	0	0	2	tv822	field/fiel32a.mld
+tw001.0		background		15	348	5	0	11	0	25	27	0	0	10	tw001	bchara/e9900101.mld
+ei002.7		background		14	2	1	0	0	0	15	21	0	0	0	ei002	field/a002aa15_efe.mld
+ob020.0		background		14	184	4	0	6	0	8	16	0	0	0	ob020	field/a002aa09.mld
+tc000.4	Osman	background		14	401	59	0	0	3	3	4	0	0	7	tc000	bchara/cr009.mld
+tc000.7		background		14	595	42	2	0	0	7	14	0	0	13	tc000	field/a002a.mld
+tc080.3	Pow	background		14	598	81	1	0	0	11	12	0	0	14	tc080	bchara/cr019.mld
+tc900.5		character		14	1135	102	0	0	0	16	16	9	9	40	tc900	field/a111ae09.mld
+tc901.0		character		14	958	139	0	0	0	22	22	0	0	31	tc901	field/a013af15.mld
+tf039#2e8835		background	yes	14	12	8	0	0	0	3	4	0	0	0	tf039	field/a510a.mld
+tv711		background		14	12	3	0	0	1	3	3	0	0	2	tv711	field/fiel32a.mld
+tc051.0	Urala	background		13	601	64	1	0	0	7	7	0	0	11	tc051	bchara/cr014.mld
+tv900.2		background		13	495	26	0	0	0	5	15	0	0	1	tv900	field/a243ac01.mld
+tc011.4	Izmael	background		12	600	75	0	1	3	8	8	0	0	8	tc011	bchara/cr011.mld
+tc052.4		background		12	552	49	1	3	0	5	5	0	0	24	tc052	field/a017xk04_c.mld
+tc140.4	Kalifa	background		12	599	75	1	0	4	7	7	0	0	10	tc140	bchara/cr010.mld
+ei016.4		background		11	2	1	0	0	0	1	3	0	0	0	ei016	field/a017xk03ef_h.mld
+ei025.0		background		11	2	1	0	0	0	6	6	0	0	0	ei025	field/a017af19.mld
+ei040.0		background		11	2	1	0	0	0	2	2	0	0	0	ei040	field/a131il15_efe.mld
+hl910		background		11	192	1	0	0	0	1	1	0	0	13	hl910	field/a033aq08.mld
+tc000.8		background		11	601	44	0	0	1	9	9	0	0	12	tc000	field/a002aa09.mld
+tc050.3	Moegi	background		11	600	133	0	1	1	8	8	0	0	7	tc050	bchara/cr021.mld
+tc081.5	Khazim	background		11	600	81	0	1	0	7	8	0	0	10	tc081	bchara/cr006.mld
+tc910.0		character		11	1505	82	0	0	0	6	11	0	0	3	tc910	field/a033aq08.mld
+tf039#099860		background	yes	11	321	6	0	0	0	9	9	0	0	0	tf039	field/a510a.mld
+tf039#bda86b		background	yes	11	545	8	0	0	0	10	10	0	0	0	tf039	field/a510a.mld
+tf049#fb5ec7		background	yes	11	98	3	0	0	1	2	2	0	0	0	tf049	field/fiel21a.mld
+tf089		background		11	98	3	0	1	0	4	4	0	0	0	tf089	field/fiel22a.mld
+tv900.6		background		11	425	37	0	0	0	5	5	0	0	1	tv900	field/fiel43a.mld
+tv907.8		background		11	517	57	0	0	1	6	12	0	0	1	tv907	field/a017cl03j.mld
+ei038.3		background		10	18	1	0	0	0	1	1	0	0	0	ei038	field/a013bf29_efe.mld
+ei051.0		background		10	48	1	0	0	0	4	4	0	0	2	ei051	field/a127bj18_efe.mld
+tc001.1		background		10	599	43	0	0	0	5	7	0	0	15	tc001	field/a002ac.mld
+tc001.6		background		10	601	51	0	3	5	9	11	0	0	16	tc001	field/a002a.mld
+tc040.9	Marco	character		10	703	118	0	0	0	11	14	0	0	6	tc040	bchara/cr017.mld
+tc052.1	Hans	background		10	613	138	1	0	7	6	6	0	0	10	tc052	bchara/cr004.mld
+tc052.9		background		10	587	95	0	0	2	11	12	0	0	9	tc052	field/a033a.mld
+tc063.3	Brabham	background		10	597	92	1	0	0	7	8	0	0	10	tc063	bchara/cr003.mld
+tc140.2	Don	background		10	601	69	0	1	0	10	10	0	0	13	tc140	bchara/cr002.mld
+tf020.0		background		10	99	7	0	0	0	3	3	0	0	0	tf020	field/a243ac01.mld
+tf029#ff80bd		background	yes	10	92	4	0	0	0	2	2	0	0	0	tf029	field/a243ac01.mld
+tv700#eb6f2e		background	yes	10	320	16	0	0	1	3	8	0	0	0	tv700	field/a203a.mld
+tv827		background		10	50	17	0	1	0	1	1	0	0	2	tv827	field/fiel00a.mld
+tv907.5		background		10	509	79	0	0	0	3	6	0	0	1	tv907	field/a017cl03j.mld
+tw000.1		background		10	124	7	0	9	0	22	22	0	0	0	tw000	bchara/e9900100.mld
+ei003		background		9	2	1	0	0	0	8	16	0	0	0	ei003	field/a002aa15_efe.mld
+ei007.1		background		9	2	1	0	0	0	29	30	0	0	0	ei007	field/a017xk23ef_h.mld
+ei041.4		background		9	2	1	0	0	0	1	1	0	0	0	ei041	field/a243ag14a.mld
+ei052.5		background		9	2	1	0	0	0	1	2	0	0	0	ei052	field/a131il15_efe.mld
+ei060.0		background		9	246	148	0	2	0	2	4	0	0	5	ei060	field/a017af36.mld
+ob010.2		background		9	2	1	0	0	0	1	2	0	0	0	ob010	field/a017xk04_c.mld
+ob800.0		character		9	1416	21	1	0	0	11	15	0	0	5	ob800	field/a017b.mld
+ob800.2#137521		character	yes	9	3744	118	0	0	0	48	95	0	0	8	ob800	field/a002aa09_2.mld
+ob800.6		character		9	2306	135	2	0	0	19	34	0	0	3	ob800	field/a017af19.mld
+ob802.5		character		9	2428	79	0	0	0	21	21	0	0	1	ob802	field/a017cl03e.mld
+tc001.9		background		9	589	39	0	0	1	5	5	0	0	9	tc001	field/a002aa15.mld
+tc011.1	Lawrence	background		9	595	60	0	1	0	7	7	0	0	6	tc011	bchara/cr001.mld
+tc040.6		character		9	1023	191	1	0	1	14	14	0	0	31	tc040	field/a008a.mld
+tc063.1	Ilchymis	background		9	601	87	0	1	1	8	9	0	0	9	tc063	bchara/cr016.mld
+tc063.4		background		9	600	71	0	0	0	7	7	0	0	8	tc063	field/a013a.mld
+tc063.5		background		9	596	70	0	0	6	7	7	0	0	8	tc063	field/a013a.mld
+tc080.9		background		9	599	62	0	1	0	14	15	0	0	19	tc080	field/a019dh11.mld
+tc140.5	Ryu-kan	background		9	600	67	1	0	10	9	11	0	0	9	tc140	bchara/cr015.mld
+tc900.3		character		9	1461	79	0	0	0	21	21	28	28	24	tc900	field/a019ah13.mld
+tc900.8		character		9	831	66	1	0	1	17	29	5	5	5	tc900	field/a010bh.mld
+te014	Zivilyn Bane	character		9	788	87	0	0	0	7	7	0	0	11	te014	bchara/mb014.mld
+te102	Officer	character		9	898	55	1	0	2	13	15	0	0	21	te102	bchara/mb102.mld
+tf039#676874		background	yes	9	249	6	0	0	0	13	16	0	0	0	tf039	field/a241a.mld
+tf042.1		character		9	1406	43	0	3	0	10	10	0	0	0	tf042	field/a033ad10.mld
+tf050.0		background		9	60	6	1	4	0	18	20	0	0	0	tf050	field/a299a17.mld
+tv720#2d91e7		background	yes	9	179	49	0	0	0	1	1	0	0	0	tv720	field/fiel00a.mld
+tv720#a09442		background	yes	9	16	3	0	0	0	3	3	0	0	2	tv720	field/fiel00a.mld
+tw003		background		9	193	5	0	8	0	31	31	0	0	0	tw003	bchara/e9903010.mld
+tw004		background		9	200	6	0	5	1	21	21	0	0	0	tw004	bchara/e9904000.mld
+tw005		background		9	290	6	0	7	0	27	30	0	0	10	tw005	bchara/e9905000.mld
+ei002.5		background		8	156	1	0	0	0	1	2	0	0	2	ei002	field/a013bf29_efe.mld
+ei007.0		background		8	2	1	0	0	0	23	23	0	0	0	ei007	field/a017xk23ef_h.mld
+ei020.1		background		8	2	1	0	0	0	21	21	0	0	0	ei020	field/a017xk23ef_h.mld
+ei051.7		background		8	256	1	0	0	0	3	6	0	0	0	ei051	field/a249al01_efe.mld
+ei078.4		background		8	2	1	0	0	0	2	2	0	0	0	ei078	field/a249al16efeC.mld
+mg012		background		8	200	1	0	0	0	2	2	0	0	21	mg012	field/a013df30.mld
+ob010.1		background		8	2	1	0	0	0	1	1	0	0	0	ob010	field/a013bf16.mld
+tc080.8		background		8	597	83	0	1	0	11	11	0	0	15	tc080	field/a020b.mld
+tc900.2		character		8	1131	86	1	0	0	15	19	17	17	5	tc900	field/a034ag25.mld
+tc901.1		character		8	749	82	1	0	0	8	16	0	0	20	tc901	field/a017cl03.mld
+tc901.9		character		8	3446	86	1	0	1	18	18	0	0	15	tc901	field/a123c.mld
+tc911.4		character		8	1403	115	0	1	0	6	6	33	33	11	ht911,tc911	field/a260aq00.mld
+tc911.5		character		8	1527	107	0	0	0	7	7	33	33	8	ht911,tc911	field/a260aq00.mld
+tf079#a09442		background	yes	8	167	3	0	0	0	13	16	0	0	0	tf079	field/a299a13.mld
+tv801		background		8	128	3	0	39	7	4	4	0	0	23	tv801	battle/s139.sml
+tv902.0		background		8	492	30	0	0	0	5	5	0	0	1	tv902	field/a099aa.mld
+tv905.4		background		8	470	26	0	0	0	6	6	0	0	1	tv905	field/a213aa17.mld
+tv907.2		background		8	501	122	0	1	0	5	10	0	0	2	tv907	field/a017cl03j.mld
+tv907.6		character		8	998	52	0	0	0	4	8	0	0	3	tv907	field/a017cl03j.mld
+tw001.1		background		8	200	3	0	5	0	28	28	0	0	0	tw001	bchara/e9901100.mld
+ei025.1		background		7	2	1	0	0	5	6	6	0	0	0	ei025	field/a002b.mld
+ev215		character		7	2920	210	0	0	0	38	38	0	0	0	ev215	field/a126cj05.mld
+mv909.1#e80e78		character	yes	7	1012	128	0	0	0	15	15	0	0	0	mv909	field/a099j.mld
+ob020.2		background		7	170	5	0	2	0	8	8	0	0	0	ob020	field/a019dh11.mld
+ob800.2#9de26d		character	yes	7	2147	92	0	0	0	1	2	0	0	1	ob800	field/a033ab03.mld
+ob800.9		character		7	806	32	2	1	5	9	18	0	0	3	ob800	field/a013a.mld
+ob801.2		character		7	793	27	1	2	0	13	37	0	0	3	ob801	field/a013a.mld
+ob801.4		character		7	2062	114	0	0	0	21	21	0	0	2	ob801	field/a013af15.mld
+tc000.1		background		7	595	43	0	0	0	8	8	0	0	10	tc000	field/a002a.mld
+tc000.2		background		7	599	42	0	0	0	6	6	0	0	6	tc000	field/a002a.mld
+tc000.3		background		7	601	61	0	0	0	8	8	0	0	11	tc000	field/a002a.mld
+tc001.5		background		7	598	38	0	0	0	6	6	0	0	7	tc001	field/a002d.mld
+tc080.6		background		7	600	115	0	0	0	14	14	0	0	10	tc080	field/a232ah08.mld
+tc140.3	Tikatika	background		7	598	77	1	0	6	7	7	0	0	6	tc140	bchara/cr007.mld
+tc140.6	Merida	background		7	597	115	0	1	6	8	10	0	0	5	tc140	bchara/cr020.mld
+tc141		background		7	600	99	1	0	1	7	14	0	0	6	tc141	field/a017eb.mld
+tc900.7		character		7	914	104	1	0	0	15	17	5	5	7	tc900	field/a017cl03.mld
+tc902.2		character		7	959	105	0	0	0	17	17	0	0	19	tc902	field/a017cl03.mld
+tf023.2		background		7	358	5	3	1	0	10	10	0	0	0	tf023	field/fiel32a.mld
+tf039#db61b1		character	yes	7	1289	23	0	0	0	8	9	0	0	0	tf039	field/a215ae20.mld
+tf040		background		7	452	10	1	1	0	9	15	0	0	0	tf040	field/a203a.mld
+tf042.7		character		7	1198	112	1	1	0	13	19	0	0	0	tf042	field/a520a.mld
+tf049#32bc95		background	yes	7	304	5	0	0	0	18	24	0	0	0	tf049	field/a299a18.mld
+tf049#a09442		background	yes	7	138	3	0	0	0	18	21	0	0	0	tf049	field/fiel24a.mld
+tv009.0		background		7	192	1	0	0	1	1	1	0	0	0	tv009	field/fiel32a.mld
+tv009.1		background		7	110	1	0	0	0	1	1	0	0	1	tv009	field/fiel32a.mld
+tv101.7		background		7	96	5	0	0	0	1	1	0	0	0	tv101	field/fiel32a.mld
+tv105.7		background		7	136	19	0	0	0	1	1	0	0	0	tv105	field/fiel32a.mld
+tv800.6		background		7	2	1	0	0	0	1	1	0	0	0	tv800	field/a099i.mld
+tv905.2		background		7	500	14	0	0	0	5	5	0	0	1	tv905	field/a213aa17.mld
+ei001.8		background		6	2	1	0	0	0	3	3	0	0	1	ei001	field/a201aa02_efe.mld
+ei010.8		background		6	2	1	0	0	0	25	25	0	0	0	ei010	field/a017xk23ef_h.mld
+ei011.0		background		6	2	1	0	0	0	22	22	0	0	0	ei011	field/a017xk23ef_h.mld
+ei011.5		background		6	130	11	0	0	0	4	5	0	0	1	ei011	field/a201a.mld
+ei017.4		background		6	2	1	0	0	0	30	33	0	0	0	ei017	field/a116d.mld
+ei017.7		background		6	2	1	0	0	0	24	52	0	0	19	ei017	field/a109ad09_efe.mld
+ei038.5		background		6	2	1	0	0	0	1	4	0	0	0	ei038	field/a017xk23ef_h.mld
+ei050.6		background		6	2	1	0	0	0	1	1	0	0	0	ei050	field/a017xk23ef_h.mld
+ei055.2		background		6	322	1	0	0	0	3	3	0	0	1	ei055	field/a243ag14a.mld
+ei057.8		background		6	288	37	0	0	0	1	2	0	0	0	ei057	field/a017hk04ef28.mld
+ev213		character		6	1162	94	0	0	0	26	26	0	0	0	ev213	field/a002aa15_2.mld
+mg004		background		6	238	4	0	0	0	1	1	0	0	20	mg004	field/a028ck13.mld
+ob802.7		background		6	463	27	0	0	0	9	9	0	0	6	ob802	field/a017a.mld
+tc001.7		background		6	599	46	0	0	0	7	7	0	0	4	tc001	field/a002d.mld
+tc050.6		background		6	599	43	0	0	0	6	7	0	0	15	tc050	field/a010aa.mld
+tc140.9		background		6	601	95	0	0	0	6	6	0	0	5	tc140	field/a017eb.mld
+tc900.9		character		6	871	121	1	0	0	16	27	0	0	15	tc900	field/a017cl03d.mld
+tc901.5		background		6	394	70	0	0	1	5	9	0	0	13	tc901	beff/pcwin.mlk
+tc902.8		background		6	600	61	0	0	0	4	4	0	0	10	tc902	field/a111de13.mld
+tf010.1#1db499		character	yes	6	2177	251	0	0	0	12	12	0	0	0	tf010	field/a102a.mld
+tf050.1		background		6	497	8	0	0	0	3	3	0	0	0	tf050	field/a102z.mld
+tv805		background		6	12	3	0	0	0	1	1	0	0	0	tv805	field/fiel11a.mld
+tv825		background		6	43	16	0	1	0	1	1	0	0	2	tv825	field/fiel14a.mld
+tv907.3		background		6	500	22	0	0	0	2	3	0	0	2	tv907	field/a250al07c.mld
+tv908.4		background		6	517	10	0	0	0	4	5	0	0	1	tv908	field/fiel44a.mld
+tv911.6		character		6	807	64	0	3	0	16	32	0	0	1	tv911	field/a099e.mld
+tv911.8		character		6	802	50	2	2	0	13	39	0	0	3	tv911	field/a099h.mld
+tv992#428132		background	yes	6	135	31	0	0	0	1	1	0	0	0	tv992	field/a203a.mld
+ei010.1		background		5	2	1	0	0	0	1	1	0	0	0	ei010	field/a017af19.mld
+ei010.2		background		5	16	9	0	0	0	7	7	0	0	1	ei010	field/a099ah16.mld
+ei012.4		background		5	2	1	0	0	0	9	9	0	0	0	ei012	field/a131gk19_efe.mld
+ei017.8		background		5	2	1	0	0	0	84	86	0	0	0	ei017	field/a109ad09_efe.mld
+ei026.3		background		5	2	1	0	0	0	1	2	0	0	0	ei026	field/a017af17.mld
+ei040.3		background		5	18	1	0	0	0	1	2	0	0	0	ei040	field/a126dk20.mld
+ei055.1		background		5	4	3	0	2	0	6	7	0	0	1	ei055	field/a250ak12_6.mld
+ei061.0		background		5	286	148	0	1	0	2	4	0	0	5	ei061	field/a017cj24.mld
+ei064.0		background		5	254	148	0	1	0	2	4	0	0	5	ei064	field/a017cj24.mld
+ei065.0		background		5	482	148	0	1	0	2	4	0	0	5	ei065	field/a017cj24.mld
+ei072.6		background		5	2	1	0	0	0	1	2	0	0	1	ei072	field/a243ag14a.mld
+ei074.3		background		5	16	1	0	0	0	3	3	0	0	0	ei074	field/a249al01_efe.mld
+ei203		background		5	20	1	1	0	0	19	19	0	0	2	ei203	field/a250al22ef01.mld
+ev208.0		character		5	3005	200	0	0	0	31	31	0	0	4	ev208	field/a208a.mld
+ev230#0d0f35		background	yes	5	172	12	0	0	1	3	3	0	0	0	ev230	field/a034c.mld
+mv909.1#10a6f8		character	yes	5	981	127	0	0	0	13	23	0	0	0	mv909	field/a099i.mld
+ob010.0		background		5	2	1	0	0	0	1	1	0	0	0	ob010	field/a201a.mld
+ob020.1		background		5	32	3	0	2	0	9	9	0	0	0	ob020	field/a002ayuu.mld
+ob020.9		background		5	160	5	0	1	0	3	3	0	0	0	ob020	field/a125c.mld
+ob801.3		character		5	1991	125	0	0	0	23	23	0	0	1	ob801	field/a017cl03a.mld
+ob802.4		character		5	3090	204	0	0	0	33	33	0	0	2	ob802	field/a017xk03.mld
+ob807.0		character		5	782	33	0	0	1	21	21	0	0	1	ob807	field/fiel43a.mld
+tc000.5		background		5	591	48	0	0	0	6	6	0	0	5	tc000	field/a002a.mld
+tc000.6		background		5	599	48	0	0	0	4	4	0	0	5	tc000	field/a002a.mld
+tc001.2		background		5	600	41	0	0	1	5	5	0	0	5	tc001	field/a002ac.mld
+tc002.0		background		5	641	47	0	0	0	6	7	0	0	7	tc002	field/a002da10.mld
+tc002.4		background		5	596	41	0	1	0	4	5	0	0	4	tc002	field/a002aa15.mld
+tc011.0		background		5	599	42	0	0	0	6	6	0	0	22	tc011	field/a004ab06.mld
+tc011.7		background		5	597	50	0	0	1	6	10	0	0	19	tc011	field/a004ab.mld
+tc020.2		background		5	601	44	0	0	0	7	7	0	0	7	tc020	field/a005a.mld
+tc020.3		background		5	597	49	0	0	0	6	6	0	0	10	tc020	field/a005a.mld
+tc052.6		background		5	601	62	0	0	0	13	13	0	0	13	tc052	field/a208ae18.mld
+tc060.1		background		5	601	74	0	1	0	7	7	0	0	7	tc060	field/a013a.mld
+te105	Red Guard	character		5	731	51	0	1	0	6	13	0	0	27	te105	bchara/mb105.mld
+tf010.0		background		5	2	3	3	0	0	20	20	0	0	1	tf010	field/fiel22a.mld
+tf010.2		character		5	1093	66	0	1	1	9	9	0	0	1	tf010	field/fiel43a.mld
+tf020.4		character		5	3509	302	1	0	0	32	63	0	0	0	tf020	field/a243a.mld
+tf029#1efcbf		background	yes	5	144	4	0	0	0	3	3	0	0	0	tf029	field/fiel43a.mld
+tf039#2d62fe		background	yes	5	171	31	0	0	0	2	2	0	0	0	tf039	field/fiel55a.mld
+tf039#31c46f		background	yes	5	176	27	0	0	0	2	2	0	0	0	tf039	field/fiel55a.mld
+tf039#32bc95		background	yes	5	250	5	0	0	0	9	9	0	0	0	tf039	field/a299a14.mld
+tf039#5358e7		character	yes	5	1489	34	0	0	0	12	24	0	0	0	tf039	field/a299a14.mld
+tf039#6dd1cb		background	yes	5	149	23	0	0	0	2	2	0	0	0	tf039	field/fiel55a.mld
+tf039#aff037		background	yes	5	178	27	0	0	0	2	2	0	0	0	tf039	field/fiel55a.mld
+tf039#b22d89		background	yes	5	167	23	0	0	0	2	2	0	0	0	tf039	field/fiel55a.mld
+tf039#ec0f25		background	yes	5	539	5	0	0	0	17	31	0	0	0	tf039	field/fiel31a.mld
+tf049#ec0f25		background	yes	5	203	5	0	0	0	18	21	0	0	0	tf049	field/a299a18.mld
+tf060.0		background		5	500	83	0	0	0	4	4	0	0	0	tf060	field/fiel55a.mld
+tf090.0#1acdc5		background	yes	5	556	12	0	0	0	10	14	0	0	1	tf090	field/a126dk20.mld
+tf102.5		background		5	94	6	0	0	0	1	1	0	0	0	tf102	field/fiel43a.mld
+tg029	Ramirez	character		5	6111	364	2	0	0	25	36	2	2	22	tg029,tk029	bchara/mg029.mld
+tg072	Piastol	character		5	1505	82	1	0	0	6	11	7	8	18	tg072,tk072	bchara/mg030.mld
+tj000		character		5	4175	79	1	0	0	1	1	0	0	0	tj000	field/a034c.mld
+tv103.3		background		5	154	22	0	0	0	1	1	0	0	0	tv103	field/fiel43a.mld
+tv104.2		background		5	86	3	0	0	1	1	1	0	0	0	tv104	field/fiel22a.mld
+tv700#4044ae		background	yes	5	418	20	0	0	0	3	3	0	0	0	tv700	field/fiel32a.mld
+tv700#84f285		background	yes	5	453	22	0	0	0	3	3	0	0	0	tv700	field/fiel32a.mld
+tv900.5		background		5	362	16	0	0	0	5	5	0	0	1	tv900	field/fiel33a.mld
+tv905.6		background		5	498	36	0	0	0	2	2	0	0	1	tv905	field/a013bf29.mld
+tv907.7		character		5	716	42	0	2	0	11	22	0	0	1	tv907	field/a099m.mld
+tv907.9		background		5	530	66	0	0	0	6	12	0	0	1	tv907	field/a017cl03j.mld
+tv908.2		background		5	489	12	0	0	0	5	5	0	0	1	tv908	field/a099ah03a.mld
+tv992#2feab9		character	yes	5	744	35	0	0	0	1	1	0	0	0	tv992	field/fiel32a.mld
+tv992#336394		background	yes	5	68	17	0	0	0	1	1	0	0	0	tv992	field/fiel32a.mld
+ei000.8		background		4	2	1	0	0	0	2	2	0	0	0	ei000	field/a099ah16.mld
+ei010.4		background		4	2	1	0	0	0	1	2	0	0	0	ei010	field/a107ac12_efe.mld
+ei017.9		background		4	60	1	0	0	0	13	14	0	0	0	ei017	field/a109ad09_efe.mld
+ei020.0		background		4	2	1	0	0	0	26	29	0	0	0	ei020	field/a111de13_efe.mld
+ei026.1		background		4	2	1	0	0	0	1	1	0	0	1	ei026	field/a116cg07ef03.mld
+ei038.6		background		4	2	1	0	0	0	1	4	0	0	0	ei038	field/a126dk21.mld
+ei051.9		background		4	10	6	0	0	0	1	3	0	0	0	ei051	field/a126dk20.mld
+ei060.1		background		4	2	1	0	0	0	1	2	0	0	0	ei060	field/a017af36.mld
+ei072.7		background		4	108	2	0	0	0	1	1	0	0	1	ei072	field/a250al02eff.mld
+ei074.6		background		4	2	1	0	0	0	4	5	0	0	1	ei074	field/a099ak10eff.mld
+ei080.6		background		4	656	5	0	0	0	2	2	0	0	0	ei080	field/a299a06c.mld
+mi056.4		background		4	30	3	0	2	0	4	5	0	0	2	mi056	field/a028ck11_efe.mld
+mv909.1#a09442		background	yes	4	31	3	0	0	1	2	2	0	0	1	mv909	field/a122a.mld
+mv909.1#a2ce03		character	yes	4	825	98	0	0	0	7	13	0	0	0	mv909	field/a034bb.mld
+ob016.3		background		4	176	4	0	4	0	23	23	0	0	0	ob016	field/a243ac03.mld
+ob020.7		background		4	16	3	0	2	0	5	5	0	0	0	ob020	field/a034bi08.mld
+ob800.7		character		4	909	45	0	0	0	15	15	0	0	1	ob800	field/a019d.mld
+ob801.7		character		4	727	55	1	0	4	10	12	0	0	2	ob801	field/a019a.mld
+tc000.9		background		4	599	49	0	0	1	9	9	0	0	4	tc000	field/a002aa.mld
+tc011.2		background		4	599	74	0	0	1	5	5	0	0	9	tc011	field/a004ab06.mld
+tc011.5		background		4	598	51	0	0	1	9	9	0	0	13	tc011	field/a004aa.mld
+tc020.7		background		4	601	43	0	1	0	8	8	0	0	5	tc020	field/a005ad.mld
+tc021.1		background		4	593	48	0	0	0	5	5	0	0	5	tc021	field/a005b.mld
+tc041.0		background		4	552	71	0	1	0	5	10	0	0	6	tc041	field/a008a.mld
+tc041.4		background		4	601	56	0	1	0	6	6	0	0	4	tc041	field/a008a.mld
+tc052.7		background		4	599	43	0	0	0	6	6	0	0	8	tc052	field/a208ae18.mld
+tc070.0		background		4	597	40	0	0	0	7	7	0	0	7	tc070	field/a018b.mld
+tc070.3		background		4	595	41	0	0	0	8	8	0	0	9	tc070	field/a018a.mld
+tc070.5		background		4	597	70	0	0	0	7	7	0	0	5	tc070	field/a018ae.mld
+tc070.7		background		4	597	41	0	0	0	8	8	0	0	15	tc070	field/a018ae.mld
+tc071.0		background		4	599	47	0	0	0	8	8	0	0	6	tc071	field/a018aa.mld
+tc081.0		background		4	597	61	0	0	0	5	5	0	0	7	tc081	field/a019ah07.mld
+tc901.3#5dccf6		character	yes	4	1011	90	0	0	0	8	8	0	0	16	tc901	field/a230ac09.mld
+tc901.3#bccbc7		character	yes	4	1011	81	0	0	0	8	8	0	0	4	tc901	field/a230ac09.mld
+tc901.4		character		4	1285	50	1	0	0	10	11	0	0	10	tc901	field/a116a.mld
+tc910.5		character		4	1369	102	0	0	0	4	4	12	12	6	ht910,tc910	field/a008bq16.mld
+tc910.6		character		4	1567	89	0	0	0	8	8	12	12	13	ht910,tc910	field/a008b.mld
+tc911.1		character		4	1467	98	0	0	1	5	5	8	8	8	ht911,tc911	field/a004a.mld
+tf010.1#d1e80e		character	yes	4	795	113	0	0	0	12	14	0	0	0	tf010	field/a250ak22e.mld
+tf020.1		background		4	534	26	0	0	0	7	7	0	0	0	tf020	field/fiel43a.mld
+tf032.5		character		4	1261	95	1	0	0	14	28	0	0	0	tf032	field/fiel31a.mld
+tf039#a3e448		character	yes	4	1603	34	0	0	0	15	15	0	0	0	tf039	field/a299a14.mld
+tf039#c2d815		background	yes	4	500	46	0	0	0	4	8	0	0	0	tf039	field/fiel31a.mld
+tf039#db27f9		background	yes	4	16	10	0	0	0	3	6	0	0	0	tf039	field/fiel31a.mld
+tf039#f560de		background	yes	4	26	15	0	0	0	3	6	0	0	0	tf039	field/fiel31a.mld
+tf039#fb5ec7		background	yes	4	80	3	0	0	0	6	6	0	0	0	tf039	field/fiel21a.mld
+tf041.9		character		4	2041	251	1	0	0	30	30	0	0	0	tf041	field/fiel44a.mld
+tf049#b17413		background	yes	4	188	4	0	0	0	4	4	0	0	0	tf049	field/fiel44a.mld
+tf059#0b3e3a		background	yes	4	182	7	0	0	0	5	5	0	0	0	tf059	field/a102z.mld
+tf059#81d52f		background	yes	4	182	5	0	0	0	5	5	0	0	0	tf059	field/a102z.mld
+tf059#a426a9		background	yes	4	192	6	0	0	0	7	7	0	0	0	tf059	field/a250ah05.mld
+tf079#ec0f25		background	yes	4	268	5	0	0	0	13	15	0	0	0	tf079	field/a299a13.mld
+tf090.0#4bf27c		background	yes	4	578	16	0	0	0	14	19	0	0	5	tf090	field/a126dk20.mld
+tf090.0#9d1a5d		character	yes	4	2359	89	0	0	0	17	17	0	0	0	tf090	field/a034al17.mld
+tg005	Royal Guard	character		4	1000	56	0	0	0	13	15	0	0	17	tg005	bchara/mg005.mld
+tg028	Mad Chef	character		4	757	114	2	0	0	10	11	0	0	18	tg028	bchara/mg028.mld
+tg102.0	Pera	prop		4	0	1	1	1	1	12	18	2	4	19	tg102,tk102	bchara/mg060.mld
+tg202	Gunarm	background		4	68	2	1	0	0	11	13	0	0	16	tg202	bchara/mg105.mld
+tr010		character		4	940	27	0	0	3	6	6	0	0	1	tr010	field/a002a.mld
+tv100.5		background		4	100	3	0	0	0	1	2	0	0	0	tv100	field/fiel31a.mld
+tv100.9		background		4	92	7	0	0	0	1	1	0	0	2	tv100	field/fiel41a.mld
+tv101.2		background		4	99	11	0	0	0	7	14	0	0	0	tv101	field/fiel31a.mld
+tv101.6		background		4	149	8	0	0	1	1	2	0	0	0	tv101	field/fiel31a.mld
+tv103.2		background		4	383	39	0	0	0	2	2	0	0	1	tv103	field/fiel44a.mld
+tv700#1acdc5		background	yes	4	183	12	0	0	0	3	3	0	0	0	tv700	field/fiel22a.mld
+tv900.7		background		4	415	21	0	0	0	5	10	0	0	1	tv900	field/fiel31a.mld
+tv902.4		background		4	498	100	0	0	0	5	9	0	0	1	tv902	field/fiel31a.mld
+tv902.9		background		4	498	39	0	0	0	5	5	0	0	1	tv902	field/a099aa.mld
+tv905.1		character		4	798	51	0	0	0	5	5	0	0	1	tv905	field/a019ah13.mld
+tv905.7		background		4	498	36	0	0	0	2	2	0	0	1	tv905	field/a130c.mld
+tv908.3		background		4	527	16	0	0	0	4	4	0	0	1	tv908	field/fiel44a.mld
+tv911.5		background		4	489	12	0	0	0	5	5	0	0	1	tv911	field/a099ah03a.mld
+tv992#54fafa		background	yes	4	432	21	0	0	1	1	1	0	0	0	tv992	field/fiel44a.mld
+tv992#84f285		background	yes	4	90	22	0	0	0	1	1	0	0	0	tv992	field/fiel44a.mld
+tv992#b83054		character	yes	4	1516	69	0	0	0	1	1	0	0	0	tv992	field/a203a.mld
+ei001.0		background		3	2	1	0	0	0	1	1	0	0	4	ei001	field/a002aa15_efe.mld
+ei002.4		background		3	2	1	0	0	0	10	10	0	0	0	ei002	field/a101ca05.mld
+ei010.9		background		3	2	1	0	0	0	1	1	0	0	0	ei010	field/a201aa02_efe.mld
+ei012.3		background		3	2	1	0	0	0	6	6	0	0	0	ei012	field/a099ak10eff.mld
+ei017.5		background		3	2	1	0	0	0	28	36	0	0	0	ei017	field/a247ah21_efe.mld
+ei020.8		background		3	2	1	0	0	0	1	2	0	0	0	ei020	field/a116d.mld
+ei025.2		background		3	600	31	0	0	0	1	1	0	0	0	ei025	field/a017af17.mld
+ei045.1		background		3	60	1	0	0	0	1	1	0	0	0	ei045	field/a127bj19_efe.mld
+ei045.4		character		3	1740	3	0	1	0	2	3	0	0	0	ei045	field/a127bj19_efe.mld
+ei050.5		background		3	2	1	0	0	0	1	1	0	0	0	ei050	field/a017xk23ef_h.mld
+ei054.1		background		3	2	1	0	0	0	1	1	0	0	0	ei054	field/a130dl14a.mld
+ei063.0		background		3	262	148	0	1	0	2	4	0	0	5	ei063	field/a017cj24.mld
+ei073.6		background		3	2	1	0	0	0	1	1	0	0	0	ei073	field/a250al02eff.mld
+ei073.9		character		3	3096	3	0	0	0	2	2	0	0	1	ei073	field/a249al01_efe.mld
+ei074.4		background		3	2	1	0	0	0	3	3	0	0	0	ei074	field/a249al01_efe.mld
+ei200.7		character		3	2608	1	0	0	0	34	34	0	0	0	ei200	field/a250al20ef01.mld
+ev200		background		3	138	9	2	0	0	42	49	0	0	0	ev200	battle/s001.sml
+ev211		character		3	1943	56	0	0	0	27	27	0	0	0	ev211	field/a130dl14f.mld
+ev216		character		3	2306	95	0	0	0	17	17	0	0	0	ev216	field/a017cl03c.mld
+ev217		character		3	2052	32	0	0	0	17	17	0	0	0	ev217	field/a017cl03b.mld
+ev222		background		3	240	4	2	4	0	65	70	0	0	0	ev222	field/a017xk04_h.mld
+mi021		background		3	2	1	0	0	0	10	10	0	0	0	mi021	field/a112ce28.mld
+mi050		background		3	64	1	0	0	0	6	6	0	0	0	mi050	field/a017xk23ef_h.mld
+mi073.7		background		3	32	1	0	0	0	1	1	0	0	0	mi073	field/a243ag14a.mld
+ob000.2		background		3	280	17	0	1	0	3	4	0	0	1	ob000	battle/s006.sml
+ob001.7		background		3	12	3	0	0	0	2	4	0	0	0	ob001	field/a033a.mld
+ob004.7		background		3	230	2	0	1	0	2	4	0	0	4	ob004	field/a013eq24.mld
+ob006.7		background		3	67	4	0	1	0	4	4	0	0	4	ob006	field/a017ei14.mld
+ob017.2		character		3	737	46	0	0	0	5	5	0	0	3	ob017	field/a028e.mld
+ob018.0		background		3	348	24	0	0	0	4	4	0	0	3	ob018	field/a298al21aa.mld
+ob020.8		background		3	16	3	0	3	0	8	16	0	0	0	ob020	battle/s042.sml
+ob801.1		character		3	3521	227	0	0	0	32	32	0	0	2	ob801	field/a002aa15.mld
+ob802.3		character		3	3408	204	0	0	0	26	26	0	0	3	ob802	field/a240af08a.mld
+ob806.1		character		3	771	30	0	0	0	14	14	0	0	1	ob806	field/fiel42a.mld
+tc001.0		character		3	775	42	0	0	1	4	4	0	0	3	tc001	field/a002ab.mld
+tc020.1		background		3	601	70	0	0	0	6	6	0	0	10	tc020	field/a005a.mld
+tc030.3		background		3	599	100	0	1	5	8	8	0	0	6	tc030	field/a017xk04_c.mld
+tc030.5		background		3	599	51	0	1	0	9	9	0	0	9	tc030	field/a017xk04_c.mld
+tc040.4		background		3	208	51	0	1	1	6	6	0	0	9	tc040	field/a008aa.mld
+tc041.1		background		3	184	52	0	1	0	5	5	0	0	5	tc041	field/a008a.mld
+tc050.0		background		3	598	75	0	1	0	5	5	0	0	8	tc050	field/a010a.mld
+tc050.2		background		3	585	82	0	0	0	5	5	0	0	5	tc050	field/a010ae02.mld
+tc050.4#57a9de		background	yes	3	588	101	0	0	0	4	4	0	0	5	tc050	field/a010a.mld
+tc062.3		background		3	598	61	0	1	1	7	7	0	0	5	tc062	field/a013ba.mld
+tc064.3		background		3	595	89	0	0	0	4	4	0	0	3	tc064	field/a013b.mld
+tc064.4		background		3	599	66	0	0	0	5	5	0	0	3	tc064	field/a013b.mld
+tc064.5		background		3	593	83	0	0	0	6	6	0	0	4	tc064	field/a013b.mld
+tc064.6		background		3	595	74	0	0	0	6	6	0	0	3	tc064	field/a013b.mld
+tc064.7		background		3	532	71	0	0	0	7	7	0	0	4	tc064	field/a013b.mld
+tc070.1		background		3	600	47	0	1	1	8	8	0	0	10	tc070	field/a018bf.mld
+tc071.1		background		3	600	75	0	0	0	7	7	0	0	6	tc071	field/a018ad.mld
+tc071.4		background		3	592	42	0	0	0	12	12	0	0	12	tc071	field/a018a.mld
+tc080.0		background		3	599	53	0	0	0	7	7	0	0	8	tc080	field/a019ah07.mld
+tc090.3		background		3	104	35	0	0	1	2	3	0	0	20	tc090	field/a020a.mld
+tc110#129ad9		character	yes	3	1112	67	0	0	0	5	7	0	0	3	tc110	field/a028ck11.mld
+tc110#25246f		character	yes	3	1108	62	0	0	0	5	7	0	0	3	tc110	field/a028ck11.mld
+tc110#98845a		character	yes	3	1122	62	0	0	0	5	7	0	0	6	tc110	field/a028ck11.mld
+tc110#e030ce		character	yes	3	1116	65	0	0	0	5	7	0	0	3	tc110	field/a028ck11.mld
+tc901.6		background		3	600	61	0	0	0	4	4	0	0	6	tc901	field/a101ca05.mld
+tc902.6		character		3	779	120	0	0	0	6	6	0	0	6	tc902	field/a230ac09.mld
+tc903.6		background		3	598	80	0	0	0	7	7	0	0	2	tc903	field/a222af20.mld
+tc903.9		background		3	600	73	0	0	8	6	6	0	0	3	tc903	field/a004a.mld
+tc904.4		character		3	776	114	0	0	0	10	10	0	0	7	tc904	field/a232ah28.mld
+tc910.7		character		3	1617	84	0	0	0	13	13	17	17	1	ht910,tc910	field/a013e.mld
+tc911.7		character		3	1517	27	0	0	0	3	3	25	25	4	tc911	field/a260aq00.mld
+tc912.0		character		3	1572	42	0	0	0	4	4	0	0	4	tc912	field/a260aq00.mld
+te032	Enforcer	background		3	695	51	0	0	0	6	7	0	0	14	te032	bchara/mb032.mld
+te060	Soldier	background		3	597	66	0	0	0	5	5	0	0	12	te060	bchara/mb060.mld
+te100	Shadow	character		3	796	50	0	0	0	5	6	0	0	19	te100	bchara/mb100.mld
+te106	Elite Guard	character		3	751	50	1	0	1	8	9	0	0	13	te106	bchara/mb106.mld
+tf023.1#e5c3a6		character	yes	3	773	38	0	0	0	13	13	0	0	0	tf023	field/fiel43a.mld
+tf029#bef9f7		character	yes	3	2061	38	0	0	0	8	8	0	0	0	tf029	field/a243a.mld
+tf029#db27f9		character	yes	3	837	10	0	0	0	12	12	0	0	0	tf029	field/fiel54a.mld
+tf035		background		3	199	21	0	0	1	2	2	0	0	0	tf035	field/fiel30a.mld
+tf039#060312		background	yes	3	411	8	0	0	0	7	7	0	0	0	tf039	field/fiel30a.mld
+tf039#0d9f91		background	yes	3	323	7	0	0	0	10	10	0	0	0	tf039	field/fiel21a.mld
+tf039#232e98		background	yes	3	24	14	0	0	0	3	3	0	0	0	tf039	field/fiel30a.mld
+tf039#336394		background	yes	3	30	17	0	0	0	3	3	0	0	0	tf039	field/fiel30a.mld
+tf039#3cf342		background	yes	3	267	6	0	0	0	7	7	0	0	0	tf039	field/fiel21a.mld
+tf039#59a5d9		background	yes	3	595	17	0	0	0	8	8	0	0	0	tf039	field/fiel30a.mld
+tf039#67f707		background	yes	3	244	7	0	0	0	15	15	0	0	0	tf039	field/fiel30a.mld
+tf039#ae2ae3		background	yes	3	78	4	0	0	0	1	1	0	0	0	tf039	field/fiel21a.mld
+tf049#5e7647		background	yes	3	345	4	0	0	0	14	14	0	0	0	tf049	field/fiel35a.mld
+tf049#95fcfa		character	yes	3	868	22	0	0	0	7	7	0	0	0	tf049	field/fiel33a.mld
+tf059#1efcbf		background	yes	3	96	4	0	0	0	3	3	0	0	0	tf059	field/fiel06a.mld
+tf059#423378		background	yes	3	280	7	0	0	0	6	7	0	0	0	tf059	field/a250ah05.mld
+tf059#5be5a3		background	yes	3	146	5	0	0	0	4	4	0	0	0	tf059	field/a250ah05.mld
+tf059#9a3561		background	yes	3	670	31	0	0	0	18	20	0	0	0	tf059	field/a250ah05.mld
+tf059#adf51f		background	yes	3	412	23	0	0	0	20	22	0	0	0	tf059	field/a250ah05.mld
+tf059#d89014		background	yes	3	432	23	0	0	0	19	21	0	0	0	tf059	field/a250ah05.mld
+tf059#f3c9dd		background	yes	3	659	22	0	0	0	21	23	0	0	0	tf059	field/a250ah05.mld
+tf060.3		background		3	529	50	0	9	0	20	20	0	0	0	tf060	field/a298al21aa.mld
+tf079#5e7647		background	yes	3	5	4	0	0	0	1	1	0	0	0	tf079	field/fiel01a.mld
+tg004	Galcian	character		3	1225	108	0	0	1	11	12	0	0	15	tg004	bchara/mg004.mld
+tg006	Rockwyrm	character		3	2424	113	1	1	0	13	17	0	0	14	tg006	bchara/MG007.mld
+tg008	Antonio 2	character		3	2570	91	0	0	0	12	13	0	0	18	tg008	bchara/mg008.mld
+tg112	Daikokuya	character		3	2660	77	1	0	0	14	16	2	3	11	tg112,tk112	bchara/mg065.mld
+tg142	Barta	character		3	1567	88	0	0	0	8	24	4	5	16	tg142,tk142	bchara/mg080.mld
+tm400		background		3	661	50	1	0	2	6	6	0	0	7	tm400	field/a019aa.mld
+tv100.2		background		3	150	22	0	0	0	1	1	0	0	1	tv100	field/fiel54a.mld
+tv100.3		background		3	108	19	0	0	0	1	1	0	0	0	tv100	field/fiel30a.mld
+tv100.4		background		3	142	15	0	0	0	4	4	0	0	0	tv100	field/fiel30a.mld
+tv100.7		background		3	98	5	0	0	0	1	1	0	0	0	tv100	field/fiel42a.mld
+tv101.5		background		3	150	9	0	0	0	1	1	0	0	0	tv101	field/fiel52a.mld
+tv102.0		background		3	127	32	0	0	0	4	4	0	0	1	tv102	field/fiel33a.mld
+tv102.7		background		3	82	10	0	0	0	1	1	0	0	0	tv102	field/fiel33a.mld
+tv103.0		background		3	148	5	0	0	0	1	1	0	0	0	tv103	field/fiel54a.mld
+tv104.8		background		3	176	52	0	0	0	1	1	0	0	1	tv104	field/fiel23a.mld
+tv105.0		background		3	378	10	0	0	0	2	2	0	0	0	tv105	field/fiel42a.mld
+tv106.7		background		3	108	6	0	0	0	1	1	0	0	0	tv106	field/fiel30a.mld
+tv107.5		background		3	313	23	0	0	1	7	7	0	0	1	tv107	field/fiel42a.mld
+tv107.7		background		3	18	4	0	0	0	2	2	0	0	0	tv107	field/fiel54a.mld
+tv700#786603		background	yes	3	434	25	0	0	0	3	3	0	0	0	tv700	field/fiel22a.mld
+tv720#c96aa3		character	yes	3	1594	79	0	0	1	1	1	0	0	0	tv720	field/fiel30a.mld
+tv720#d6d0fe		character	yes	3	1986	99	0	0	0	1	1	0	0	0	tv720	field/fiel00a.mld
+tv900.8		background		3	479	30	0	0	0	5	5	0	0	1	tv900	field/fiel30a.mld
+tv902.1		background		3	499	42	0	0	0	5	5	0	0	1	tv902	field/fiel42a.mld
+tv902.5		background		3	498	31	0	0	0	5	5	0	0	1	tv902	field/fiel30a.mld
+tv908.1		background		3	500	24	0	0	0	3	3	0	0	1	tv908	field/a130c.mld
+tv911.7		background		3	680	40	0	1	0	22	43	0	0	6	tv911	field/a002ba18.mld
+tv992#08e1c3		character	yes	3	1604	73	0	0	1	1	1	0	0	0	tv992	field/a203a.mld
+ei000.1		background		2	2	1	0	0	0	1	1	0	0	3	ei000	field/a202aa12.mld
+ei005.7		background		2	2	1	0	0	0	18	23	0	0	0	ei005	field/a205ab01.mld
+ei006		background		2	216	1	0	0	0	1	1	0	0	0	ei006	field/a033ab08.mld
+ei010.3		background		2	2	1	0	0	0	11	11	0	0	0	ei010	field/a107ac12_efe.mld
+ei010.6		background		2	2	1	0	0	0	1	1	0	0	0	ei010	field/a107ac12_efe.mld
+ei011.1		background		2	16	3	0	0	0	1	1	0	0	0	ei011	field/a107ac12_efe.mld
+ei011.2		background		2	8	5	0	0	0	1	1	0	0	0	ei011	field/a107ac12_efe.mld
+ei011.3		background		2	2	1	0	0	0	1	1	0	0	0	ei011	field/a107ac12_efe.mld
+ei011.4		background		2	160	11	0	0	0	1	1	0	0	0	ei011	field/a107ac12_efe.mld
+ei015		background		2	24	1	0	0	0	3	3	0	0	0	ei015	field/a109ad08b.mld
+ei018.9		background		2	62	104	0	0	0	1	1	0	0	0	ei018	field/a109ad08b.mld
+ei020.2		background		2	2	1	0	0	0	1	1	0	0	0	ei020	field/a215ae20efe2.mld
+ei020.7		background		2	2	1	0	0	0	1	1	0	0	1	ei020	field/a215ae20_efe.mld
+ei025.9		background		2	2	1	0	0	0	16	16	0	0	1	ei025	field/a017af34.mld
+ei038.1		background		2	2	1	0	0	0	9	17	0	0	0	ei038	field/a099ah03_efe.mld
+ei040.1		background		2	2	1	0	0	0	1	1	0	0	0	ei040	field/a246ai13_efe.mld
+ei041.7		background		2	96	1	0	0	0	9	9	0	0	0	ei041	field/a244ai12_efe.mld
+ei042.3		background		2	3	1	0	0	0	1	1	0	0	0	ei042	field/a244ai12_efe.mld
+ei042.6		background		2	32	1	0	0	0	6	6	0	0	0	ei042	field/a244ai12_efe.mld
+ei042.9		background		2	38	1	0	0	0	1	1	0	0	0	ei042	field/a244ai12_efe.mld
+ei050.0		background		2	6	1	0	0	0	1	1	0	0	1	ei050	field/a131gk18ef_5.mld
+ei050.1		background		2	6	1	0	0	0	1	1	0	0	1	ei050	field/a131gk18ef_5.mld
+ei050.2		background		2	60	1	0	0	0	4	4	0	0	2	ei050	field/a131gk18ef_5.mld
+ei052.7		background		2	360	1	0	1	0	2	2	0	0	1	ei052	field/a249al01_efe.mld
+ei052.8		background		2	128	1	0	0	0	1	1	0	0	0	ei052	field/a250ak12_6.mld
+ei053.8		background		2	32	1	0	0	0	2	2	0	0	0	ei053	field/a099ak10eff.mld
+ei053.9		background		2	80	1	0	0	0	3	3	0	0	0	ei053	field/a099ak10eff.mld
+ei071.2		background		2	12	6	0	0	0	7	7	0	0	1	ei071	field/a250al07_efe.mld
+ei071.8		background		2	32	1	0	0	0	2	3	0	0	0	ei071	field/a250al02eff.mld
+ei072.9		background		2	2	1	0	0	0	2	2	0	0	0	ei072	field/a250al02eff4.mld
+ei074.0		background		2	2	1	0	0	0	1	1	0	0	0	ei074	field/a249al01_efe.mld
+ei074.1		background		2	12	7	0	1	0	3	3	0	0	0	ei074	field/a249al01_efe.mld
+ei074.2		background		2	306	3	0	0	0	9	9	0	0	0	ei074	field/a249al01_efe.mld
+ei074.5		background		2	12	7	0	0	0	2	2	0	0	1	ei074	field/a249al01_efe.mld
+ei074.8		background		2	32	1	0	0	0	8	8	0	0	3	ei074	field/a249al01_efe.mld
+ei075.1		background		2	56	8	0	1	0	7	7	0	0	4	ei075	field/a249al01_efe.mld
+ei075.5		background		2	2	1	0	0	0	3	3	0	0	0	ei075	field/a250al02eff4.mld
+ei076.1		background		2	570	1	0	0	0	19	19	0	0	0	ei076	field/a249al16efeA.mld
+ei076.4		background		2	315	1	0	0	0	2	2	0	0	0	ei076	field/a249al16efeA.mld
+ei077.5		background		2	240	1	0	0	0	1	1	0	0	0	ei077	field/a249al16efeC.mld
+ei085.0		background		2	8	1	0	0	0	3	3	0	0	1	ei085	field/a298al21ac.mld
+ei200.4		background		2	588	1	0	0	0	7	7	0	0	1	ei200	field/a250al20ef01.mld
+ei200.5		background		2	228	1	0	0	0	7	7	0	0	1	ei200	field/a250al20ef01.mld
+ei200.6		character		2	3533	1	0	0	0	7	7	0	0	0	ei200	field/a250al20ef01.mld
+ei202.1		background		2	108	1	0	1	0	2	2	0	0	1	ei202	field/a250al02eff4.mld
+ei202.2		background		2	12	1	0	0	0	4	4	0	0	0	ei202	field/a243ag14a.mld
+ev206		character		2	1496	2	0	0	0	8	8	0	0	0	ev206	field/a109ad09_3.mld
+ev212		character		2	977	24	0	0	0	18	18	0	0	0	ev212	field/a247ah20.mld
+ev214		character		2	1285	96	0	0	0	25	25	0	0	0	ev214	field/a034ag25.mld
+ev244		character		2	4511	71	0	0	0	7	7	0	0	0	ev244	field/a244a.mld
+hl900.0		background		2	22	1	0	0	0	1	1	0	0	6	hl900	field/a130dl13.mld
+hl900.3		background		2	126	1	0	0	0	1	1	0	0	4	hl900	field/a116ag05.mld
+hr900.3		background		2	32	1	0	0	0	1	1	0	0	4	hr900	field/a116ag05.mld
+mi056.1		background		2	32	1	0	0	0	1	1	0	0	0	mi056	field/a028ck11_efe.mld
+ob004.8		background		2	376	24	0	0	0	9	9	0	0	2	ob004	field/a215ae20.mld
+ob005.2		background		2	272	9	0	1	0	1	1	0	0	3	ob005	field/a240af09.mld
+ob008.3		background		2	120	5	0	1	0	1	1	0	0	15	ob008	field/a126bj06.mld
+ob008.4		background		2	119	7	0	1	0	1	1	0	0	7	ob008	field/a126bj06.mld
+ob008.5		background		2	516	16	0	0	1	6	6	0	0	1	ob008	field/a127b.mld
+ob008.7		background		2	118	2	0	1	0	2	2	0	0	0	ob008	field/a251ak26.mld
+ob012.5		background		2	186	1	0	0	0	2	2	0	0	8	ob012	field/a017xk04_g.mld
+ob014.2		character		2	2029	106	0	0	0	25	25	0	0	0	ob014	field/a250al02m_m.mld
+ob016.4		character		2	2494	103	0	0	0	21	21	0	0	0	ob016	field/a243ac03.mld
+ob020.6		background		2	16	3	0	4	0	6	8	0	0	0	ob020	field/a250al20i.mld
+ob022.0		background		2	6	4	0	0	0	3	3	0	0	0	ob022	field/a250al07j.mld
+ob022.3		background		2	6	5	0	0	0	3	3	0	0	0	ob022	field/a250al07j.mld
+ob022.5		background		2	6	5	0	0	0	3	3	0	0	0	ob022	field/a250al07j.mld
+ob022.6		background		2	6	5	0	0	0	3	3	0	0	0	ob022	field/a250al07j.mld
+ob022.7		background		2	8	6	0	0	0	4	4	0	0	0	ob022	field/a250al07j.mld
+ob022.9		background		2	6	5	0	0	0	3	3	0	0	0	ob022	field/a250al07j.mld
+ob023.1		background		2	16	7	0	0	0	1	1	0	0	0	ob023	field/a250al07j.mld
+ob023.2		background		2	16	7	0	0	0	1	1	0	0	0	ob023	field/a250al07j.mld
+ob023.3		background		2	6	5	0	0	0	3	3	0	0	0	ob023	field/a250al07j.mld
+ob023.4		background		2	6	5	0	0	0	3	3	0	0	0	ob023	field/a250al07j.mld
+ob800.2#32bc4d		character	yes	2	3700	120	0	0	0	48	94	0	0	1	ob800	field/a201aa02b.mld
+ob800.2#35e449		background	yes	2	230	6	0	0	0	2	2	0	0	0	ob800	field/a201aa02b.mld
+ob802.6		character		2	1527	70	0	0	0	16	16	0	0	1	ob802	field/a247ah26_03.mld
+ob802.8		background		2	463	27	0	0	0	9	9	0	0	5	ob802	field/a033b.mld
+ob807.2		character		2	996	81	0	0	0	10	10	0	0	1	ob807	field/fiel20a.mld
+ob860		character		2	3744	118	0	0	0	46	47	0	0	4	ob860	field/a298al21ev01.mld
+ob900.5		character		2	1068	3	0	2	2	2	3	0	0	5	ob900	bchara/cr015.mlk
+ob950		background		2	230	14	0	0	0	2	2	0	0	2	ob950	field/a028ck13.mld
+tc001.3		background		2	575	45	0	0	1	5	5	0	0	3	tc001	field/a002dc.mld
+tc001.4		background		2	600	43	0	0	0	5	5	0	0	3	tc001	field/a002dc.mld
+tc001.8		background		2	601	52	0	0	0	4	4	0	0	4	tc001	field/a002d.mld
+tc011.3		background		2	601	51	0	0	0	5	5	0	0	6	tc011	field/a004ad.mld
+tc020.4		background		2	401	59	0	0	3	3	3	0	0	5	tc020	field/a005a.mld
+tc020.5		background		2	601	50	0	0	0	6	6	0	0	6	tc020	field/a005ad.mld
+tc021.3		background		2	595	82	0	0	0	7	7	0	0	5	tc021	field/a005b.mld
+tc030.2		background		2	598	82	0	0	0	10	10	0	0	3	tc030	field/a017xk04_c.mld
+tc041.2		background		2	581	60	0	0	0	5	5	0	0	2	tc041	field/a008ad.mld
+tc041.3		background		2	601	72	0	0	0	5	5	0	0	3	tc041	field/a008a.mld
+tc050.4#1d2a3e		background	yes	2	600	89	0	0	0	4	4	0	0	2	tc050	field/a111a.mld
+tc050.4#971daf		background	yes	2	580	88	0	0	0	5	5	0	0	4	tc050	field/a010a.mld
+tc050.5		background		2	598	67	0	0	0	6	6	0	0	2	tc050	field/a010ae.mld
+tc050.9		background		2	601	64	0	0	0	8	8	0	0	1	tc050	field/a010b.mld
+tc051.1		background		2	598	40	0	1	0	9	9	0	0	8	tc051	field/a010b.mld
+tc051.3		background		2	601	77	0	0	0	8	8	0	0	3	tc051	field/a010b.mld
+tc051.5		background		2	585	82	0	0	0	4	4	0	0	4	tc051	field/a010ad.mld
+tc051.8		background		2	601	70	0	0	0	6	6	0	0	2	tc051	field/a010a.mld
+tc060.0		background		2	580	47	0	0	0	6	6	0	0	3	tc060	field/a013a.mld
+tc060.6		background		2	595	111	0	0	7	8	8	0	0	5	tc060	field/a013c.mld
+tc060.7		background		2	597	44	0	0	0	7	7	0	0	6	tc060	field/a013c.mld
+tc060.8		character		2	705	86	0	0	0	7	7	0	0	6	tc060	field/a013c.mld
+tc061.4		background		2	599	58	0	0	0	6	6	0	0	3	tc061	field/a013c.mld
+tc062.4		background		2	600	51	0	0	0	8	8	0	0	8	tc062	field/a013b.mld
+tc062.5		background		2	568	50	0	0	1	6	6	0	0	7	tc062	field/a013bb.mld
+tc062.7		background		2	482	51	0	0	1	5	5	0	0	6	tc062	field/a013bc.mld
+tc062.8		background		2	542	51	0	0	1	4	4	0	0	4	tc062	field/a013be.mld
+tc062.9		background		2	596	63	0	0	0	8	8	0	0	2	tc062	field/a013be.mld
+tc063.0		background		2	624	49	0	0	0	6	6	0	0	6	tc063	field/a013be.mld
+tc063.9		background		2	594	81	0	2	0	5	5	0	0	14	tc063	field/a013b.mld
+tc064.8		background		2	594	40	0	0	0	6	6	0	0	2	tc064	field/a013b.mld
+tc080.2		background		2	600	73	0	0	0	7	7	0	0	4	tc080	field/a019aa.mld
+tc080.4		background		2	597	60	0	0	0	5	5	0	0	2	tc080	field/a019ah07.mld
+tc081.3		background		2	601	75	0	0	0	7	7	0	0	5	tc081	field/a019ah07.mld
+tc081.4		background		2	462	59	0	0	0	4	4	0	0	6	tc081	field/a017ck05_bou.mld
+tc081.7		background		2	601	78	0	0	0	6	6	0	0	5	tc081	field/a019ah07.mld
+tc081.8		background		2	601	45	0	0	0	6	6	0	0	4	tc081	field/a019ah07.mld
+tc081.9		background		2	599	77	0	0	0	6	6	0	0	5	tc081	field/a019ah07.mld
+tc110#6549b0		character	yes	2	1129	78	0	0	0	7	7	0	0	5	tc110	field/a028ck11.mld
+tc140.7		background		2	598	90	0	0	0	4	4	0	0	2	tc140	field/a017fu.mld
+tc902.0		background		2	601	62	0	0	0	6	6	0	0	1	tc902	field/a205ab07.mld
+tc903.7		background		2	601	63	0	0	0	9	9	0	0	1	tc903	field/a222af20.mld
+tc903.8		background		2	600	63	0	0	0	7	7	0	0	1	tc903	field/a222af20.mld
+tc904.1		background		2	600	61	0	0	0	4	4	0	0	1	tc904	field/a034ag25.mld
+tc906.4		character		2	752	81	0	0	0	9	9	0	0	5	tc906	field/a298al21ab.mld
+tc910.1		character		2	1579	168	0	0	0	12	12	32	32	7	ht910,tc910	field/a250aq18.mld
+tc910.2		character		2	1543	183	0	0	0	13	13	32	32	7	ht910,tc910	field/a250aq18.mld
+tc910.3		character		2	1586	179	0	0	0	12	12	32	32	7	ht910,tc910	field/a250aq18.mld
+tc910.8		character		2	1504	84	0	0	0	10	10	17	17	3	ht910,tc910	field/a013eq24.mld
+tc910.9		character		2	1205	91	0	0	0	8	8	17	17	2	ht910,tc910	field/a013eq24.mld
+tc911.9		character		2	1590	32	0	0	0	3	3	25	25	4	tc911	field/a260aq00.mld
+tc912.1		character		2	1748	37	0	0	0	6	6	0	0	3	tc912	field/a260aq00.mld
+te001	Guard	character		2	800	47	0	0	0	7	9	0	0	13	te001	bchara/mb001.mld
+te007	Spell Warden	background		2	692	122	0	0	0	8	11	0	0	12	te007	bchara/mb007.mld
+te012	Varkris	background		2	500	58	0	0	0	5	8	0	0	10	te012	bchara/mb012.mld
+te022	Ferlith	background		2	520	66	0	0	0	5	7	0	0	11	te022	bchara/mb022.mld
+te073	Mine Patrol	character		2	800	47	1	0	0	7	9	0	0	13	te073	bchara/mb073.mld
+tf010.1#13787d		character	yes	2	1601	166	0	0	0	12	12	0	0	0	tf010	field/a202a.mld
+tf010.1#674efb		character	yes	2	1833	105	0	0	0	10	10	0	0	0	tf010	field/a250al19_5.mld
+tf023.1#7905c7		background	yes	2	376	17	0	0	0	5	5	0	0	0	tf023	field/a250al02m_m.mld
+tf029#b17413		background	yes	2	445	4	0	0	0	9	9	0	0	0	tf029	field/fiel43e.mld
+tf029#ec0f25		background	yes	2	646	5	0	0	0	17	17	0	0	0	tf029	field/fiel52c.mld
+tf032.7		character		2	886	78	1	0	0	9	9	0	0	0	tf032	field/fiel20a.mld
+tf039#1acdc5		background	yes	2	20	12	0	0	0	3	3	0	0	0	tf039	field/fiel20a.mld
+tf039#589e9a		background	yes	2	559	11	0	0	0	9	9	0	0	0	tf039	field/fiel20a.mld
+tf039#95aa47		character	yes	2	1299	53	0	0	0	15	15	0	0	0	tf039	field/a299a14.mld
+tf049#31fb25		background	yes	2	98	5	0	0	0	2	2	0	0	0	tf049	field/fiel34a.mld
+tf049#676874		background	yes	2	390	6	0	0	0	18	18	0	0	0	tf049	field/fiel34a.mld
+tf051.2		character		2	1098	93	0	0	1	5	5	0	0	0	tf051	field/fiel06a.mld
+tf051.3		background		2	511	84	0	0	1	10	10	0	0	0	tf051	field/fiel16a.mld
+tf059#042ddd		character	yes	2	907	29	0	0	0	18	36	0	0	0	tf059	field/a525a.mld
+tf059#5e7647		background	yes	2	168	4	0	0	0	4	8	0	0	0	tf059	field/a525a.mld
+tf059#5f92ce		background	yes	2	697	21	0	0	0	21	42	0	0	0	tf059	field/a525a.mld
+tf060.1#237ce3		character	yes	2	828	86	0	0	0	7	7	0	0	0	tf060	field/a250ai01_b.mld
+tf060.1#a8a793		character	yes	2	747	70	0	0	0	7	7	0	0	0	tf060	field/a250al07l.mld
+tf060.2		background		2	94	8	0	2	0	7	7	0	0	0	tf060	field/a250ai01_b.mld
+tf079#4044ae		background	yes	2	462	20	0	0	0	10	10	0	0	0	tf079	field/a532a.mld
+tf079#5261c2		background	yes	2	23	7	0	0	0	1	1	0	0	0	tf079	field/fiel12a.mld
+tf079#a285e5		background	yes	2	321	15	0	0	1	4	4	0	0	0	tf079	field/fiel12a.mld
+tf079#db27f9		character	yes	2	796	10	0	0	0	8	8	0	0	0	tf079	field/a532a.mld
+tf079#df862b		background	yes	2	267	10	0	0	0	11	11	0	0	0	tf079	field/fiel12a.mld
+tf090.0#359242		background	yes	2	616	16	0	0	0	12	12	0	0	0	tf090	field/a127a.mld
+tf090.0#575dce		background	yes	2	658	19	0	0	0	7	9	0	0	0	tf090	field/a126dk20.mld
+tf090.0#5ef162		background	yes	2	624	16	0	0	0	14	14	0	0	0	tf090	field/a127a.mld
+tf090.0#79ebc8		character	yes	2	2575	107	0	0	0	17	17	0	0	0	tf090	field/fiel32f.mld
+tf090.0#a09442		background	yes	2	135	3	0	0	0	1	1	0	0	0	tf090	field/a250al19_5.mld
+tf090.1		background		2	596	13	0	0	0	13	13	0	0	0	tf090	field/a127a.mld
+tf102.1		background		2	640	3	0	0	0	2	2	0	0	0	tf102	field/a299a13.mld
+tg000	Antonio	character		2	2570	91	1	0	0	12	24	0	0	15	tg000	bchara/mg000.mld
+tg001	Sentinel	character		2	2891	106	1	0	0	12	13	0	0	15	tg001	bchara/mg001.mld
+tg002	Bleigock	character		2	2964	95	0	0	0	19	28	0	0	11	tg002	bchara/mg002.mld
+tg003	Executioner	character		2	979	78	0	0	0	11	12	0	0	16	tg003	bchara/mg003.mld
+tg009	Rik'talish	character		2	3482	108	0	0	0	19	30	0	0	12	tg009	bchara/mg009.mld
+tg010	Sinistra	character		2	731	7	0	0	0	11	13	0	0	10	tg010	bchara/mg010.mld
+tg011	Destra	character		2	919	8	0	0	0	12	16	0	0	10	tg011	bchara/mg011.mld
+tg012	Ramirez	character		2	1291	182	0	0	0	8	8	2	2	13	tg012,tk012	bchara/mg012.mld
+tg014	Dralkor Tank	character		2	2942	51	0	0	1	25	25	0	0	11	tg014	bchara/mg014.mld
+tg016	Tortigar	character		2	5940	57	0	0	0	21	21	0	0	11	tg016	bchara/mg016.mld
+tg020	Veltarn	character		2	2941	53	0	0	1	17	18	0	0	10	tg020	bchara/mg020.mld
+tg026	Eliminator	character		2	2891	106	0	0	0	12	12	0	0	15	tg026	bchara/mg026.mld
+tg092	Lira	character		2	1540	177	0	0	0	13	17	2	2	12	tg092,tk092	bchara/mg055.mld
+tg122	Rupee	character		2	1371	102	0	1	0	4	4	3	3	7	tg122,tk122	bchara/mg070.mld
+tg192	Lord Bane	character		2	1611	145	0	1	0	9	10	0	0	14	tg192	bchara/mg100.mld
+tg212	Vigoro	character		2	1540	81	1	0	0	16	20	3	3	19	tg212,tk212	bchara/mg110.mld
+ts900		background		2	4	3	0	1	0	11	14	0	0	0	ts900	field/title0.mld
+tv101.0		background		2	116	5	0	0	0	1	1	0	0	0	tv101	field/fiel20a.mld
+tv101.4		background		2	100	7	0	0	0	1	1	0	0	1	tv101	field/fiel12a.mld
+tv101.9		background		2	97	6	0	0	0	1	1	0	0	0	tv101	field/fiel20a.mld
+tv102.2		background		2	103	9	0	0	0	1	1	0	0	0	tv102	field/fiel36a.mld
+tv102.3		background		2	48	3	0	0	0	1	1	0	0	0	tv102	field/fiel53a.mld
+tv102.4		background		2	147	12	0	0	0	2	2	0	0	0	tv102	field/fiel53a.mld
+tv103.5		background		2	99	3	0	0	0	1	1	0	0	0	tv103	field/fiel34a.mld
+tv103.6		background		2	11	3	0	0	0	2	2	0	0	0	tv103	field/fiel34a.mld
+tv103.9		background		2	100	7	0	0	0	1	1	0	0	1	tv103	field/fiel04a.mld
+tv104.9		background		2	90	5	0	0	0	3	3	0	0	0	tv104	field/fiel34a.mld
+tv105.9		background		2	112	8	0	0	0	1	1	0	0	0	tv105	field/fiel06a.mld
+tv106.3		background		2	138	10	0	1	0	2	2	0	0	2	tv106	field/fiel45a.mld
+tv106.4		background		2	212	4	0	1	0	2	2	0	0	0	tv106	field/fiel34a.mld
+tv107.3		background		2	156	3	0	0	0	1	1	0	0	0	tv107	field/fiel12a.mld
+tv107.8		background		2	411	71	0	0	0	7	7	0	0	0	tv107	field/fiel06a.mld
+tv107.9		background		2	288	5	0	0	0	1	1	0	0	0	tv107	field/fiel12a.mld
+tv108.5		background		2	106	9	0	0	1	1	1	0	0	1	tv108	field/fiel11a.mld
+tv300		background		2	36	1	0	0	0	1	1	0	0	0	tv300	field/fiel45a.mld
+tv720#219b86		character	yes	2	1386	71	0	0	0	1	1	0	0	0	tv720	field/fiel20a.mld
+tv720#8119ea		character	yes	2	1694	85	0	0	0	1	1	0	0	0	tv720	field/fiel30a.mld
+tv720#ccb980		character	yes	2	1730	87	0	0	0	1	1	0	0	0	tv720	field/fiel20a.mld
+tv800.7		background		2	96	3	0	0	0	1	1	0	0	0	tv800	field/fiel32f.mld
+tv800.8		background		2	24	3	0	0	0	1	1	0	0	0	tv800	field/fiel32f.mld
+tv901.1		background		2	450	24	0	0	0	5	5	0	0	1	tv901	field/a299a17.mld
+tv901.2		background		2	460	25	0	0	0	5	5	0	0	1	tv901	field/a299a17.mld
+tv901.4		background		2	477	22	0	0	0	6	6	0	0	1	tv901	field/fiel53a.mld
+tv902.2		background		2	476	32	0	0	0	5	5	0	0	1	tv902	field/a243ac01.mld
+tv902.6		background		2	492	33	0	0	0	5	5	0	0	1	tv902	field/a299a17.mld
+tv902.7		background		2	480	33	0	0	0	5	5	0	0	1	tv902	field/a299a17.mld
+tv906.4		background		2	524	20	0	0	0	3	3	0	0	1	tv906	field/a204ad13_2.mld
+tv907.4		background		2	500	22	0	0	0	2	2	0	0	1	tv907	field/a250al07c.mld
+tv992#0c50cd		character	yes	2	1364	63	0	0	1	1	1	0	0	0	tv992	field/fiel33b.mld
+tv992#240df2		character	yes	2	1680	77	0	0	0	1	1	0	0	0	tv992	field/a203a.mld
+tv992#4044ae		background	yes	2	85	20	0	0	0	1	1	0	0	0	tv992	field/fiel34a.mld
+tv992#6f2e3e		background	yes	2	388	19	0	0	0	1	1	0	0	0	tv992	field/fiel34a.mld
+tv992#a44b5c		background	yes	2	122	29	0	0	0	1	1	0	0	0	tv992	field/fiel33b.mld
+tv992#e1591c		background	yes	2	136	32	0	0	0	1	1	0	0	0	tv992	field/a203a.mld
+ei000.4		background		1	2	1	0	0	0	4	4	0	0	0	ei000	field/a200aa03.mld
+ei002.3		background		1	2	1	0	0	0	17	17	0	0	0	ei002	field/a200aa03.mld
+ei005.1		background		1	2	1	0	0	0	1	1	0	0	0	ei005	field/a205ab01.mld
+ei005.6		background		1	2	1	0	0	0	1	1	0	0	0	ei005	field/a205ab01.mld
+ei005.8		background		1	4	1	0	0	0	3	3	0	0	0	ei005	field/a205ab01.mld
+ei005.9		background		1	2	1	0	0	0	3	3	0	0	0	ei005	field/a205ab01.mld
+ei007.2		background		1	2	1	0	0	0	1	1	0	0	0	ei007	field/a112a.mld
+ei007.3		background		1	2	1	0	0	1	15	15	0	0	0	ei007	field/a112a.mld
+ei007.4		background		1	2	1	0	0	0	3	3	0	0	0	ei007	field/a112a.mld
+ei007.5		background		1	64	1	0	0	0	3	3	0	0	0	ei007	field/a127a.mld
+ei007.6		background		1	2	1	0	0	0	2	2	0	0	0	ei007	field/a127a.mld
+ei007.7		background		1	2	1	0	0	0	2	2	0	0	0	ei007	field/a127a.mld
+ei010.0		background		1	2	1	0	0	0	30	30	0	0	0	ei010	field/a106bc21_efe.mld
+ei010.5		background		1	2	1	0	0	0	1	1	0	0	0	ei010	field/a107ac12_efe.mld
+ei010.7		background		1	2	1	0	0	0	5	5	0	0	0	ei010	field/a106ac08_efe.mld
+ei011.6		background		1	2	1	0	0	0	1	1	0	0	0	ei011	field/a243ac01.mld
+ei011.7		background		1	10	1	0	0	0	1	1	0	0	0	ei011	field/a002aa26.mld
+ei012.2		background		1	2	1	0	0	0	6	6	0	0	0	ei012	field/a099ak10eff.mld
+ei012.5		background		1	2	1	0	0	0	1	1	0	0	0	ei012	field/a209ac13_efe.mld
+ei016.2		background		1	2	1	0	0	0	5	5	0	0	0	ei016	field/a109ad09_efe.mld
+ei016.3		background		1	2	1	0	0	0	1	1	0	0	0	ei016	field/a109ad09_efe.mld
+ei016.5		character		1	2655	15	1	0	0	5	5	0	0	2	ei016	field/a109ad09_efe.mld
+ei016.7		background		1	2	1	0	0	0	7	7	0	0	0	ei016	field/a109ad09_efe.mld
+ei016.9		background		1	2	1	0	0	0	1	1	0	0	0	ei016	field/a204ad13_efe.mld
+ei017.0		background		1	32	12	0	0	0	1	1	0	0	1	ei017	field/a109ed07.mld
+ei017.1		background		1	2	1	0	0	0	1	1	0	0	0	ei017	field/a203ad04.mld
+ei017.2		background		1	15	1	0	0	0	1	1	0	0	0	ei017	field/a204ad13_efe.mld
+ei017.3		character		1	1496	1	0	0	0	1	1	0	0	0	ei017	field/a204ad13_efe.mld
+ei018.1		background		1	2	1	0	0	0	1	1	0	0	0	ei018	field/a204ad13_efe.mld
+ei018.2		background		1	2	1	0	0	0	1	1	0	0	0	ei018	field/a204ad13_efe.mld
+ei018.3		background		1	2	1	0	0	0	1	1	0	0	0	ei018	field/a204ad13_efe.mld
+ei018.4		background		1	16	10	0	0	0	7	7	0	0	1	ei018	field/a204ad13_efe.mld
+ei018.5		background		1	50	1	0	0	0	1	1	0	0	1	ei018	field/a109ad08b.mld
+ei018.6		background		1	50	1	0	0	0	1	1	0	0	1	ei018	field/a109ad08b.mld
+ei018.7		background		1	2	1	0	0	0	1	1	0	0	0	ei018	field/a109ad08b.mld
+ei018.8		background		1	2	1	0	0	0	1	1	0	0	0	ei018	field/a109ad08b.mld
+ei020.6		background		1	10	1	0	0	0	8	8	0	0	0	ei020	field/a215ae20_efe.mld
+ei020.9		background		1	2	1	0	0	0	3	3	0	0	0	ei020	field/a241ae19_efe.mld
+ei021.3		background		1	2	1	0	0	0	5	5	0	0	0	ei021	field/a215ae20_efe.mld
+ei021.5		background		1	2	1	0	0	0	1	1	0	0	0	ei021	field/a215ae20efe2.mld
+ei021.6		background		1	2	1	0	0	0	1	1	0	0	0	ei021	field/a215ae20efe2.mld
+ei021.7		background		1	50	1	0	2	0	1	1	0	0	0	ei021	field/a208ae18ef.mld
+ei021.8		background		1	2	1	0	0	0	2	2	0	0	0	ei021	field/a208ae18ef.mld
+ei025.6		background		1	2	1	0	0	0	1	1	0	0	0	ei025	field/a017af36.mld
+ei026.2		background		1	2	1	0	0	0	1	1	0	0	0	ei026	field/a292af07_efe.mld
+ei026.7		background		1	2	1	0	0	0	1	1	0	0	0	ei026	field/a013bf29_efe.mld
+ei026.8		background		1	2	1	0	0	0	2	2	0	0	0	ei026	field/a013bf29_efe.mld
+ei026.9		background		1	2	1	0	0	0	2	2	0	0	0	ei026	field/a013bf29_efe.mld
+ei027.0		background		1	2	1	0	0	0	2	2	0	0	0	ei027	field/a013bf29_efe.mld
+ei027.1		background		1	2	1	0	0	0	2	2	0	0	8	ei027	field/a013bf29_efe.mld
+ei027.2		background		1	2	1	0	0	0	1	1	0	0	0	ei027	field/a013bf29_efe.mld
+ei027.3		background		1	6	1	0	0	0	2	2	0	0	0	ei027	field/a115cf27_efe.mld
+ei027.4		background		1	2	1	0	0	0	1	1	0	0	0	ei027	field/a205ab01.mld
+ei027.9		background		1	2	1	0	0	0	2	2	0	0	0	ei027	field/a240af08_efe.mld
+ei030.0		background		1	2	1	0	0	0	22	22	0	0	0	ei030	field/a116cg07ef03.mld
+ei030.1		background		1	292	8	0	0	0	12	12	0	0	1	ei030	field/a116cg07ef18.mld
+ei030.2		background		1	2	1	0	0	0	1	1	0	0	1	ei030	field/a116cg07ef03.mld
+ei031.1		background		1	2	1	0	0	0	1	1	0	0	0	ei031	field/a116ag03_efe.mld
+ei031.2		background		1	2	1	0	0	0	1	1	0	0	0	ei031	field/a116cg07ef16.mld
+ei031.5		background		1	56	1	0	0	0	1	1	0	0	0	ei031	field/a230ag01.mld
+ei035.4		background		1	2	1	0	0	0	49	49	0	0	0	ei035	field/a247ah21_efe.mld
+ei035.7		background		1	2	1	0	0	0	30	30	0	0	0	ei035	field/a247ah21_efe.mld
+ei036.5		background		1	2	1	0	0	0	2	2	0	0	0	ei036	field/a247ah21_efe.mld
+ei036.6		background		1	2	1	0	0	0	2	2	0	0	0	ei036	field/a247ah21_efe.mld
+ei036.7		background		1	2	1	0	0	0	2	2	0	0	0	ei036	field/a247ah21_efe.mld
+ei036.8		background		1	2	1	0	0	0	1	1	0	0	0	ei036	field/a247ah21_efe.mld
+ei036.9		background		1	2	1	0	0	0	1	1	0	0	0	ei036	field/a247ah21_efe.mld
+ei037.0		background		1	2	1	0	0	0	1	1	0	0	0	ei037	field/a247ah21_efe.mld
+ei037.1		background		1	2	1	0	0	0	2	2	0	0	0	ei037	field/a247ah21_efe.mld
+ei037.2		background		1	20	1	0	0	0	1	1	0	0	0	ei037	field/a247ah21_efe.mld
+ei037.3		background		1	2	1	0	0	0	8	8	0	0	0	ei037	field/a247ah21_efe.mld
+ei037.4		background		1	2	1	0	0	0	1	1	0	0	0	ei037	field/a247ah21_efe.mld
+ei037.5		background		1	24	1	0	0	0	1	1	0	0	0	ei037	field/a247ah21_efe.mld
+ei037.6		background		1	2	1	0	0	0	1	1	0	0	0	ei037	field/a247ah21_efe.mld
+ei038.0		background		1	80	1	0	0	0	1	1	0	0	0	ei038	field/a247ah21_efe.mld
+ei038.7		background		1	160	1	0	1	0	9	9	0	0	0	ei038	field/a247ah26_ef2.mld
+ei038.8		background		1	491	10	0	0	0	1	1	0	0	0	ei038	field/a247ah26_ef2.mld
+ei039		background		1	320	1	0	0	0	1	1	0	0	0	ei039	field/a247ah26_ef2.mld
+ei040.2		background		1	480	1	0	0	0	1	1	0	0	0	ei040	field/a246ai13_efe.mld
+ei040.4		background		1	2	1	0	0	0	1	1	0	0	0	ei040	field/a246ai13_efe.mld
+ei040.5		background		1	24	1	0	0	0	1	1	0	0	0	ei040	field/a246ai13_efe.mld
+ei040.6		background		1	2	1	0	0	0	6	6	0	0	0	ei040	field/a246ai13_efe.mld
+ei040.7		background		1	2	1	0	0	0	1	1	0	0	0	ei040	field/a246ai13_efe.mld
+ei040.8		background		1	264	1	0	0	0	1	1	0	0	0	ei040	field/a246ai13_efe.mld
+ei040.9		character		1	839	1	0	0	0	1	1	0	0	0	ei040	field/a246ai13_efe.mld
+ei041.0		background		1	616	1	0	0	0	4	4	0	0	3	ei041	field/a123ci07_efe.mld
+ei041.2		background		1	2	1	0	0	0	2	2	0	0	0	ei041	field/a123ci07_efe.mld
+ei041.8		background		1	248	29	0	0	0	2	2	0	0	1	ei041	field/a244ai12_efe.mld
+ei041.9		background		1	54	12	0	1	0	2	2	0	0	0	ei041	field/a244ai12_efe.mld
+ei042.0		background		1	64	1	0	0	0	9	9	0	0	0	ei042	field/a244ai12_efe.mld
+ei042.1		background		1	64	1	0	0	0	1	1	0	0	0	ei042	field/a244ai12_efe.mld
+ei042.2		background		1	2	1	0	0	0	1	1	0	0	0	ei042	field/a244ai12_efe.mld
+ei042.4		background		1	2	1	0	0	0	1	1	0	0	0	ei042	field/a244ai12_efe.mld
+ei042.7		background		1	68	101	0	1	0	1	1	0	0	0	ei042	field/a244ai12_efe.mld
+ei042.8		background		1	2	1	0	0	0	1	1	0	0	0	ei042	field/a244ai12_efe.mld
+ei045.0		background		1	504	1	0	0	0	1	1	0	0	0	ei045	field/a127bj19_efe.mld
+ei045.2		background		1	2	1	0	0	0	1	1	0	0	0	ei045	field/a127bj19_efe.mld
+ei045.3		background		1	120	1	0	0	0	1	1	0	0	0	ei045	field/a127bj19_efe.mld
+ei045.5		background		1	504	1	0	0	0	1	1	0	0	0	ei045	field/a127bj19_efe.mld
+ei045.6		background		1	120	1	0	0	0	1	1	0	0	0	ei045	field/a127bj19_efe.mld
+ei045.7		background		1	36	7	0	0	0	2	2	0	0	1	ei045	field/a127bj14_efe.mld
+ei045.8		background		1	2	1	0	0	0	1	1	0	0	0	ei045	field/a127bj14_efe.mld
+ei045.9		background		1	628	1	0	0	0	2	2	0	0	0	ei045	field/a127bj14_efe.mld
+ei046		background		1	56	1	0	0	0	4	4	0	0	0	ei046	field/a127bj18_efe.mld
+ei051.5		background		1	2	1	0	0	0	1	1	0	0	0	ei051	field/a250ak22e.mld
+ei051.6		background		1	160	1	0	0	0	1	1	0	0	0	ei051	field/a250ak22e.mld
+ei051.8		background		1	256	1	0	0	0	3	3	0	0	0	ei051	field/a250ak22e.mld
+ei052.0		background		1	2	1	0	0	0	1	1	0	0	0	ei052	field/a250ak22e.mld
+ei052.1		background		1	2	1	0	0	0	1	1	0	0	0	ei052	field/a250ak22e.mld
+ei052.4		background		1	4	3	0	0	0	1	1	0	0	0	ei052	field/a250ak12_6.mld
+ei052.6		background		1	540	8	0	0	0	1	1	0	0	3	ei052	field/a250ak12_6.mld
+ei053.1		background		1	110	1	0	0	0	1	1	0	0	0	ei053	field/a126dk20.mld
+ei053.2		background		1	2	1	0	0	0	3	3	0	0	0	ei053	field/a250ak12_3.mld
+ei053.5		background		1	10	1	0	0	0	1	1	0	0	0	ei053	field/a250ak12_p.mld
+ei053.6		background		1	2	1	0	0	0	1	1	0	0	0	ei053	field/a250ak12_4.mld
+ei053.7		background		1	380	1	0	0	0	1	1	0	0	0	ei053	field/a099ak10eff.mld
+ei054.0		background		1	14	1	0	0	0	5	5	0	0	0	ei054	field/a099ak10eff.mld
+ei055.0		background		1	2	1	0	0	0	4	4	0	0	1	ei055	field/a250ak12_6.mld
+ei055.3		background		1	190	1	0	0	0	1	1	0	0	0	ei055	field/a250ak12_6.mld
+ei055.5		background		1	340	1	0	0	0	1	1	0	0	0	ei055	field/a250ak12_6.mld
+ei055.6		background		1	2	1	0	0	0	5	5	0	0	0	ei055	field/a250ak12_6.mld
+ei057.0		background		1	112	1	0	0	0	2	2	0	0	0	ei057	field/a028ck13_efe.mld
+ei057.2		background		1	2	1	0	0	0	1	1	0	0	0	ei057	field/a250ak12_r.mld
+ei057.5		background		1	512	1	0	0	0	2	2	0	0	0	ei057	field/a250ak12_y.mld
+ei060.9		background		1	2	1	0	0	0	1	1	0	0	0	ei060	field/a131gk19_efe.mld
+ei061.1		background		1	2	1	0	0	0	1	1	0	0	0	ei061	field/a250ak12_5.mld
+ei061.9		background		1	2	1	0	0	0	1	1	0	0	0	ei061	field/a250ak12_5.mld
+ei062.0		background		1	462	148	0	0	0	2	2	0	0	4	ei062	field/a250al19_1.mld
+ei062.1		background		1	2	1	0	0	0	1	1	0	0	0	ei062	field/a250ak12_5.mld
+ei063.1		background		1	2	1	0	0	0	1	1	0	0	0	ei063	field/a250ak12_5.mld
+ei064.1		background		1	2	1	0	0	0	1	1	0	0	0	ei064	field/a250ak12_5.mld
+ei065.1		background		1	2	1	0	0	0	1	1	0	0	0	ei065	field/a250ak12_5.mld
+ei070.0		background		1	264	1	0	0	0	1	1	0	0	2	ei070	field/a131il15_efe.mld
+ei070.1		background		1	36	1	0	0	0	1	1	0	0	1	ei070	field/a131il15_efe.mld
+ei070.2		background		1	2	1	0	0	0	1	1	0	0	0	ei070	field/a131il15_efe.mld
+ei070.3		background		1	32	1	0	0	0	1	1	0	0	0	ei070	field/a131il18_efe.mld
+ei070.4		background		1	404	1	0	0	0	1	1	0	0	0	ei070	field/a131il18_efe.mld
+ei070.6		background		1	36	1	0	0	0	6	6	0	0	0	ei070	field/a131il18_efe.mld
+ei070.7		background		1	2	1	0	0	0	1	1	0	0	0	ei070	field/a131il18_efe.mld
+ei070.8		background		1	4	1	0	0	0	1	1	0	0	0	ei070	field/a249al16efeA.mld
+ei070.9		background		1	168	1	0	0	0	1	1	0	0	0	ei070	field/a249al01_efe.mld
+ei071.0		background		1	64	1	0	0	0	3	3	0	0	6	ei071	field/a250al19_ef1.mld
+ei071.3		background		1	12	6	0	0	0	7	7	0	0	1	ei071	field/a250al12_3.mld
+ei071.4		background		1	2	1	0	0	0	16	16	0	0	0	ei071	field/a130dl14a.mld
+ei071.5		background		1	2	1	0	0	0	3	3	0	0	0	ei071	field/a130dl14a.mld
+ei071.6		background		1	2	1	0	0	0	1	1	0	0	0	ei071	field/a250al02eff.mld
+ei071.7		background		1	2	1	0	0	0	1	1	0	0	0	ei071	field/a250al02eff.mld
+ei071.9		background		1	2	1	0	0	0	24	24	0	0	0	ei071	field/a250al02eff.mld
+ei072.1		background		1	360	1	0	0	0	1	1	0	0	0	ei072	field/a250al19_ef1.mld
+ei072.2		background		1	270	1	0	0	0	1	1	0	0	0	ei072	field/a250al19_ef1.mld
+ei072.3		background		1	406	1	0	0	0	1	1	0	0	0	ei072	field/a130dl14a.mld
+ei072.4		background		1	312	1	0	0	0	1	1	0	0	0	ei072	field/a130dl14a.mld
+ei072.5		background		1	2	1	0	0	0	1	1	0	0	0	ei072	field/a130dl14a.mld
+ei072.8		background		1	230	1	0	0	0	1	1	0	0	0	ei072	field/a250al02eff.mld
+ei073.0		background		1	2	1	0	0	0	1	1	0	0	0	ei073	field/a130dl13.mld
+ei073.1		background		1	96	1	0	0	0	1	1	0	0	0	ei073	field/a130dl14a.mld
+ei073.3		background		1	2	1	0	0	0	3	3	0	0	0	ei073	field/a131il18_efe.mld
+ei073.4		background		1	5	1	0	0	0	4	4	0	0	0	ei073	field/a126dk21.mld
+ei073.5		background		1	12	1	0	0	0	2	2	0	0	1	ei073	field/a250al19_ef1.mld
+ei073.8		background		1	128	1	0	0	0	7	7	0	0	1	ei073	field/a250al02eff3.mld
+ei074.7		background		1	2	1	0	0	0	5	5	0	0	1	ei074	field/a249al01_efe.mld
+ei075.0		background		1	60	1	0	0	0	1	1	0	0	3	ei075	field/a249al01_efe.mld
+ei075.2		background		1	48	1	0	0	0	3	3	0	0	2	ei075	field/a249al01_efe.mld
+ei075.6		background		1	12	7	0	2	0	4	4	0	0	1	ei075	field/a250al19_ef2.mld
+ei076.2		background		1	600	1	0	0	0	2	2	0	0	0	ei076	field/a249al16efeA.mld
+ei076.5		background		1	2	1	0	2	0	4	4	0	0	2	ei076	field/a249al16efeC.mld
+ei076.7		background		1	112	1	0	0	0	1	1	0	0	1	ei076	field/a249al16efeC.mld
+ei076.8		background		1	224	1	0	0	0	1	1	0	0	0	ei076	field/a249al16efeC.mld
+ei077.0		background		1	16	4	0	0	0	3	3	0	0	1	ei077	field/a250al02eff.mld
+ei077.2		background		1	2	1	0	0	0	5	5	0	0	0	ei077	field/a250al02eff.mld
+ei077.4		background		1	2	1	0	0	0	1	1	0	0	0	ei077	field/a250al02eff.mld
+ei077.6		background		1	4	3	0	0	0	1	1	0	0	0	ei077	field/a250al02eff2.mld
+ei077.7		background		1	32	1	0	0	0	16	16	0	0	0	ei077	field/a250al02eff2.mld
+ei077.8		background		1	2	1	0	0	0	8	8	0	0	0	ei077	field/a250al02eff2.mld
+ei077.9		background		1	2	1	0	0	0	4	4	0	0	0	ei077	field/a250al02eff2.mld
+ei078.0		background		1	2	1	0	0	0	1	1	0	0	0	ei078	field/a249al16efeC.mld
+ei078.6		background		1	120	1	0	0	0	3	3	0	0	0	ei078	field/a249al16efeC.mld
+ei078.7		background		1	2	1	0	0	0	1	1	0	0	0	ei078	field/a249al16efeC.mld
+ei078.8		background		1	6	1	0	0	0	3	3	0	0	0	ei078	field/a249al16efeC.mld
+ei079.0		background		1	32	1	0	0	0	1	1	0	0	0	ei079	field/a250al02eff2.mld
+ei079.2		background		1	32	1	0	0	0	1	1	0	0	0	ei079	field/a250al02eff2.mld
+ei079.3		background		1	2	1	0	0	0	1	1	0	0	0	ei079	field/a250al02eff2.mld
+ei079.6		background		1	128	1	0	0	0	3	3	0	0	0	ei079	field/a249al16efeC.mld
+ei079.7		background		1	2	1	0	0	0	8	8	0	0	0	ei079	field/a249al16efeC.mld
+ei080.5		background		1	200	1	0	0	0	1	1	0	0	0	ei080	field/a299a29b.mld
+ei080.8		background		1	72	1	0	0	0	1	1	0	0	0	ei080	field/a299a29f.mld
+ei081.0		background		1	2	1	0	0	0	3	3	0	0	0	ei081	field/a299a02.mld
+ei081.2		background		1	56	1	0	0	0	1	1	0	0	0	ei081	field/a299a03.mld
+ei082		background		1	8	1	0	0	0	2	2	0	0	0	ei082	field/a299a07.mld
+ei085.1		background		1	14	7	0	0	0	4	4	0	0	1	ei085	field/a298al21ac.mld
+ei086		background		1	64	1	0	0	0	3	3	0	0	0	ei086	field/a298al21ev46.mld
+ei087.0		background		1	26	14	0	0	0	6	6	0	0	1	ei087	field/a298al21ef2.mld
+ei087.1		background		1	144	1	0	1	0	5	5	0	0	0	ei087	field/a298al21ef2.mld
+ei090.0		background		1	65	1	0	0	1	14	14	0	0	2	ei090	field/a299a02.mld
+ei090.1		background		1	134	1	0	0	0	14	14	0	0	0	ei090	field/a299a02.mld
+ei090.5		background		1	2	1	0	0	0	5	5	0	0	0	ei090	field/a299a02.mld
+ei202.0		background		1	2	1	0	0	0	4	4	0	0	1	ei202	field/a249al16efeC.mld
+ev207		background		1	12	8	0	0	0	3	3	0	0	1	ev207	field/a107ac12.mld
+ev208.1		background		1	578	32	0	0	0	6	6	0	0	0	ev208	field/a208a.mld
+ev218		character		1	1587	119	0	0	0	41	41	0	0	0	ev218	field/a201aa02c.mld
+ev230#1f5252		character	yes	1	4285	553	0	0	0	39	39	0	0	0	ev230	field/a299a03.mld
+ev230#a6e76e		character	yes	1	4062	1	0	0	0	31	31	0	0	0	ev230	field/a299a03.mld
+ev230#c5dbac		character	yes	1	4251	539	0	0	0	37	37	0	0	0	ev230	field/a230a.mld
+ev230#eb6f2e		background	yes	1	34	16	0	0	0	3	3	0	0	0	ev230	field/a230a.mld
+ev231		character		1	4037	61	0	0	0	26	26	0	0	0	ev231	field/a013bf24.mld
+ev232		character		1	1622	16	0	1	0	12	12	0	0	0	ev232	field/a232a.mld
+ev233		character		1	4802	145	0	0	0	43	43	0	0	2	ev233	field/a250al02mc_b.mld
+ev235		background		1	20	24	1	0	0	45	45	0	0	1	ev235	field/a235a.mld
+ev236		background		1	32	5	1	2	0	57	57	0	0	1	ev236	field/a236a.mld
+ev237		background		1	28	5	1	0	0	44	44	0	0	1	ev237	field/a237a.mld
+ev238		background		1	20	5	1	1	2	31	31	0	0	1	ev238	field/a238a.mld
+ev240		character		1	3408	165	0	1	0	2	2	0	0	1	ev240	field/a240af10_a.mld
+hr900.0		background		1	130	4	0	0	0	1	1	0	0	0	hr900	field/a355a.mld
+hr900.1		background		1	307	2	0	0	0	2	2	0	0	13	hr900	field/a101ca05.mld
+mb029	Looper	background		1	500	28	0	0	0	5	5	0	0	11	mb029	bchara/mb029.mld
+mb030	Loopalon	background		1	500	28	0	0	0	5	5	0	0	11	mb030	bchara/mb030.mld
+mb041	Elooper	background		1	500	28	0	0	0	5	5	0	0	11	mb041	bchara/mb041.mld
+mb058	Golooper	background		1	500	28	0	0	0	5	5	0	0	11	mb058	bchara/mb058.mld
+mb089	Arclooper	background		1	500	28	0	0	0	5	5	0	0	11	mb089	bchara/mb089.mld
+mb109	Yulooper	background		1	500	28	0	0	0	5	5	0	0	11	mb109	bchara/mb109.mld
+mg021		background		1	128	9	0	0	0	5	5	0	0	5	mg021	field/a126dk17.mld
+mi020		background		1	34	1	0	0	0	3	3	0	0	0	mi020	field/a241ae19_efe.mld
+mi035		background		1	2	1	0	0	0	2	2	0	0	0	mi035	field/a247ah26_ef2.mld
+mi038.2		background		1	2	1	0	0	0	1	1	0	0	0	mi038	field/a247ah21_efe.mld
+mi038.4		background		1	2	1	0	0	0	1	1	0	0	0	mi038	field/a247ah21_efe.mld
+mi041		background		1	14	1	0	0	0	6	6	0	0	1	mi041	field/a034bi08_efe.mld
+mi053		background		1	2	1	0	0	0	2	2	0	0	0	mi053	field/a250ak12_3.mld
+mi056.0		background		1	2	1	0	0	0	6	6	0	0	0	mi056	field/a028ck11_efe.mld
+mi056.2		background		1	2	1	0	0	0	6	6	0	0	0	mi056	field/a028ck11_efe.mld
+mi056.3		background		1	4	1	0	0	0	1	1	0	0	0	mi056	field/a028ck11_efe.mld
+mi056.6		background		1	96	1	0	0	0	2	2	0	0	0	mi056	field/a028ck11_efe.mld
+mi056.7		background		1	72	1	0	0	0	3	3	0	0	0	mi056	field/a028ck13_efe.mld
+mi073.2		background		1	64	1	0	0	0	6	6	0	0	0	mi073	field/a130dl13.mld
+mv909.0		character		1	977	127	0	0	0	13	13	0	0	0	mv909	field/a099g.mld
+mv909.1#584dc2		character	yes	1	1012	128	0	0	0	15	15	0	0	1	mv909	field/a250al20b.mld
+mv909.3		character		1	1012	128	0	1	1	15	15	0	0	5	mv909	field/a127b.mld
+mv919		character		1	986	78	0	0	0	6	6	0	0	0	mv919	field/a249al08.mld
+ob000.7		background		1	330	3	1	0	0	3	3	0	0	3	ob000	field/a201aa02b.mld
+ob001.9		character		1	3579	188	0	0	0	1	1	0	0	1	ob001	field/a205ab07.mld
+ob003		background		1	1	2	0	0	0	1	1	0	0	0	ob003	field/a109ad09_3.mld
+ob004.0		background		1	396	54	0	0	0	3	3	0	0	3	ob004	field/a216af01.mld
+ob004.3		background		1	62	1	0	0	0	1	1	0	0	0	ob004	field/a017af11.mld
+ob004.5		background		1	16	2	0	0	0	2	2	0	0	0	ob004	field/a017af36.mld
+ob004.9		background		1	344	8	0	0	0	3	3	0	0	0	ob004	field/a292af07.mld
+ob005.5		background		1	36	1	0	0	0	1	1	0	0	0	ob005	field/a242ag23.mld
+ob005.6		background		1	48	1	0	0	0	1	1	0	0	2	ob005	field/a242ag26.mld
+ob005.9		background		1	96	1	0	0	0	2	2	0	0	0	ob005	field/a116ag03_efe.mld
+ob006.0		background		1	18	1	0	0	0	1	1	0	0	0	ob006	field/a116ag03_efe.mld
+ob006.3		background		1	14	1	0	0	0	1	1	0	0	0	ob006	field/a013bf23.mld
+ob006.8		background		1	18	1	0	0	0	2	2	0	0	0	ob006	field/a013bf23.mld
+ob006.9		background		1	12	1	0	0	0	1	1	0	0	0	ob006	field/a292af07.mld
+ob008.1		background		1	60	1	0	1	0	1	1	0	0	4	ob008	field/a250aj09.mld
+ob008.6		background		1	126	2	0	0	0	3	3	0	0	0	ob008	field/a017ek01.mld
+ob009.1		background		1	97	3	0	0	0	2	2	0	0	0	ob009	field/a017xk04_f.mld
+ob009.2		character		1	933	54	0	0	0	3	3	0	0	0	ob009	field/a017xk04_c.mld
+ob009.5		background		1	44	2	0	0	0	1	1	0	0	1	ob009	field/a017ck05.mld
+ob009.6		background		1	36	3	0	0	0	1	1	0	0	1	ob009	field/a017ck05.mld
+ob010.3		background		1	2	1	0	0	0	1	1	0	0	0	ob010	field/a299a14.mld
+ob010.4		background		1	2	1	0	0	0	1	1	0	0	0	ob010	field/a299a17.mld
+ob010.5		background		1	2	1	0	0	0	1	1	0	0	0	ob010	field/a299a13.mld
+ob012.9		background		1	300	23	0	0	0	15	15	0	0	0	ob012	field/a250aj09.mld
+ob013		background		1	440	7	0	0	0	5	5	0	0	1	ob013	field/a250al19_3.mld
+ob014.1		character		1	3932	318	0	0	0	61	61	0	0	0	ob014	field/a243ag14c.mld
+ob017.5		character		1	1226	28	0	0	0	14	14	0	0	0	ob017	field/a002da10.mld
+ob017.6		background		1	291	1	0	0	0	2	2	0	0	1	ob017	field/a298al21ac.mld
+ob017.8		character		1	1487	178	0	1	0	23	23	0	0	5	ob017	field/a002aa09.mld
+ob018.2		background		1	61	9	0	2	0	8	8	0	0	14	ob018	field/a298al21b.mld
+ob019		character		1	3391	17	0	0	0	6	6	0	0	0	ob019	field/a250al02mc_y.mld
+ob020.3		background		1	6	3	0	0	0	7	7	0	0	1	ob020	field/a017af34ten.mld
+ob022.1		background		1	10	5	0	0	0	1	1	0	0	0	ob022	field/a250al07j.mld
+ob022.2		background		1	6	5	0	0	0	3	3	0	0	0	ob022	field/a250al07j.mld
+ob023.0		background		1	6	5	0	0	0	3	3	0	0	0	ob023	field/a250al07j.mld
+ob800.2#1a9ba2		character	yes	1	8160	369	0	0	0	48	48	0	0	2	ob800	field/a201aa02e.mld
+ob800.2#33e0cf		background	yes	1	248	8	0	0	0	7	7	0	0	0	ob800	battle/s064.sml
+ob800.2#517c65		character	yes	1	3744	118	0	0	0	38	38	0	0	1	ob800	field/a201aa02e.mld
+ob800.2#57a383		background	yes	1	347	10	0	0	0	5	5	0	0	0	ob800	battle/s064.sml
+ob800.2#d8bc70		character	yes	1	1917	53	0	0	0	34	34	0	0	0	ob800	field/a200a.mld
+ob800.2#eacfc8		character	yes	1	1594	64	0	0	0	1	1	0	0	0	ob800	field/a008b.mld
+ob800.3		character		1	934	39	0	0	0	15	15	0	0	1	ob800	field/a205ab01.mld
+ob801.8		background		1	208	4	1	0	0	13	13	0	0	6	ob801	field/a250al02mc_y.mld
+ob801.9		character		1	3932	298	0	0	0	33	33	0	0	1	ob801	field/a241ae19.mld
+ob802.2		character		1	1731	80	0	0	0	22	22	0	0	3	ob802	field/a215ae20_2.mld
+ob803		background		1	268	26	0	0	0	6	6	0	0	2	ob803	field/a122a.mld
+ob806.0		character		1	816	39	0	0	0	22	22	0	0	1	ob806	field/a260a.mld
+ob806.3		character		1	1218	85	0	0	0	15	15	0	0	1	ob806	field/fiel02a.mld
+ob861		character		1	3744	118	0	0	0	47	47	0	0	4	ob861	field/a298al21ev01a.mld
+ob862		character		1	3744	118	0	0	0	46	46	0	0	4	ob862	field/a298al21ev01f.mld
+ob900.2		character		1	868	9	0	0	0	3	3	0	0	1	ob900	bchara/cr002.mlk
+ob900.3		background		1	294	4	0	1	0	2	2	0	0	0	ob900	bchara/cr006.mlk
+ob900.4		character		1	1044	25	0	0	0	3	3	0	0	1	ob900	bchara/cr014.mlk
+om800		background		1	72	11	0	0	0	4	4	0	0	1	om800	field/a115b.mld
+tb140	Youjin	background		1	597	66	0	0	0	5	5	0	0	12	tb140	bchara/mg119.mld
+tb150	Boo	character		1	792	55	0	0	0	7	7	0	0	11	tb150	bchara/mg121.mld
+tc010.1		background		1	588	48	0	1	0	7	7	0	0	7	tc010	field/a004af.mld
+tc010.2		background		1	601	40	0	0	0	5	5	0	0	2	tc010	field/a004af.mld
+tc010.3		background		1	601	39	0	0	0	5	5	0	0	2	tc010	field/a004af.mld
+tc010.4		background		1	610	46	0	0	0	6	6	0	0	1	tc010	field/a004af.mld
+tc010.6		background		1	601	39	0	0	0	5	5	0	0	1	tc010	field/a004a.mld
+tc010.7		background		1	599	74	0	0	0	5	5	0	0	1	tc010	field/a004a.mld
+tc010.8		background		1	601	37	0	0	0	5	5	0	0	2	tc010	field/a004a.mld
+tc010.9		background		1	600	37	0	0	0	5	5	0	0	2	tc010	field/a004a.mld
+tc011.6		background		1	601	47	0	0	0	4	4	0	0	6	tc011	field/a004ac.mld
+tc018		background		1	80	6	0	0	0	3	3	0	0	0	tc018	field/a298al21e.mld
+tc020.6		background		1	598	54	0	0	0	7	7	0	0	3	tc020	field/a005ad.mld
+tc021.0		background		1	598	43	0	0	0	6	6	0	0	1	tc021	field/a005ab.mld
+tc021.4		background		1	597	45	0	0	1	6	6	0	0	1	tc021	field/a005ba.mld
+tc030.4		background		1	601	46	0	0	0	7	7	0	0	6	tc030	field/a107a.mld
+tc030.8		background		1	298	44	0	1	0	2	2	0	0	4	tc030	field/a107a.mld
+tc040.2		background		1	586	54	0	0	1	7	7	0	0	6	tc040	field/a008ab.mld
+tc040.3		background		1	590	63	0	0	1	6	6	0	0	6	tc040	field/a008ac.mld
+tc040.5		background		1	601	54	0	0	1	5	5	0	0	3	tc040	field/a008ae.mld
+tc040.7		background		1	599	42	0	0	0	6	6	0	0	3	tc040	field/a008ae.mld
+tc040.8		background		1	601	38	0	0	0	6	6	0	0	3	tc040	field/a008ae.mld
+tc041.5		background		1	601	53	0	0	0	6	6	0	0	3	tc041	field/a008a.mld
+tc041.6		background		1	600	78	0	0	0	7	7	0	0	3	tc041	field/a008a.mld
+tc041.7		background		1	600	64	0	0	0	7	7	0	0	1	tc041	field/a008a.mld
+tc050.1		background		1	601	68	0	0	0	5	5	0	0	3	tc050	field/a010ab.mld
+tc050.4#d2445d		background	yes	1	580	88	0	0	0	4	4	0	0	2	tc050	field/a010af.mld
+tc050.4#d723fa		character	yes	1	798	101	0	0	0	4	4	0	0	1	tc050	field/a111a.mld
+tc050.7		background		1	599	69	0	0	0	6	6	0	0	1	tc050	field/a010ae.mld
+tc051.4		background		1	598	71	0	0	0	7	7	0	0	2	tc051	field/a010af.mld
+tc051.9		background		1	600	65	0	0	0	4	4	0	0	6	tc051	field/a010a.mld
+tc060.4		background		1	599	90	0	0	0	8	8	0	0	6	tc060	field/a013c.mld
+tc060.5		background		1	591	53	0	0	0	7	7	0	0	7	tc060	field/a013c.mld
+tc061.1		background		1	585	38	0	0	0	6	6	0	0	3	tc061	field/a013c.mld
+tc063.2		background		1	574	79	0	0	0	5	5	0	0	3	tc063	field/a013bf.mld
+tc063.7		background		1	598	85	0	0	0	8	8	0	0	3	tc063	field/a013bf24.mld
+tc070.2		background		1	588	75	0	0	0	5	5	0	0	4	tc070	field/a018ab.mld
+tc071.3		background		1	588	80	0	0	0	7	7	0	0	5	tc071	field/a018a.mld
+tc071.6		background		1	401	59	0	0	0	3	3	0	0	2	tc071	field/a018b.mld
+tc080.1		background		1	598	59	0	0	0	5	5	0	0	6	tc080	field/a019bb.mld
+tc080.5		background		1	600	58	0	0	0	6	6	0	0	2	tc080	field/a019bd.mld
+tc081.2		background		1	601	94	0	0	0	5	5	0	0	4	tc081	field/a019ce.mld
+tc081.6		background		1	596	60	0	0	0	6	6	0	0	2	tc081	field/a019a.mld
+tc082.0		background		1	472	59	0	0	0	4	4	0	0	5	tc082	field/a019b.mld
+tc082.1		background		1	598	55	0	0	0	6	6	0	0	2	tc082	field/a019b.mld
+tc090.0		background		1	601	58	0	0	0	6	6	0	0	3	tc090	field/a020a.mld
+tc090.1		background		1	700	128	0	0	0	6	6	0	0	3	tc090	field/a020a.mld
+tc090.2		background		1	598	53	0	0	0	6	6	0	0	3	tc090	field/a020a.mld
+tc091		background		1	178	35	0	0	0	2	2	0	0	1	tc091	field/a239a.mld
+tc092.0		background		1	114	36	0	0	0	2	2	0	0	2	tc092	field/a239a.mld
+tc092.5		background		1	24	2	0	0	2	1	1	0	0	1	tc092	field/a239a.mld
+tc901.3#a09442		character	yes	1	1011	3	0	0	0	8	8	0	0	0	tc901	field/a299a04.mld
+tc901.8		background		1	600	61	0	0	0	5	5	0	0	4	tc901	field/a116ag06.mld
+tc902.1		background		1	394	1	0	0	0	5	5	0	0	1	tc902	field/a209ac13.mld
+tc903.1		background		1	599	75	0	0	0	6	6	0	0	2	tc903	field/a236a.mld
+tc903.2		background		1	600	66	0	0	0	8	8	0	0	2	tc903	field/a236a.mld
+tc903.3		background		1	601	61	0	0	0	7	7	0	0	3	tc903	field/a236a.mld
+tc903.4		background		1	600	62	0	0	0	6	6	0	0	3	tc903	field/a236a.mld
+tc903.5		character		1	989	126	0	0	0	7	7	0	0	1	tc903	field/a013bf24.mld
+tc904.2		background		1	600	61	0	0	0	4	4	0	0	3	tc904	field/a099af28.mld
+tc905.0		background		1	461	61	0	0	0	3	3	0	0	1	tc905	field/a250ak12_5.mld
+tc905.1		background		1	471	63	0	0	0	3	3	0	0	1	tc905	field/a250ak12_5.mld
+tc905.2		background		1	581	64	0	0	0	2	2	0	0	1	tc905	field/a250ak12_5.mld
+tc905.3		background		1	507	61	0	0	0	2	2	0	0	1	tc905	field/a250ak12_5.mld
+tc905.4		background		1	505	62	0	0	0	2	2	0	0	1	tc905	field/a250ak12_5.mld
+tc905.5		background		1	561	61	0	0	0	3	3	0	0	1	tc905	field/a250ak12_5.mld
+tc905.9		background		1	237	3	0	0	0	4	4	0	0	3	tc905	field/a299a01.mld
+tc906.6		background		1	397	58	0	0	0	4	4	0	0	3	tc906	field/a239a.mld
+tc911.2		character		1	3419	112	0	0	0	11	11	7	7	3	tc911	field/a250aq20.mld
+tc911.8		character		1	1530	30	0	0	0	3	3	10	10	4	tc911	field/a260aq00.mld
+te000		background		1	695	51	0	0	0	5	5	0	0	12	te000	bchara/MB000.mld
+te002	Seeker	background		1	500	24	0	0	0	5	5	0	0	10	te002	bchara/mb002.mld
+te003	Marocca	background		1	485	66	0	0	0	5	5	0	0	10	te003	bchara/mb003.mld
+te004	Grouder	character		1	891	88	0	0	0	15	15	0	0	11	te004	bchara/mb004.mld
+te008	Flestik	background		1	493	61	0	0	0	5	5	0	0	10	te008	bchara/mb008.mld
+te009	Basallish	background		1	495	77	0	0	0	5	5	0	0	10	te009	bchara/mb009.mld
+te010	Mind Stealer	character		1	796	95	0	0	0	8	8	0	0	9	te010	bchara/mb010.mld
+te011	Walrenk	background		1	500	44	0	0	0	5	5	0	0	11	te011	bchara/mb011.mld
+te013	Azbeth	background		1	500	48	0	0	0	5	5	0	0	11	te013	bchara/mb013.mld
+te015	Ghastling	background		1	486	59	0	0	0	3	3	0	0	12	te015	bchara/mb015.mld
+te016	Florast	background		1	481	226	0	0	0	5	5	0	0	10	te016	bchara/mb016.mld
+te017	Tsirat	background		1	499	38	0	0	0	5	5	0	0	10	te017	bchara/mb017.mld
+te018	Thorkryn	character		1	784	29	0	0	0	8	8	0	0	12	te018	bchara/mb018.mld
+te019	Scorfly	background		1	494	67	0	0	0	5	5	0	0	10	te019	bchara/mb019.mld
+te020	Centralk	background		1	493	61	0	0	0	5	5	0	0	10	te020	bchara/mb020.mld
+te021	Feralisk	background		1	487	66	0	0	0	5	5	0	0	11	te021	bchara/mb021.mld
+te023	Crylhound	background		1	520	52	0	0	0	5	5	0	0	10	te023	bchara/mb023.mld
+te024	Magma Tiki	background		1	486	8	0	0	0	5	5	0	0	5	te024	bchara/mb024.mld
+te025	Salamander	background		1	500	41	0	0	0	4	4	0	0	10	te025	bchara/mb025.mld
+te026	Baroo	background		1	495	77	0	0	0	5	5	0	0	10	te026	bchara/mb026.mld
+te027	Dung Fly	background		1	499	93	0	0	0	5	5	0	0	10	te027	bchara/mb027.mld
+te028	Death's Head	character		1	796	95	0	0	0	8	8	0	0	9	te028	bchara/mb028.mld
+te031	Tsurak	background		1	502	159	0	0	0	5	5	0	0	10	te031	bchara/mb031.mld
+te033	Serpantis	character		1	1490	140	0	0	0	15	15	0	0	11	te033	bchara/mb033.mld
+te034	Dralnog	background		1	432	5	0	0	0	4	4	0	0	9	te034	bchara/mb034.mld
+te035	Que'lak	background		1	550	133	0	0	0	5	5	0	0	10	te035	bchara/mb035.mld
+te036	Pinalisk	background		1	494	123	0	0	0	5	5	0	0	11	te036	bchara/mb036.mld
+te037	Crylbeast	background		1	520	52	0	0	0	5	5	0	0	10	te037	bchara/mb037.mld
+te038	Slothstra	character		1	2278	133	0	0	0	15	15	0	0	12	te038	bchara/mb038.mld
+te039	Polraxis	background		1	500	34	0	0	0	5	5	0	0	10	te039	bchara/mb039.mld
+te040	Roseln	character		1	1430	147	0	0	0	15	15	0	0	12	te040	bchara/mb040.mld
+te042	Grapor	background		1	512	60	0	0	0	5	5	0	0	11	te042	bchara/mb042.mld
+te043	Sphyrus	background		1	496	11	0	0	0	5	5	0	0	9	te043	bchara/mb043.mld
+te044	Iridzu	background		1	500	58	0	0	0	5	5	0	0	10	te044	bchara/mb044.mld
+te045	Flyst	background		1	481	226	0	0	0	5	5	0	0	10	te045	bchara/mb045.mld
+te046	Medulizk	background		1	486	88	0	0	0	5	5	0	0	8	te046	bchara/mb046.mld
+te047	Lucich	background		1	432	5	0	0	0	4	4	0	0	9	te047	bchara/mb047.mld
+te048	Digger	character		1	794	18	0	0	0	8	8	0	0	11	te048	bchara/mb048.mld
+te049	Flat Fiend	background		1	498	95	0	0	0	5	5	0	0	10	te049	bchara/mb049.mld
+te050	Burocca	background		1	489	66	0	0	0	5	5	0	0	10	te050	bchara/mb050.mld
+te051	Drogerp	character		1	891	88	0	0	0	15	15	0	0	11	te051	bchara/mb051.mld
+te052	Nadnarb	background		1	496	141	0	0	0	5	5	0	0	9	te052	bchara/mb052.mld
+te053	Nairad	background		1	496	141	0	0	0	5	5	0	0	9	te053	bchara/mb053.mld
+te054	Kanezl	background		1	506	94	0	0	0	5	5	0	0	10	te054	bchara/mb054.mld
+te055	Mantoid	character		1	1490	140	0	0	0	15	15	0	0	11	te055	bchara/mb055.mld
+te056	Sorcerer	background		1	692	122	0	0	0	8	8	0	0	12	te056	bchara/mb056.mld
+te057	Slithar	background		1	500	41	0	0	0	4	4	0	0	10	te057	bchara/mb057.mld
+te059	Alusphere	character		1	1144	29	0	0	0	15	15	0	0	2	te059	bchara/mb059.mld
+te061	Delzool	background		1	432	5	0	0	0	4	4	0	0	9	te061	bchara/mb061.mld
+te062	Defender	character		1	1000	56	0	0	0	13	13	0	0	12	te062	bchara/mb062.mld
+te063	Ghrost	background		1	486	59	0	0	0	3	3	0	0	12	te063	bchara/mb063.mld
+te064	Graver	background		1	486	59	0	0	0	3	3	0	0	12	te064	bchara/mb064.mld
+te065	Shrilp	character		1	1002	142	0	0	0	15	15	0	0	11	te065	bchara/mb065.mld
+te066	Cerosik	background		1	498	45	0	0	0	5	5	0	0	11	te066	bchara/mb066.mld
+te067	Carnilak	character		1	1430	147	0	0	0	15	15	0	0	12	te067	bchara/mb067.mld
+te068	Valgand	background		1	498	18	0	0	0	5	5	0	0	10	te068	bchara/mb068.mld
+te069	Berserker	character		1	1000	76	0	0	0	15	15	0	0	9	te069	bchara/mb069.mld
+te070	Lurgel Tank	character		1	2942	51	0	0	0	25	25	0	0	9	te070	bchara/mb070.mld
+te071	Tenkou	character		1	792	55	0	0	0	7	7	0	0	11	te071	bchara/mb071.mld
+te072	Patrol Guard	character		1	800	47	0	0	0	7	7	0	0	12	te072	bchara/mb072.mld
+te074	Frost Worm	character		1	1499	141	0	0	0	12	12	0	0	10	te074	bchara/mb074.mld
+te075	Destroyer	character		1	800	34	0	0	0	8	8	0	0	9	te075	bchara/mb075.mld
+te076	Marauder	character		1	1000	73	0	0	0	15	15	0	0	9	te076	bchara/mb076.mld
+te077	Guardian	character		1	2891	106	0	0	0	12	12	0	0	12	te077	bchara/mb077.mld
+te078	Telsor	background		1	496	16	0	0	0	5	5	0	0	10	te078	bchara/mb078.mld
+te079	Dorntak	character		1	838	43	0	0	0	8	8	0	0	11	te079	bchara/mb079.mld
+te080	Linark	character		1	3482	78	0	0	0	24	24	0	0	10	te080	bchara/mb080.mld
+te081	Dolthstra	character		1	2278	133	0	0	0	15	15	0	0	12	te081	bchara/mb081.mld
+te082	Dracolurg	character		1	3317	157	0	0	0	11	11	0	0	11	te082	bchara/mb082.mld
+te083	Garagor	character		1	3500	69	0	0	0	23	23	0	0	11	te083	bchara/mb083.mld
+te084	Kilite	background		1	500	92	0	0	0	5	5	0	0	11	te084	bchara/mb084.mld
+te085	Imezl	background		1	506	94	0	0	0	5	5	0	0	10	te085	bchara/mb085.mld
+te086	Lurker	background		1	486	59	0	0	0	3	3	0	0	12	te086	bchara/mb086.mld
+te087	Jellikra	background		1	486	88	0	0	0	5	5	0	0	8	te087	bchara/mb087.mld
+te088	Scorpon	background		1	494	67	0	0	0	5	5	0	0	10	te088	bchara/mb088.mld
+te090	Tsorok	background		1	499	38	0	0	0	5	5	0	0	10	te090	bchara/mb090.mld
+te091	Sentry	character		1	798	21	0	0	0	8	8	0	0	12	te091	bchara/mb091.mld
+te092	Langry	background		1	502	159	0	0	0	5	5	0	0	10	te092	bchara/mb092.mld
+te093	Durel Beetle	background		1	461	96	0	0	0	5	5	0	0	11	te093	bchara/mb093.mld
+te094	Totelm	background		1	400	10	0	0	0	5	5	0	0	9	te094	bchara/mb094.mld
+te095	Thryllak	character		1	802	29	0	0	0	8	8	0	0	12	te095	bchara/mb095.mld
+te096	Stonebeak	background		1	500	87	0	0	0	5	5	0	0	11	te096	bchara/mb096.mld
+te097	Razorbeak	background		1	500	87	0	0	0	5	5	0	0	11	te097	bchara/mb097.mld
+te098	Stalk Fiend	background		1	498	95	0	0	0	5	5	0	0	10	te098	bchara/mb098.mld
+te099	Kantor	character		1	2570	91	0	0	0	12	12	0	0	13	te099	bchara/mb099.mld
+te101	Assassin	character		1	796	50	0	0	0	5	5	0	0	12	te101	bchara/mb101.mld
+te103	Mage Warden	background		1	692	122	0	0	0	8	8	0	0	12	te103	bchara/mb103.mld
+te104	Shock Troop	character		1	739	51	0	0	0	6	6	0	0	12	te104	bchara/mb104.mld
+te107	Jynnus	background		1	499	48	0	0	0	5	5	0	0	11	te107	bchara/mb107.mld
+te108	Hydra Elite	character		1	982	78	0	0	0	11	11	0	0	13	te108	bchara/mb108.mld
+te110	Hunter	background		1	500	24	0	0	0	5	5	0	0	10	te110	bchara/mb110.mld
+te118	Hunter	background		1	500	24	0	0	0	5	5	0	0	10	te118	bchara/mb118.mld
+te119	Telsor	background		1	496	16	0	0	0	5	5	0	0	10	te119	bchara/mb119.mld
+te120	Dorntak	character		1	838	43	0	0	0	8	8	0	0	11	te120	bchara/mb120.mld
+te121	Elucian	background		1	500	28	0	0	0	5	5	0	0	11	te121	bchara/mb121.mld
+tf010.1#8663e4		character	yes	1	815	113	0	0	0	12	12	0	0	0	tf010	field/fiel32a.mld
+tf010.1#defde1		character	yes	1	805	114	0	0	0	12	12	0	0	0	tf010	field/fiel32b.mld
+tf023.1#360ce8		character	yes	1	1892	66	0	0	0	4	4	0	0	0	tf023	field/a243ac01.mld
+tf023.1#3b530b		background	yes	1	515	23	0	0	0	10	10	0	0	0	tf023	field/fiel43e.mld
+tf023.1#b102d8		background	yes	1	368	18	0	0	0	3	3	0	0	0	tf023	field/a243a.mld
+tf023.1#bfd85f		character	yes	1	5051	105	0	0	0	4	4	0	0	1	tf023	field/a299a06b.mld
+tf023.1#de0d51		character	yes	1	812	39	0	0	0	12	12	0	0	0	tf023	field/fiel43c.mld
+tf023.1#fe949c		character	yes	1	5459	135	0	0	0	4	4	0	0	0	tf023	field/a243ag14b.mld
+tf025		background		1	188	5	0	1	0	2	2	0	0	0	tf025	field/a004a.mld
+tf029#09c455		character	yes	1	1288	57	0	0	0	9	9	0	0	0	tf029	field/fiel53b.mld
+tf029#0ba710		character	yes	1	3833	52	0	0	0	13	13	0	0	0	tf029	field/a243a.mld
+tf029#5a1643		background	yes	1	48	43	0	0	0	1	1	0	0	0	tf029	field/fiel53a.mld
+tf029#5e7647		background	yes	1	393	4	0	0	0	6	6	0	0	0	tf029	field/fiel52c.mld
+tf029#676874		character	yes	1	839	6	0	0	0	6	6	0	0	0	tf029	field/fiel53a.mld
+tf029#6b3393		background	yes	1	450	10	0	0	0	7	7	0	0	0	tf029	field/fiel43e.mld
+tf029#6c9467		character	yes	1	995	18	0	0	0	14	14	0	0	0	tf029	field/fiel54b.mld
+tf029#81de0a		character	yes	1	927	9	0	0	0	9	9	0	0	0	tf029	field/fiel53b.mld
+tf029#a75f75		character	yes	1	1077	33	0	0	0	14	14	0	0	0	tf029	field/fiel54a.mld
+tf029#bbc550		background	yes	1	456	21	0	0	1	1	1	0	0	0	tf029	field/fiel54a.mld
+tf029#db717a		background	yes	1	388	28	0	0	0	2	2	0	0	0	tf029	field/fiel53a.mld
+tf029#dff3e1		character	yes	1	2278	45	0	0	0	10	10	0	0	0	tf029	field/a243a.mld
+tf036		background		1	564	63	0	0	1	21	21	0	0	1	tf036	field/fiel41a.mld
+tf039#5e7647		background	yes	1	110	4	0	0	0	12	12	0	0	0	tf039	field/fiel41a.mld
+tf039#80467b		background	yes	1	175	5	0	0	0	5	5	0	0	0	tf039	field/fiel41a.mld
+tf039#f41ecc		background	yes	1	218	7	0	0	0	5	5	0	0	0	tf039	field/fiel40a.mld
+tf049#96c7fa		character	yes	1	1232	32	0	0	0	7	7	0	0	0	tf049	field/a203a.mld
+tf059#0e2d4d		background	yes	1	408	14	0	0	0	19	19	0	0	0	tf059	field/fiel56a.mld
+tf059#1a8b66		character	yes	1	1359	56	0	0	0	20	20	0	0	0	tf059	field/fiel56a.mld
+tf059#7dce4d		background	yes	1	656	23	0	0	1	15	15	0	0	0	tf059	field/fiel36a.mld
+tf059#c1070b		background	yes	1	314	16	0	0	0	2	2	0	0	0	tf059	field/fiel35a.mld
+tf059#c4f3df		background	yes	1	567	27	0	0	0	22	22	0	0	0	tf059	field/fiel46a.mld
+tf059#fb5ec7		background	yes	1	78	3	0	0	0	2	2	0	0	0	tf059	field/fiel36a.mld
+tf060.1#3b3699		character	yes	1	716	107	0	0	0	9	9	0	0	0	tf060	field/fiel55a.mld
+tf060.1#deed4f		character	yes	1	889	101	0	0	0	7	7	0	0	0	tf060	field/fiel55d.mld
+tf070		character		1	2387	216	0	0	0	11	11	0	0	0	tf070	field/fiel02a.mld
+tf079#099860		background	yes	1	211	6	0	0	0	13	13	0	0	0	tf079	field/a299a13.mld
+tf079#1db11b		character	yes	1	2410	217	0	0	0	13	13	0	0	0	tf079	field/a299a13.mld
+tf079#5e7abc		background	yes	1	311	12	0	0	0	13	13	0	0	0	tf079	field/a299a13.mld
+tf079#b17413		background	yes	1	225	4	0	0	0	11	11	0	0	0	tf079	field/fiel02a.mld
+tf090.0#b29bc7		background	yes	1	650	20	0	0	0	6	6	0	0	1	tf090	field/a250al20d.mld
+tf090.0#e84a71		background	yes	1	413	33	0	0	0	8	8	0	0	1	tf090	battle/s138.sml
+tf110		background		1	100	5	0	0	1	1	1	0	0	0	tf110	field/fiel15a.mld
+tg013	Vigoro	character		1	897	78	0	0	0	8	8	3	3	13	tg013,tk013	bchara/mg013.mld
+tg017	Jao	character		1	749	72	0	0	0	7	7	5	5	10	tg017,tk017	bchara/mg017.mld
+tg018	Mao	character		1	762	76	0	0	0	7	7	5	5	10	tg018,tk018	bchara/mg018.mld
+tg019	Muraji	background		1	627	65	0	0	0	5	5	4	4	9	tg019,tk019	bchara/mg019.mld
+tg021	Vigoro	character		1	1161	100	0	0	0	15	15	3	3	12	tg021,tk021	bchara/mg021.mld
+tg022	Dracoslyth	character		1	3317	157	0	0	0	11	11	0	0	11	tg022	bchara/mg022.mld
+tg025	Ramirez	character		1	1291	182	0	0	0	8	8	2	2	12	tg025,tk025	bchara/mg025.mld
+tg027	Gordo	character		1	1021	124	0	0	0	14	14	0	0	13	tg027	bchara/mg027.mld
+tg082	Tara	character		1	1576	162	0	0	0	13	13	2	2	11	tg082,tk082	bchara/mg050.mld
+tg102		background		1	45	1	0	0	0	12	12	1	3	2	tk102	beff/f29280b2.mlk
+tg132	Rupee	character		1	1395	102	0	0	0	4	4	2	2	5	tg132,tk132	bchara/mg075.mld
+tg152	Vize	character		1	1505	95	0	0	0	12	12	5	5	13	tg152,tk152	bchara/mg085.mld
+tg162	Anita	character		1	1661	87	0	0	0	10	10	5	5	14	tg162,tk162	bchara/mg090.mld
+tg172	Faina	character		1	1205	89	0	0	0	8	8	4	4	8	tg172,tk172	bchara/mg095.mld
+tm200		background		1	138	10	0	0	0	2	2	0	0	1	tm200	field/a019b.mld
+ts004		background		1	190	1	0	0	0	2	2	0	0	6	ts004	field/a299a01b.mld
+ts010		background		1	64	3	0	0	0	3	3	0	0	1	ts010	battle/btlcursor.mld
+tv036		background		1	616	91	0	1	1	2	2	0	0	0	tv036	field/fiel40a.mld
+tv050		background		1	269	8	0	0	1	2	2	0	0	0	tv050	field/fiel56a.mld
+tv100.1		background		1	200	52	0	0	0	1	1	0	0	1	tv100	field/a099aa.mld
+tv101.1		background		1	98	5	0	0	0	1	1	0	0	0	tv101	field/fiel40a.mld
+tv102.6		background		1	96	6	0	0	0	3	3	0	0	1	tv102	field/fiel51a.mld
+tv102.9		background		1	140	12	0	0	0	4	4	0	0	1	tv102	field/fiel03a.mld
+tv103.4		background		1	194	8	0	0	0	3	3	0	0	1	tv103	field/a099aa.mld
+tv103.8		background		1	99	13	0	0	0	1	1	0	0	1	tv103	field/fiel14a.mld
+tv104.0		background		1	99	9	0	0	0	1	1	0	0	0	tv104	field/fiel35a.mld
+tv104.1		background		1	148	113	0	0	0	1	1	0	0	1	tv104	field/a099aa.mld
+tv104.3		background		1	49	14	0	0	1	1	1	0	0	1	tv104	field/fiel15a.mld
+tv104.5		background		1	100	12	0	0	0	1	1	0	0	1	tv104	field/fiel46a.mld
+tv105.4		background		1	186	4	0	0	0	1	1	0	0	0	tv105	field/fiel02a.mld
+tv105.5		background		1	181	22	0	0	0	1	1	0	0	1	tv105	field/a099aa.mld
+tv105.8		background		1	2	3	0	0	0	1	1	0	0	0	tv105	field/fiel01a.mld
+tv106.6		background		1	80	4	0	0	0	1	1	0	0	1	tv106	field/a099aa.mld
+tv106.8		background		1	168	10	0	0	0	1	1	0	0	0	tv106	field/a099aa.mld
+tv106.9		background		1	186	6	0	0	0	1	1	0	0	0	tv106	field/fiel51a.mld
+tv107.0		background		1	324	73	0	0	0	1	1	0	0	1	tv107	field/a099aa.mld
+tv107.2		background		1	80	10	0	0	0	1	1	0	0	1	tv107	field/a099aa.mld
+tv107.4		background		1	14	3	0	0	0	1	1	0	0	0	tv107	field/a099aa.mld
+tv107.6		background		1	158	30	0	0	0	1	1	0	0	1	tv107	field/a099aa.mld
+tv108.0		background		1	479	17	0	0	0	2	2	0	0	0	tv108	field/fiel46a.mld
+tv108.1		background		1	264	23	0	0	0	1	1	0	0	0	tv108	field/a099aa.mld
+tv108.2		background		1	322	77	0	0	0	2	2	0	0	1	tv108	field/a099aa.mld
+tv108.3		background		1	184	27	0	0	0	1	1	0	0	1	tv108	field/a099aa.mld
+tv108.4		background		1	112	4	0	0	0	1	1	0	0	1	tv108	field/a099aa.mld
+tv108.6		background		1	198	22	0	0	0	1	1	0	0	0	tv108	field/a099aa.mld
+tv200.0		background		1	490	88	0	0	0	5	5	0	0	1	tv200	field/fiel14a.mld
+tv200.1		background		1	500	30	0	0	0	5	5	0	0	1	tv200	field/fiel51a.mld
+tv200.2		character		1	727	65	0	0	0	5	5	0	0	1	tv200	field/fiel02a.mld
+tv200.3		background		1	498	77	0	0	0	5	5	0	0	1	tv200	field/fiel40a.mld
+tv200.4		background		1	500	30	0	0	6	5	5	0	0	1	tv200	field/a122a.mld
+tv700#2e8835		background	yes	1	237	8	0	0	0	3	3	0	0	0	tv700	field/fiel52a.mld
+tv700#336394		background	yes	1	260	17	0	0	0	3	3	0	0	0	tv700	field/fiel52a.mld
+tv720#08e1c3		character	yes	1	1422	73	0	0	0	1	1	0	0	0	tv720	field/fiel30b.mld
+tv720#240df2		character	yes	1	1538	77	0	0	0	1	1	0	0	0	tv720	field/fiel40a.mld
+tv720#33f54f		character	yes	1	1604	81	0	0	0	1	1	0	0	0	tv720	field/fiel40a.mld
+tv720#87039e		background	yes	1	139	39	0	0	0	1	1	0	0	0	tv720	field/fiel30b.mld
+tv900.9		character		1	835	42	0	0	0	4	4	0	0	1	tv900	field/a122a.mld
+tv901.0#a09442		character	yes	1	1290	3	0	0	0	5	5	0	0	0	tv901	field/a122a.mld
+tv901.0#a6e76e		background	yes	1	407	1	0	0	0	5	5	0	0	0	tv901	field/a122a.mld
+tv901.0#ba7c29		character	yes	1	3260	30	0	0	1	5	5	0	0	0	tv901	field/a122a.mld
+tv901.3		background		1	482	43	0	0	0	6	6	0	0	1	tv901	field/a122a.mld
+tv905.3		background		1	500	14	0	0	0	5	5	0	0	1	tv905	field/a099ab.mld
+tv905.5		background		1	470	26	0	0	0	6	6	0	0	1	tv905	field/fiel21c.mld
+tv906.0		background		1	498	36	0	0	0	2	2	0	0	1	tv906	field/a249al08.mld
+tv908.5		background		1	500	24	0	0	0	3	3	0	0	1	tv908	field/a250al07h.mld
+tv908.8		character		1	816	35	0	0	0	7	7	0	0	1	tv908	field/a099b.mld
+tv911.9		background		1	656	37	0	1	0	13	13	0	0	0	tv911	field/a099f.mld
+tv912.6		background		1	560	46	0	0	0	6	6	0	0	1	tv912	field/a013bf29.mld
+tv912.7		background		1	534	29	0	0	0	5	5	0	0	1	tv912	field/a017cl03j.mld
+tv992#a09442		background	yes	1	22	3	0	0	0	1	1	0	0	0	tv992	field/a203ad04.mld
